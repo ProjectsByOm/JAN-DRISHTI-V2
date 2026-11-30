@@ -1,0 +1,736 @@
+﻿state,district,district_key,boundary_id,longitude,latitude,location_precision
+Madhya Pradesh,Ashoknagar,madhya pradesh|ashoknagar,76128533B75548370501185,77.87648951034052,24.608147139985533,approximate district centroid
+Madhya Pradesh,Raisen,madhya pradesh|raisen,76128533B57893545331548,78.12247937758832,23.21703516657819,approximate district centroid
+Madhya Pradesh,Chhindwara,madhya pradesh|chhindwara,76128533B70646408240587,78.85662295123323,22.122412309162712,approximate district centroid
+Madhya Pradesh,Betul,madhya pradesh|betul,76128533B82559220423608,77.8744480668279,21.87765233833887,approximate district centroid
+Madhya Pradesh,Hoshangabad,madhya pradesh|hoshangabad,76128533B45314020251888,77.99296160253729,22.58829553496775,approximate district centroid
+Madhya Pradesh,Sehore,madhya pradesh|sehore,76128533B39959897010345,77.1285020625946,22.985389290512007,approximate district centroid
+Madhya Pradesh,Jabalpur,madhya pradesh|jabalpur,76128533B27615708126939,79.97802654342918,23.231907301337404,approximate district centroid
+Madhya Pradesh,Narsimhapur,madhya pradesh|narsimhapur,76128533B20683890392439,79.09051891289276,22.935190506282947,approximate district centroid
+Madhya Pradesh,Panna,madhya pradesh|panna,76128533B81607600692021,80.18697954500892,24.41217972468132,approximate district centroid
+Madhya Pradesh,Ujjain,madhya pradesh|ujjain,76128533B89286042589317,75.6719639024233,23.327607188875398,approximate district centroid
+Madhya Pradesh,Rewa,madhya pradesh|rewa,76128533B31161316175613,81.58928308171846,24.751558992774736,approximate district centroid
+Madhya Pradesh,Dindori,madhya pradesh|dindori,76128533B20502827346807,81.03856983752459,22.877859079016464,approximate district centroid
+Madhya Pradesh,Balaghat,madhya pradesh|balaghat,76128533B66134271591289,80.35508901487748,21.88082469569249,approximate district centroid
+Madhya Pradesh,Barwani,madhya pradesh|barwani,76128533B668165975951,75.02166866382413,21.78705252358953,approximate district centroid
+Madhya Pradesh,Satna,madhya pradesh|satna,76128533B39705008578419,80.83124779764773,24.53046107449411,approximate district centroid
+Madhya Pradesh,Chhatarpur,madhya pradesh|chhatarpur,76128533B42922918567330,79.66708585351746,24.79741625341366,approximate district centroid
+Madhya Pradesh,Indore,madhya pradesh|indore,76128533B60360721573267,75.78553331427965,22.708483047920584,approximate district centroid
+Madhya Pradesh,Ratlam,madhya pradesh|ratlam,76128533B19341883513630,75.09266021432342,23.50124401563846,approximate district centroid
+Madhya Pradesh,Harda,madhya pradesh|harda,76128533B21179322085415,77.12387100998632,22.228121542947203,approximate district centroid
+Madhya Pradesh,Sagar,madhya pradesh|sagar,76128533B30447764775083,78.76077879699608,23.84827114247443,approximate district centroid
+Madhya Pradesh,Neemuch,madhya pradesh|neemuch,76128533B77191913035963,75.1466634290154,24.594476935136743,approximate district centroid
+Madhya Pradesh,Tikamgarh,madhya pradesh|tikamgarh,76128533B1566053393466,79.01858025906168,24.8795493453041,approximate district centroid
+Madhya Pradesh,Guna,madhya pradesh|guna,76128533B79048012717121,77.20271856767513,24.55190173248383,approximate district centroid
+Madhya Pradesh,Dewas,madhya pradesh|dewas,76128533B53549946596470,76.45916072491183,22.741743747916498,approximate district centroid
+Madhya Pradesh,Mandsaur,madhya pradesh|mandsaur,76128533B25679991785711,75.40931236503863,24.206435203941087,approximate district centroid
+Madhya Pradesh,Khargone (West Nimar),madhya pradesh|khargone west nimar,76128533B69481535535995,75.77395802695403,21.918510817240794,approximate district centroid
+Madhya Pradesh,Sheopur,madhya pradesh|sheopur,76128533B82240600990321,77.01202227979783,25.74069343167915,approximate district centroid
+Madhya Pradesh,Morena,madhya pradesh|morena,76128533B12343314564708,77.8671397137068,26.408871635365788,approximate district centroid
+Madhya Pradesh,Bhind,madhya pradesh|bhind,76128533B57712033428660,78.72310610405586,26.420166419733626,approximate district centroid
+Madhya Pradesh,Jhabua,madhya pradesh|jhabua,76128533B67004768724668,74.67276481990466,22.888851207187905,approximate district centroid
+Madhya Pradesh,Seoni,madhya pradesh|seoni,76128533B78482805703540,79.68892059724534,22.320602705161534,approximate district centroid
+Madhya Pradesh,Khandwa (East Nimar),madhya pradesh|khandwa east nimar,76128533B71271011331008,76.56491581999654,21.926804100911898,approximate district centroid
+Madhya Pradesh,Umaria,madhya pradesh|umaria,76128533B4466876522971,80.97225842177782,23.553860957432377,approximate district centroid
+Madhya Pradesh,Gwalior,madhya pradesh|gwalior,76128533B90551733723251,78.14866872441542,26.037657275407717,approximate district centroid
+Madhya Pradesh,Damoh,madhya pradesh|damoh,76128533B44250373880839,79.53131043374158,23.80882600222018,approximate district centroid
+Madhya Pradesh,Dhar,madhya pradesh|dhar,76128533B42880544505675,75.10572264894905,22.49479527494312,approximate district centroid
+Madhya Pradesh,Katni,madhya pradesh|katni,76128533B16674973717653,80.4082324978571,23.751277986215563,approximate district centroid
+Madhya Pradesh,Sidhi,madhya pradesh|sidhi,76128533B53791014455989,81.82592117070692,24.213474084363952,approximate district centroid
+Madhya Pradesh,Alirajpur,madhya pradesh|alirajpur,76128533B35167844027544,74.36504767303035,22.312466679868184,approximate district centroid
+Madhya Pradesh,Singrauli,madhya pradesh|singrauli,76128533B50014751336341,82.40731145397186,24.216764348185226,approximate district centroid
+Madhya Pradesh,Bhopal,madhya pradesh|bhopal,76128533B22439249004073,77.39300724789373,23.467709240741286,approximate district centroid
+Madhya Pradesh,Rajgarh,madhya pradesh|rajgarh,76128533B28521131010314,76.73346246887745,23.860349741728403,approximate district centroid
+Madhya Pradesh,Mandla,madhya pradesh|mandla,76128533B79087524886024,80.50141350065863,22.63759503623611,approximate district centroid
+Madhya Pradesh,Shajapur,madhya pradesh|shajapur,76128533B30477486088156,76.56259005949376,23.380911226674634,approximate district centroid
+Madhya Pradesh,Shivpuri,madhya pradesh|shivpuri,76128533B66335428496945,77.81102172482126,25.360884367699953,approximate district centroid
+Madhya Pradesh,Datia,madhya pradesh|datia,76128533B80958502091898,78.61506718427543,25.838347838032057,approximate district centroid
+Madhya Pradesh,Burhanpur,madhya pradesh|burhanpur,76128533B37096001761063,76.3727609825701,21.363478983867203,approximate district centroid
+Madhya Pradesh,Anuppur,madhya pradesh|anuppur,76128533B25468964623139,81.67486182951534,23.03974735245106,approximate district centroid
+Madhya Pradesh,Shahdol,madhya pradesh|shahdol,76128533B79303776608295,81.4745581904575,23.620376156827763,approximate district centroid
+Madhya Pradesh,Vidisha,madhya pradesh|vidisha,76128533B64834018186186,77.81470236488171,23.890054156336713,approximate district centroid
+Himachal Pradesh,Una,himachal pradesh|una,76128533B75262864015847,76.21124795754457,31.580118776930824,approximate district centroid
+Himachal Pradesh,Solan,himachal pradesh|solan,76128533B58569599021232,76.91032373741679,31.044681082638363,approximate district centroid
+Himachal Pradesh,Sirmaur,himachal pradesh|sirmaur,76128533B11802210119774,77.43240566317823,30.665651083673442,approximate district centroid
+Himachal Pradesh,Kinnaur,himachal pradesh|kinnaur,76128533B50011981829203,78.41343131948497,31.595270450449103,approximate district centroid
+Himachal Pradesh,Kullu,himachal pradesh|kullu,76128533B97425778881707,77.400880424817,31.904104971276137,approximate district centroid
+Himachal Pradesh,Chamba,himachal pradesh|chamba,76128533B58537895532859,76.35384918212323,32.67673637028745,approximate district centroid
+Himachal Pradesh,Shimla,himachal pradesh|shimla,76128533B77537928419507,77.63486820943916,31.19613298009002,approximate district centroid
+Himachal Pradesh,Bilaspur,himachal pradesh|bilaspur,76128533B85695392289827,76.67285719298992,31.371873520462174,approximate district centroid
+Himachal Pradesh,Kangra,himachal pradesh|kangra,76128533B13697452453823,76.31889911216362,32.10857608585249,approximate district centroid
+Himachal Pradesh,Lahul & Spiti,himachal pradesh|lahul and spiti,76128533B75359793481950,77.6167230183123,32.48012354104282,approximate district centroid
+Himachal Pradesh,Mandi,himachal pradesh|mandi,76128533B23735146933631,76.99378100885956,31.638094037074012,approximate district centroid
+Himachal Pradesh,Hamirpur,himachal pradesh|hamirpur,76128533B35956162202704,76.5265450225155,31.66770484294737,approximate district centroid
+Ladakh,DATA NOT AVAILABLE,ladakh|data not available,76128533B2782141712775,74.9234337278615,35.56309716195194,approximate district centroid
+Jammu & Kashmir,Anantnag,jammu and kashmir|anantnag,76128533B6393836306469,75.33442704400541,33.80997422894955,approximate district centroid
+Jammu & Kashmir,Baramula,jammu and kashmir|baramula,76128533B15567489974292,74.33556488501983,34.1129697257336,approximate district centroid
+Jammu & Kashmir,Kulgam,jammu and kashmir|kulgam,76128533B87327155385261,74.87486459652014,33.57814264205694,approximate district centroid
+Jammu & Kashmir,Shupiyan,jammu and kashmir|shupiyan,76128533B37825396764028,74.83310854051254,33.70187539278221,approximate district centroid
+Jammu & Kashmir,Reasi,jammu and kashmir|reasi,76128533B50784044604286,74.85130183524264,33.21984691608325,approximate district centroid
+Jammu & Kashmir,Rajouri,jammu and kashmir|rajouri,76128533B45655211862788,74.3919302255263,33.24391436057047,approximate district centroid
+Jammu & Kashmir,Jammu,jammu and kashmir|jammu,76128533B3371867518692,74.74714929817883,32.786056172474524,approximate district centroid
+Ladakh,Leh(Ladakh),ladakh|leh ladakh,76128533B57183548666997,78.42890870311459,34.33297457650972,approximate district centroid
+Jammu & Kashmir,Srinagar,jammu and kashmir|srinagar,76128533B32249045995424,74.91975284307959,34.08293710742917,approximate district centroid
+Jammu & Kashmir,Doda,jammu and kashmir|doda,76128533B48708628358161,75.7176488780797,33.093093473785984,approximate district centroid
+Jammu & Kashmir,Pulwama,jammu and kashmir|pulwama,76128533B74958462315105,75.0366846122007,33.91041695979831,approximate district centroid
+Jammu & Kashmir,Ramban,jammu and kashmir|ramban,76128533B92985585225784,75.22020355652985,33.31585745394169,approximate district centroid
+Jammu & Kashmir,Ganderbal,jammu and kashmir|ganderbal,76128533B20504715877560,75.02878454723115,34.261049898815536,approximate district centroid
+Jammu & Kashmir,Udhampur,jammu and kashmir|udhampur,76128533B31127900859310,75.2858015994888,32.89843403476377,approximate district centroid
+Jammu & Kashmir,Badgam,jammu and kashmir|badgam,76128533B88214376170788,74.67975342354123,33.88007449444303,approximate district centroid
+Jammu & Kashmir,Punch,jammu and kashmir|punch,76128533B32998994032811,74.28970968261238,33.681246488322074,approximate district centroid
+Jammu & Kashmir,Kupwara,jammu and kashmir|kupwara,76128533B68195849750399,74.18909581093573,34.49332358282633,approximate district centroid
+Jammu & Kashmir,Samba,jammu and kashmir|samba,76128533B49429513424897,75.05971711568579,32.60827823775754,approximate district centroid
+Jammu & Kashmir,Bandipore,jammu and kashmir|bandipore,76128533B41744580856133,74.8363440774376,34.486216783726675,approximate district centroid
+Jammu & Kashmir,Kathua,jammu and kashmir|kathua,76128533B79652855441225,75.57000061182677,32.57633523146266,approximate district centroid
+Ladakh,Kargil,ladakh|kargil,76128533B47664895117076,76.47082118582468,33.90851692698517,approximate district centroid
+Jammu & Kashmir,Kishtwar,jammu and kashmir|kishtwar,76128533B20458430922604,75.964991618407,33.54931826671406,approximate district centroid
+Dadra and Nagar Haveli and Daman and Diu,Daman,dadra and nagar haveli and daman and diu|daman,76128533B15180319517641,72.86339699401196,20.411269307391525,approximate district centroid
+Dadra and Nagar Haveli and Daman and Diu,Diu,dadra and nagar haveli and daman and diu|diu,76128533B56857410767766,70.93751480741604,20.72380245080005,approximate district centroid
+Gujarat,Bhavnagar,gujarat|bhavnagar,76128533B93450974047240,71.90073431307559,21.571670853237805,approximate district centroid
+Gujarat,Ahmadabad,gujarat|ahmadabad,76128533B93113981386565,72.24774386705248,22.761087559557858,approximate district centroid
+Gujarat,Chhota Udaipur,gujarat|chhota udaipur,76128533B69417260894674,73.8747621307518,22.218394630699553,approximate district centroid
+Gujarat,Batod,gujarat|batod,76128533B48885555323596,71.69560013505982,22.115569924648806,approximate district centroid
+Gujarat,Vadodara,gujarat|vadodara,76128533B33151011563565,73.23273561335101,22.245412503035258,approximate district centroid
+Gujarat,Aravali,gujarat|aravali,76128533B62153454383166,73.33037748712896,23.47152819301434,approximate district centroid
+Gujarat,Sabar Kantha,gujarat|sabar kantha,76128533B35129325000613,73.03533799302764,23.80728961189051,approximate district centroid
+Gujarat,Banas Kantha,gujarat|banas kantha,76128533B52902360321344,72.03320258116774,24.28395012776032,approximate district centroid
+Gujarat,Surendranagar,gujarat|surendranagar,76128533B7851306475665,71.59197348185029,22.7720266949118,approximate district centroid
+Gujarat,Anand,gujarat|anand,76128533B69438085511257,72.7923386388295,22.457212949419972,approximate district centroid
+Gujarat,Narmada,gujarat|narmada,76128533B46866455993508,73.64831484315388,21.735189913893823,approximate district centroid
+Gujarat,Amreli,gujarat|amreli,76128533B43737470294384,71.25339039233695,21.42164997898571,approximate district centroid
+Gujarat,Dohad,gujarat|dohad,76128533B70576899889534,74.11521090735282,22.861374756035232,approximate district centroid
+Gujarat,Rajkot,gujarat|rajkot,76128533B74992405432705,70.74553541359704,22.019987469313357,approximate district centroid
+Gujarat,Kachchh,gujarat|kachchh,76128533B91881382098572,69.95887919257,23.624072759268792,approximate district centroid
+Gujarat,The Dangs,gujarat|the dangs,76128533B16271917438029,73.69897228134145,20.797851513819037,approximate district centroid
+Gujarat,Mahesana,gujarat|mahesana,76128533B81661995166840,72.46607559942986,23.608483891960102,approximate district centroid
+Gujarat,Patan,gujarat|patan,76128533B42839853072341,71.76758818909921,23.770788004875385,approximate district centroid
+Gujarat,Bharuch,gujarat|bharuch,76128533B63599385776584,72.92245806497655,21.779290221578233,approximate district centroid
+Gujarat,Gir Somnath,gujarat|gir somnath,76128533B45037556977273,70.77712401551976,20.963918643687744,approximate district centroid
+Gujarat,Junagadh,gujarat|junagadh,76128533B40923846274136,70.41359492167892,21.372910103572924,approximate district centroid
+Gujarat,Devbhumi Dwarka,gujarat|devbhumi dwarka,76128533B74381554567803,69.45559742982456,22.12834411464588,approximate district centroid
+Gujarat,Navsari,gujarat|navsari,76128533B6397758882978,73.09289941562466,20.813442008342037,approximate district centroid
+Gujarat,Surat,gujarat|surat,76128533B97372652494648,73.06937941690983,21.262249920894366,approximate district centroid
+Gujarat,Jamnagar,gujarat|jamnagar,76128533B35205406647638,70.20385871757918,22.31453746966196,approximate district centroid
+Gujarat,Tapi,gujarat|tapi,76128533B12519626815499,73.63406478949939,21.190301342367448,approximate district centroid
+Gujarat,Porbandar,gujarat|porbandar,76128533B84417945851362,69.77963494062246,21.65326091411742,approximate district centroid
+Gujarat,Valsad,gujarat|valsad,76128533B60261306484775,73.12162829368454,20.41790765695821,approximate district centroid
+Gujarat,Gandhinagar,gujarat|gandhinagar,76128533B7606365706860,72.6987108420101,23.252919591577804,approximate district centroid
+Gujarat,Mahisagar,gujarat|mahisagar,76128533B49615943426842,73.64716421385012,23.188343520070312,approximate district centroid
+Gujarat,Morbi,gujarat|morbi,76128533B2080752988715,70.91830589727384,22.83119628755689,approximate district centroid
+Gujarat,Panch Mahals,gujarat|panch mahals,76128533B16476001647323,73.62925513415496,22.720422436318195,approximate district centroid
+Gujarat,Kheda,gujarat|kheda,76128533B39046535416628,72.95452166514428,22.83767140827851,approximate district centroid
+Dadra and Nagar Haveli and Daman and Diu,Dadra & Nagar Haveli,dadra and nagar haveli and daman and diu|dadra and nagar haveli,76128533B43252171579976,73.00928398443511,20.207054999999997,approximate district centroid
+Andhra Pradesh,Prakasam,andhra pradesh|prakasam,76128533B95075104846315,79.51763208455112,15.621444276306642,approximate district centroid
+Andhra Pradesh,Krishna,andhra pradesh|krishna,76128533B4481773749911,80.80563020824229,16.565652824874974,approximate district centroid
+Andhra Pradesh,East Godavari,andhra pradesh|east godavari,76128533B29138015770556,82.01404957496521,17.194085358659937,approximate district centroid
+Andhra Pradesh,Visakhapatnam,andhra pradesh|visakhapatnam,76128533B71485440235524,82.69244207701743,17.892758658342185,approximate district centroid
+Andhra Pradesh,Sri Potti Sriramulu Nellore,andhra pradesh|sri potti sriramulu nellore,76128533B55622097933343,79.7358392970516,14.4228406891464,approximate district centroid
+Andhra Pradesh,Chittoor,andhra pradesh|chittoor,76128533B22471914548132,79.01196101962238,13.469109497879687,approximate district centroid
+Andhra Pradesh,Srikakulam,andhra pradesh|srikakulam,76128533B59405966069108,84.01910339523481,18.59682559297307,approximate district centroid
+Andhra Pradesh,Kurnool,andhra pradesh|kurnool,76128533B28294794137747,78.00685302334561,15.535138539749651,approximate district centroid
+Andhra Pradesh,Guntur,andhra pradesh|guntur,76128533B72541188260561,80.09716925860874,16.294607741688004,approximate district centroid
+Andhra Pradesh,Vizianagaram,andhra pradesh|vizianagaram,76128533B36164606132718,83.38338453925863,18.463308086224338,approximate district centroid
+Andhra Pradesh,Anantapur,andhra pradesh|anantapur,76128533B52664671961643,77.57881459417244,14.48266563093275,approximate district centroid
+Andhra Pradesh,West Godavari,andhra pradesh|west godavari,76128533B19792346411952,81.40941945782606,16.899804422856924,approximate district centroid
+Andhra Pradesh,Kadapa(YSR),andhra pradesh|kadapa ysr,76128533B72109128179340,78.77983186531677,14.465591364908578,approximate district centroid
+Jharkhand,Jamtara,jharkhand|jamtara,76128533B17261532861377,86.8929975493698,23.988948777388078,approximate district centroid
+Jharkhand,Saraikela-Kharsawan,jharkhand|saraikela kharsawan,76128533B50275440439236,85.95112923502329,22.84537247038261,approximate district centroid
+Jharkhand,Simdega,jharkhand|simdega,76128533B15601995412161,84.56732286271088,22.577372279573616,approximate district centroid
+Jharkhand,Latehar,jharkhand|latehar,76128533B35143550659673,84.43871045434514,23.715738452744915,approximate district centroid
+Jharkhand,Khunti,jharkhand|khunti,76128533B27414563922025,85.25320528182174,22.985000637196684,approximate district centroid
+Jharkhand,Pashchimi Singhbhum,jharkhand|pashchimi singhbhum,76128533B60893804631193,85.51929649818916,22.420164244154765,approximate district centroid
+Jharkhand,Hazaribagh,jharkhand|hazaribagh,76128533B1222571856670,85.41206304692868,24.039926461926033,approximate district centroid
+Jharkhand,Chatra,jharkhand|chatra,76128533B44632955875385,84.88716606329582,24.16869293572482,approximate district centroid
+Jharkhand,Purbi Singhbhum,jharkhand|purbi singhbhum,76128533B18931932305748,86.45219467229859,22.583001593188726,approximate district centroid
+Jharkhand,Kodarma,jharkhand|kodarma,76128533B43180268042348,85.63336904155943,24.484976777016318,approximate district centroid
+Jharkhand,Giridih,jharkhand|giridih,76128533B75529869544465,86.09534682859008,24.295494989752193,approximate district centroid
+Jharkhand,Lohardaga,jharkhand|lohardaga,76128533B35439951183692,84.65444669152237,23.468140347236577,approximate district centroid
+Jharkhand,Sahibganj,jharkhand|sahibganj,76128533B49805675626253,87.68665877656734,25.004464564825618,approximate district centroid
+Jharkhand,Godda,jharkhand|godda,76128533B58697472287618,87.31684460665626,24.866641152572996,approximate district centroid
+Jharkhand,Palamu,jharkhand|palamu,76128533B6050540865870,84.16924143146477,24.203056580649477,approximate district centroid
+Jharkhand,Dhanbad,jharkhand|dhanbad,76128533B94847743365739,86.47159587753254,23.829650006072285,approximate district centroid
+Jharkhand,Dumka,jharkhand|dumka,76128533B18802630191461,87.26609493326073,24.3200077816534,approximate district centroid
+Jharkhand,Bokaro,jharkhand|bokaro,76128533B30016122738302,85.9771351041598,23.694194578628565,approximate district centroid
+Jharkhand,Deoghar,jharkhand|deoghar,76128533B90068096507942,86.74432094303256,24.33686384371631,approximate district centroid
+Jharkhand,Gumla,jharkhand|gumla,76128533B80916614857890,84.52464878356678,23.0880170079007,approximate district centroid
+Jharkhand,Ramgarh,jharkhand|ramgarh,76128533B79263581040575,85.5606851388983,23.628796039670725,approximate district centroid
+Jharkhand,Garhwa,jharkhand|garhwa,76128533B12294379827032,83.70025895486623,24.098891754166953,approximate district centroid
+Jharkhand,Ranchi,jharkhand|ranchi,76128533B71439508543442,85.37415849890922,23.326559689587214,approximate district centroid
+Jharkhand,Pakur,jharkhand|pakur,76128533B45381195840581,87.66343210768545,24.563758452953355,approximate district centroid
+Bihar,Arwal,bihar|arwal,76128533B45623818137574,84.70631282345154,25.175736125256726,approximate district centroid
+Bihar,Bhagalpur,bihar|bhagalpur,76128533B83462627230182,87.08048369304572,25.26480679023543,approximate district centroid
+Bihar,Purnia,bihar|purnia,76128533B32499449492865,87.41595936454422,25.814032494859596,approximate district centroid
+Bihar,Madhepura,bihar|madhepura,76128533B29293163114565,86.89597541443901,25.8066174547812,approximate district centroid
+Bihar,Kishanganj,bihar|kishanganj,76128533B65773363805797,87.9336385318244,26.29840503826134,approximate district centroid
+Bihar,Gaya,bihar|gaya,76128533B91871300208785,84.94961000301579,24.705617712395693,approximate district centroid
+Bihar,Banka,bihar|banka,76128533B54517225652088,86.83509358196272,24.85107552852896,approximate district centroid
+Bihar,Aurangabad,bihar|aurangabad,76128533B21485639457044,84.42306985174302,24.79844185565881,approximate district centroid
+Bihar,Nawada,bihar|nawada,76128533B36625800127334,85.59125846794016,24.823215859244563,approximate district centroid
+Bihar,Araria,bihar|araria,76128533B4745348385341,87.3532125258929,26.190163289213633,approximate district centroid
+Bihar,Pashchim Champaran,bihar|pashchim champaran,76128533B17762399278073,84.34213730440152,27.07945030115401,approximate district centroid
+Bihar,Muzaffarpur,bihar|muzaffarpur,76128533B88481188307630,85.31878777265553,26.157543679761915,approximate district centroid
+Bihar,Saran,bihar|saran,76128533B19903856317609,84.81564111334738,25.913214622510562,approximate district centroid
+Bihar,Sheikhpura,bihar|sheikhpura,76128533B29672216830072,85.85277047065662,25.115251378426503,approximate district centroid
+Bihar,Jehanabad,bihar|jehanabad,76128533B24101991435637,85.0300913826794,25.159683537425703,approximate district centroid
+Bihar,Saharsa,bihar|saharsa,76128533B24755983727265,86.57159975131997,25.817703199364804,approximate district centroid
+Bihar,Gopalganj,bihar|gopalganj,76128533B93214480696409,84.36438870529396,26.435516243803168,approximate district centroid
+Bihar,Vaishali,bihar|vaishali,76128533B91445917652173,85.36077119000157,25.777708702241434,approximate district centroid
+Bihar,Siwan,bihar|siwan,76128533B14033116794334,84.35986086298625,26.156163830942894,approximate district centroid
+Bihar,Sheohar,bihar|sheohar,76128533B74961596993088,85.31201518239688,26.491480915712515,approximate district centroid
+Bihar,Buxar,bihar|buxar,76128533B12244320360965,84.08260362202066,25.482963518021993,approximate district centroid
+Bihar,Madhubani,bihar|madhubani,76128533B90384580518633,86.22235985520537,26.4023647146769,approximate district centroid
+Bihar,Supaul,bihar|supaul,76128533B62794162648247,86.80568697747948,26.24677623402656,approximate district centroid
+Bihar,Patna,bihar|patna,76128533B60721316645780,85.22783031659188,25.457315086209412,approximate district centroid
+Bihar,Bhojpur,bihar|bhojpur,76128533B66426066081507,84.53823392440381,25.478805817857413,approximate district centroid
+Bihar,Darbhanga,bihar|darbhanga,76128533B12694285477701,86.04780209022212,26.087191739247977,approximate district centroid
+Bihar,Samastipur,bihar|samastipur,76128533B66790149147330,85.8579994805859,25.775604739493193,approximate district centroid
+Bihar,Kaimur (Bhabua),bihar|kaimur bhabua,76128533B78904410352326,83.60379742078108,24.989894200148154,approximate district centroid
+Bihar,Rohtas,bihar|rohtas,76128533B33458049385696,84.0246058110957,24.981550627226348,approximate district centroid
+Bihar,Khagaria,bihar|khagaria,76128533B78970756356546,86.58624323161328,25.51297801772253,approximate district centroid
+Bihar,Munger,bihar|munger,76128533B40868676647207,86.51326022824583,25.204531407890016,approximate district centroid
+Bihar,Sitamarhi,bihar|sitamarhi,76128533B21922686388534,85.55853887037676,26.58773489372849,approximate district centroid
+Bihar,Purba Champaran,bihar|purba champaran,76128533B49017555803526,84.91691716978187,26.606142323323215,approximate district centroid
+Bihar,Lakhisarai,bihar|lakhisarai,76128533B98985252129882,86.12040909404682,25.148315777302056,approximate district centroid
+Bihar,Jamui,bihar|jamui,76128533B16781044866906,86.28882401062677,24.781752513141903,approximate district centroid
+Bihar,Begusarai,bihar|begusarai,76128533B5855800361016,86.11290147403975,25.488360213813408,approximate district centroid
+Bihar,Nalanda,bihar|nalanda,76128533B51363853289247,85.45664747816339,25.21712383446418,approximate district centroid
+Bihar,Katihar,bihar|katihar,76128533B27432148084533,87.64701368329604,25.546585243866723,approximate district centroid
+Haryana,Gurgaon,haryana|gurgaon,76128533B67580812983244,76.9401559055423,28.37018266699877,approximate district centroid
+Haryana,Yamunanagar,haryana|yamunanagar,76128533B23956636471502,77.30308320120628,30.233989970405034,approximate district centroid
+Haryana,Palwal,haryana|palwal,76128533B71088079535368,77.3371867306989,28.06286009780454,approximate district centroid
+Haryana,Panchkula,haryana|panchkula,76128533B58876508630362,76.97701349930483,30.681292267949164,approximate district centroid
+Haryana,Mewat,haryana|mewat,76128533B80016894369263,77.05101128398405,27.987561691451752,approximate district centroid
+Haryana,Jhajjar,haryana|jhajjar,76128533B70554191137208,76.6508429504368,28.60769775744005,approximate district centroid
+Haryana,Bhiwani,haryana|bhiwani,76128533B42646400584570,75.96616926371233,28.717738061660402,approximate district centroid
+Haryana,Kaithal,haryana|kaithal,76128533B64596101949699,76.4170442443173,29.81205698466412,approximate district centroid
+Haryana,Sonipat,haryana|sonipat,76128533B69536039643660,76.87827779445013,29.060276955188527,approximate district centroid
+Haryana,Karnal,haryana|karnal,76128533B6330405394721,76.89486871073805,29.687971179833628,approximate district centroid
+Haryana,Kurukshetra,haryana|kurukshetra,76128533B94710820075529,76.78499102792249,30.039225069444363,approximate district centroid
+Haryana,Jind,haryana|jind,76128533B45106682783501,76.30787005277395,29.433607142669636,approximate district centroid
+Haryana,Panipat,haryana|panipat,76128533B86048662040782,76.9269216882411,29.33331926793569,approximate district centroid
+Haryana,Mahendragarh,haryana|mahendragarh,76128533B64161607349718,76.13942503205408,28.17040375318515,approximate district centroid
+Haryana,Fatehabad,haryana|fatehabad,76128533B10727492375508,75.58057912462931,29.575846481200724,approximate district centroid
+Haryana,Faridabad,haryana|faridabad,76128533B40638696154891,77.34520173899699,28.351103988955842,approximate district centroid
+Haryana,Sirsa,haryana|sirsa,76128533B84837672903805,74.90137315228495,29.614625325380132,approximate district centroid
+Haryana,Hisar,haryana|hisar,76128533B22732185131019,75.8159399845783,29.215555637421623,approximate district centroid
+Haryana,Rewari,haryana|rewari,76128533B22722327711505,76.54168503052941,28.237245491880376,approximate district centroid
+Haryana,Rohtak,haryana|rohtak,76128533B12244045944458,76.52821131093842,28.912198811039577,approximate district centroid
+Haryana,Ambala,haryana|ambala,76128533B95049353851516,76.94225953222933,30.324767034623605,approximate district centroid
+Chandigarh,Chandigarh,chandigarh|chandigarh,76128533B56050914259601,76.78115734881548,30.72663260948552,approximate district centroid
+Goa,North Goa,goa|north goa,76128533B1711704044407,73.98205335153615,15.55067056362313,approximate district centroid
+Goa,South Goa,goa|south goa,76128533B63117839967753,74.11823165615253,15.19525987117241,approximate district centroid
+Andaman & Nicobar,North  & Middle Andaman,andaman and nicobar|north and middle andaman,76128533B28397307540277,92.86925906192494,12.8409228910277,approximate district centroid
+Andaman & Nicobar,South Andaman,andaman and nicobar|south andaman,76128533B22587307937261,92.64174338424935,11.505324534761488,approximate district centroid
+Andaman & Nicobar,Nicobars,andaman and nicobar|nicobars,76128533B33103505211400,93.81072910586904,6.99687,approximate district centroid
+Arunachal Pradesh,Lohit,arunachal pradesh|lohit,76128533B6828791241172,96.3145673694476,27.888610013092215,approximate district centroid
+Arunachal Pradesh,West Siang,arunachal pradesh|west siang,76128533B95764075909869,94.65760909374796,28.25868143060288,approximate district centroid
+Arunachal Pradesh,Upper Subansiri,arunachal pradesh|upper subansiri,76128533B84689409020934,93.92526329863026,28.294070953178633,approximate district centroid
+Arunachal Pradesh,Changlang,arunachal pradesh|changlang,76128533B9558749744242,96.35451459840839,27.37420897984447,approximate district centroid
+Arunachal Pradesh,Longding,arunachal pradesh|longding,76128533B22715430000002,95.31648913272896,26.864220360344028,approximate district centroid
+Arunachal Pradesh,Lower Subansiri,arunachal pradesh|lower subansiri,76128533B90913053845537,93.7706642151104,27.5535162207521,approximate district centroid
+Arunachal Pradesh,East Kameng,arunachal pradesh|east kameng,76128533B76129461078086,92.92555071381793,27.593748073617085,approximate district centroid
+Arunachal Pradesh,Upper Siang,arunachal pradesh|upper siang,76128533B76058958071350,94.92598770129507,28.82004008579121,approximate district centroid
+Arunachal Pradesh,Anjaw,arunachal pradesh|anjaw,76128533B55878637000592,96.84264572739882,28.07069854581161,approximate district centroid
+Arunachal Pradesh,Siang,arunachal pradesh|siang,76128533B95910687666425,94.99448670299138,28.299191981012672,approximate district centroid
+Arunachal Pradesh,Dibang Valley,arunachal pradesh|dibang valley,76128533B11651252780045,95.91162903225053,28.85704913045457,approximate district centroid
+Arunachal Pradesh,Kurung Kumey,arunachal pradesh|kurung kumey,76128533B31405919461443,93.22977275253902,28.002331637589055,approximate district centroid
+Arunachal Pradesh,West Kameng,arunachal pradesh|west kameng,76128533B61235952222315,92.38636928884708,27.295268857675133,approximate district centroid
+Arunachal Pradesh,Lower Dibang Valley,arunachal pradesh|lower dibang valley,76128533B38784530776316,95.86063821998415,28.24599272190778,approximate district centroid
+Arunachal Pradesh,Tawang,arunachal pradesh|tawang,76128533B18668117085772,91.95256762813435,27.65259279983606,approximate district centroid
+Arunachal Pradesh,Papum Pare,arunachal pradesh|papum pare,76128533B17472905712757,93.61323405008582,27.28347781567221,approximate district centroid
+Assam,Goalpara,assam|goalpara,76128533B91472319248603,90.6047588035792,26.055013445098517,approximate district centroid
+Assam,Nalbari,assam|nalbari,76128533B40995085026980,91.39048819414305,26.369860450062667,approximate district centroid
+Assam,Dhubri,assam|dhubri,76128533B25835998628545,90.04995187607483,26.181687173695924,approximate district centroid
+Assam,Sivasagar,assam|sivasagar,76128533B21722277889516,94.66069645936516,26.960991750822025,approximate district centroid
+Assam,Karimganj,assam|karimganj,76128533B23092176497025,92.38136385479383,24.57685120969188,approximate district centroid
+Assam,Tinsukia,assam|tinsukia,76128533B8920527783032,95.61780098621334,27.585446632357094,approximate district centroid
+Assam,Hailakandi,assam|hailakandi,76128533B16749627383755,92.58882510462635,24.492621957305136,approximate district centroid
+Assam,Chirang,assam|chirang,76128533B56012535339305,90.62689652207095,26.651914862304707,approximate district centroid
+Assam,Dhemaji,assam|dhemaji,76128533B50650763703739,94.7634389684974,27.574113075609514,approximate district centroid
+Assam,Morigaon,assam|morigaon,76128533B17968019348564,92.28025864168455,26.277957658465358,approximate district centroid
+Assam,Karbi Anglong East,assam|karbi anglong east,76128533B38548995376745,93.40708166195701,26.1518529760903,approximate district centroid
+Assam,Lakhimpur,assam|lakhimpur,76128533B85627242103654,94.11876632955891,27.165368351579783,approximate district centroid
+Assam,Bongaigaon,assam|bongaigaon,76128533B46490409917345,90.62370551571762,26.371557724770835,approximate district centroid
+Assam,Baksa,assam|baksa,76128533B8221925175605,91.36089394006692,26.661941404463416,approximate district centroid
+Assam,Nagaon,assam|nagaon,76128533B13437137070957,92.76208616178701,26.362927793294364,approximate district centroid
+Assam,Cachar,assam|cachar,76128533B26964150246712,92.85399582191772,24.81145339725058,approximate district centroid
+Assam,Darrang,assam|darrang,76128533B96719327593873,92.05061437013772,26.44910480939183,approximate district centroid
+Assam,Kamrup,assam|kamrup,76128533B66682530790248,91.40253366833434,26.108381390926134,approximate district centroid
+Assam,Dibrugarh,assam|dibrugarh,76128533B57825981663822,95.04566644719867,27.350424764506357,approximate district centroid
+Assam,Barpeta,assam|barpeta,76128533B47772746709007,91.00320913384648,26.342567772881452,approximate district centroid
+Assam,Sonitpur,assam|sonitpur,76128533B41005496708834,92.71091513529586,26.759484034435587,approximate district centroid
+Assam,Udalguri,assam|udalguri,76128533B20307518801538,92.03623941280114,26.727483275068632,approximate district centroid
+Assam,Golaghat,assam|golaghat,76128533B55519385298440,93.82791797744281,26.44257195124071,approximate district centroid
+Assam,Kamrup Metropolitan,assam|kamrup metropolitan,76128533B38230828972906,92.01944020135834,26.07268,approximate district centroid
+Assam,Dima Hasao,assam|dima hasao,76128533B66125202864966,93.03289721868651,25.37730650570145,approximate district centroid
+Assam,Kokrajhar,assam|kokrajhar,76128533B91480770176940,90.14220246311781,26.533130108780682,approximate district centroid
+Assam,Jorhat,assam|jorhat,76128533B334793883930,94.27597295116473,26.697017624976006,approximate district centroid
+Andhra Pradesh,Yanam,andhra pradesh|yanam,76128533B83105693975079,82.27490575482308,16.696388167969324,approximate district centroid
+Puducherry,Karaikal,puducherry|karaikal,76128533B62624361588317,79.83263104851811,10.923733702387072,approximate district centroid
+Puducherry,Puducherry,puducherry|puducherry,76128533B29873478326363,79.78180127238795,11.923805,approximate district centroid
+Puducherry,Mahe,puducherry|mahe,76128533B41246169049488,75.54069239058052,11.725689771655267,approximate district centroid
+Mizoram,Lunglei,mizoram|lunglei,76128533B97836280165555,92.64945932538076,22.979498693325798,approximate district centroid
+Mizoram,Kolasib,mizoram|kolasib,76128533B38141181853016,92.71860433167,24.14414068279772,approximate district centroid
+Mizoram,Lawngtlai,mizoram|lawngtlai,76128533B70210707786180,92.77128248819876,22.44398817322916,approximate district centroid
+Mizoram,Saiha,mizoram|saiha,76128533B35468154415031,92.99833187424667,22.290441259407995,approximate district centroid
+Mizoram,Champhai,mizoram|champhai,76128533B39039541714099,93.25937585349263,23.19601463350002,approximate district centroid
+Mizoram,Serchhip,mizoram|serchhip,76128533B49456368048033,92.93682943332155,23.288989651570674,approximate district centroid
+Mizoram,Aizawl,mizoram|aizawl,76128533B34203923268864,92.84515600262282,23.801234591948944,approximate district centroid
+Mizoram,Mamit,mizoram|mamit,76128533B77336742344288,92.45423961817349,23.751638604497558,approximate district centroid
+Manipur,Chandel,manipur|chandel,76128533B59855617266389,94.01602632222092,24.13772921272669,approximate district centroid
+Manipur,Tamenglong,manipur|tamenglong,76128533B11421856387892,93.54243628040125,25.04618720582037,approximate district centroid
+Manipur,Ukhrul,manipur|ukhrul,76128533B44190672061408,94.43278623197503,25.230595862590583,approximate district centroid
+Manipur,Bishnupur,manipur|bishnupur,76128533B14403163214152,93.79528435464739,24.533369056244755,approximate district centroid
+Manipur,Churachandpur,manipur|churachandpur,76128533B50969226102213,93.60155636713667,24.28563589674901,approximate district centroid
+Manipur,Thoubal,manipur|thoubal,76128533B44197302080139,94.01292247937619,24.61912964820328,approximate district centroid
+Manipur,Imphal East,manipur|imphal east,76128533B30779259886340,94.01044880883185,24.838510827681276,approximate district centroid
+Manipur,Kangpokpi,manipur|kangpokpi,76128533B56326354019534,93.94268866662713,25.00284103294244,approximate district centroid
+Manipur,Imphal West,manipur|imphal west,76128533B99807650893733,93.86667895366143,24.772480320495816,approximate district centroid
+Nagaland,Mon,nagaland|mon,76128533B23611090346849,95.02302629874141,26.672481046594566,approximate district centroid
+Nagaland,Tuensang,nagaland|tuensang,76128533B82052450002431,94.89091408500411,26.16935569184284,approximate district centroid
+Nagaland,Mokokchung,nagaland|mokokchung,76128533B82793215586362,94.53794069122311,26.479646923739036,approximate district centroid
+Nagaland,Longleng,nagaland|longleng,76128533B66411945144923,94.80954013631711,26.57129248571052,approximate district centroid
+Manipur,Phek,manipur|phek,76128533B13733639953372,94.54507144721856,25.649115411380894,approximate district centroid
+Nagaland,Kohima,nagaland|kohima,76128533B53671786151110,94.1069313508481,25.77391327786835,approximate district centroid
+Nagaland,Wokha,nagaland|wokha,76128533B67210465807627,94.20160799331215,26.203449699955648,approximate district centroid
+Nagaland,Zunheboto,nagaland|zunheboto,76128533B58058152513003,94.48894689191785,26.006137232368058,approximate district centroid
+Nagaland,Kiphire,nagaland|kiphire,76128533B49100243723360,94.83510095395495,25.834343584658804,approximate district centroid
+Nagaland,Dimapur,nagaland|dimapur,76128533B85747247216737,93.79685503815833,25.794290011726655,approximate district centroid
+Nagaland,Peren,nagaland|peren,76128533B2970909480221,93.62136531920565,25.49865751795819,approximate district centroid
+Tripura,Khowai,tripura|khowai,76128533B67044589012853,91.66365990001019,23.941254307895438,approximate district centroid
+Tripura,Sipahijula,tripura|sipahijula,76128533B43965372582859,91.3323331611107,23.584606427663076,approximate district centroid
+Tripura,West Tripura,tripura|west tripura,76128533B97225684979956,91.40250944715794,23.890251187813767,approximate district centroid
+Tripura,Dhalai,tripura|dhalai,76128533B42970684683247,91.92690492638273,23.844940416718405,approximate district centroid
+Tripura,Unokoti,tripura|unokoti,76128533B4720703924950,92.0361801614779,24.19701013569119,approximate district centroid
+Tripura,North Tripura,tripura|north tripura,76128533B77134386587213,92.20793193881606,24.10392796923853,approximate district centroid
+Tripura,Gomati,tripura|gomati,76128533B94126463611805,91.63393778534265,23.520677564038273,approximate district centroid
+Tripura,South Tripura,tripura|south tripura,76128533B67748245133340,91.58252774166358,23.201213994548084,approximate district centroid
+Meghalaya,South Garo Hills,meghalaya|south garo hills,76128533B79750857313751,90.57750186287606,25.309291596001167,approximate district centroid
+Meghalaya,Ribhoi,meghalaya|ribhoi,76128533B70570208114113,91.88220269003267,25.870002004121684,approximate district centroid
+Meghalaya,East Khasi Hills,meghalaya|east khasi hills,76128533B49246671500878,91.81168934281786,25.386046296980485,approximate district centroid
+Meghalaya,West Khasi Hills,meghalaya|west khasi hills,76128533B42153891534463,91.2607482570928,25.59349432315403,approximate district centroid
+Meghalaya,South West Khasi Hills,meghalaya|south west khasi hills,76128533B27102120636500,91.26421981417008,25.31752834889953,approximate district centroid
+Meghalaya,West Garo Hills,meghalaya|west garo hills,76128533B96195300293897,90.19108373655106,25.629216085953395,approximate district centroid
+Meghalaya,South West Garo Hills,meghalaya|south west garo hills,76128533B52906466328910,89.95012347962846,25.445550134832,approximate district centroid
+Meghalaya,East Jaintia Hills,meghalaya|east jaintia hills,76128533B70185077694103,92.46518891727062,25.272824558459135,approximate district centroid
+Meghalaya,West Jaintia Hills,meghalaya|west jaintia hills,76128533B84622469201834,92.2750099700403,25.483780400886648,approximate district centroid
+Meghalaya,East Garo Hills,meghalaya|east garo hills,76128533B40535123096970,90.63529666015627,25.642018514687642,approximate district centroid
+Meghalaya,North Garo Hills,meghalaya|north garo hills,76128533B35759455556328,90.69881404024717,25.87077059424786,approximate district centroid
+Chhattisgarh,Bemetra,chhattisgarh|bemetra,76128533B73736605657091,81.4982124320728,21.685052166668584,approximate district centroid
+Chhattisgarh,Bastar,chhattisgarh|bastar,76128533B47840093719460,81.87601599713594,19.106506565126733,approximate district centroid
+Chhattisgarh,Mungeli,chhattisgarh|mungeli,76128533B17292264941997,81.71394378222884,22.188879483875628,approximate district centroid
+Chhattisgarh,Bilaspur,chhattisgarh|bilaspur,76128533B81964529079574,82.08151727737015,22.17793855175532,approximate district centroid
+Chhattisgarh,Gariaband,chhattisgarh|gariaband,76128533B93063337202124,82.23541653332745,20.450867258317203,approximate district centroid
+Chhattisgarh,Kabeerdham,chhattisgarh|kabeerdham,76128533B48077510234542,81.22479080641898,22.09084451512883,approximate district centroid
+Chhattisgarh,Sukma,chhattisgarh|sukma,76128533B53316015271969,81.38399237046127,18.291987034023506,approximate district centroid
+Chhattisgarh,Uttar Bastar Kanker,chhattisgarh|uttar bastar kanker,76128533B26755490628656,81.12089577165746,20.137203615005983,approximate district centroid
+Chhattisgarh,Dakshin Bastar Dantewada,chhattisgarh|dakshin bastar dantewada,76128533B14292125820380,81.3896166599069,18.832016578926552,approximate district centroid
+Chhattisgarh,Surguja,chhattisgarh|surguja,76128533B52487813780503,83.1234885604557,22.94050476403596,approximate district centroid
+Chhattisgarh,Balrampur,chhattisgarh|balrampur,76128533B14598081584747,83.36427431894094,23.60281882947415,approximate district centroid
+Chhattisgarh,Kondagaon,chhattisgarh|kondagaon,76128533B12144400448811,81.66222129064265,19.740926778031344,approximate district centroid
+Chhattisgarh,Narayanpur,chhattisgarh|narayanpur,76128533B89979485471283,81.08914019338755,19.567314038199413,approximate district centroid
+Chhattisgarh,Durg,chhattisgarh|durg,76128533B15993411864574,81.38535024911378,21.213389828351666,approximate district centroid
+Chhattisgarh,Surajpur,chhattisgarh|surajpur,76128533B46979893461805,83.0153755879146,23.404385845169916,approximate district centroid
+Chhattisgarh,Bijapur,chhattisgarh|bijapur,76128533B66145460152555,80.79431813191957,18.855506722626718,approximate district centroid
+Chhattisgarh,Raipur,chhattisgarh|raipur,76128533B57691508962219,81.8203049299982,21.284527823259378,approximate district centroid
+Chhattisgarh,Baloda Bazar,chhattisgarh|baloda bazar,76128533B54306414631532,82.30810820147455,21.553992751183127,approximate district centroid
+Chhattisgarh,Balod,chhattisgarh|balod,76128533B90169585758701,81.18871354929118,20.738523566543563,approximate district centroid
+Chhattisgarh,Koriya,chhattisgarh|koriya,76128533B1621599562140,82.23827457796803,23.46742651203824,approximate district centroid
+Chhattisgarh,Dhamtari,chhattisgarh|dhamtari,76128533B71714250401862,81.81104693578898,20.556712264350317,approximate district centroid
+Chhattisgarh,Korba,chhattisgarh|korba,76128533B89438858641946,82.61179620629507,22.531848905390166,approximate district centroid
+Chhattisgarh,Raigarh,chhattisgarh|raigarh,76128533B67018657649043,83.3082230070805,22.08591484785456,approximate district centroid
+Chhattisgarh,Jashpur,chhattisgarh|jashpur,76128533B53609934827566,83.86623030811558,22.8008143237967,approximate district centroid
+Chhattisgarh,Mahasamund,chhattisgarh|mahasamund,76128533B9759621355294,82.60457202864289,21.20414839495232,approximate district centroid
+Chhattisgarh,Janjgir-Champa,chhattisgarh|janjgir champa,76128533B6310527412636,82.73208484364048,21.894846877485346,approximate district centroid
+Chhattisgarh,Rajnandgaon,chhattisgarh|rajnandgaon,76128533B25020556592153,80.81968308115415,21.03869967993608,approximate district centroid
+Uttarakhand,Nainital,uttarakhand|nainital,76128533B50374927918374,79.46736442265487,29.31124390396942,approximate district centroid
+Uttarakhand,Dehradun,uttarakhand|dehradun,76128533B67005208112053,77.9698960378095,30.46745947447132,approximate district centroid
+Uttarakhand,Almora,uttarakhand|almora,76128533B74917207853309,79.50405502567469,29.686388203402885,approximate district centroid
+Uttarakhand,Champawat,uttarakhand|champawat,76128533B2761749808956,80.0717800870308,29.279019844513538,approximate district centroid
+Uttarakhand,Uttarkashi,uttarakhand|uttarkashi,76128533B81694682724865,78.60763285735,30.968653235379364,approximate district centroid
+Uttarakhand,Garhwal,uttarakhand|garhwal,76128533B46926146855114,78.76572989034574,29.87705870823518,approximate district centroid
+Uttarakhand,Hardwar,uttarakhand|hardwar,76128533B87833640460819,78.00002288405301,29.87540464570498,approximate district centroid
+Uttarakhand,Rudraprayag,uttarakhand|rudraprayag,76128533B46038384763988,79.0528685652717,30.509242532956797,approximate district centroid
+Uttarakhand,Tehri Garhwal,uttarakhand|tehri garhwal,76128533B61134942989820,78.53714715148267,30.434125663653248,approximate district centroid
+Uttarakhand,Bageshwar,uttarakhand|bageshwar,76128533B64217423710469,79.85958226020459,29.989128198431708,approximate district centroid
+Uttarakhand,Pithoragarh,uttarakhand|pithoragarh,76128533B38561771925520,80.34514728074116,30.110809440567017,approximate district centroid
+Uttarakhand,Chamoli,uttarakhand|chamoli,76128533B69844709752120,79.57610807448695,30.4901100129226,approximate district centroid
+Uttarakhand,Udham Singh Nagar,uttarakhand|udham singh nagar,76128533B46531174070538,79.48561110886348,29.03669618921934,approximate district centroid
+Kerala,Kannur,kerala|kannur,76128533B41976979530466,75.5254217797722,12.00099768018418,approximate district centroid
+Kerala,Pathanamthitta,kerala|pathanamthitta,76128533B29330052395581,76.92861116183319,9.285123308373082,approximate district centroid
+Kerala,Alappuzha,kerala|alappuzha,76128533B86368264587575,76.44763433360859,9.42945265215429,approximate district centroid
+Kerala,Ernakulam,kerala|ernakulam,76128533B75519739609062,76.54630140515498,10.084083837089374,approximate district centroid
+Kerala,Kollam,kerala|kollam,76128533B61117593923933,76.87268363160452,8.962087652732666,approximate district centroid
+Kerala,Kasaragod,kerala|kasaragod,76128533B63366045987285,75.15314323965919,12.459929207432342,approximate district centroid
+Kerala,Idukki,kerala|idukki,76128533B35083559759016,77.05880426164046,9.838753624352192,approximate district centroid
+Kerala,Kozhikode,kerala|kozhikode,76128533B3985531353014,75.83435176023193,11.484262696879838,approximate district centroid
+Kerala,Kottayam,kerala|kottayam,76128533B2576169508425,76.6518523129707,9.638189631238621,approximate district centroid
+Kerala,Thrissur,kerala|thrissur,76128533B75696328527555,76.31574749701512,10.47192079226541,approximate district centroid
+Kerala,Palakkad,kerala|palakkad,76128533B19581555782120,76.55898562527551,10.795980686213237,approximate district centroid
+Kerala,Thiruvananthapuram,kerala|thiruvananthapuram,76128533B33162455176756,77.01250649356274,8.608592169387448,approximate district centroid
+Kerala,Malappuram,kerala|malappuram,76128533B83861010847920,76.15628551156114,11.132809999484685,approximate district centroid
+Kerala,Wayanad,kerala|wayanad,76128533B82539771173603,76.08737163527289,11.71089890697762,approximate district centroid
+Lakshadweep,Lakshadweep,lakshadweep|lakshadweep,76128533B41477629049356,72.04551173625825,11.160454999999999,approximate district centroid
+Sikkim,North District,sikkim|north,76128533B65820903826030,88.53078488097788,27.743257714136924,approximate district centroid
+Sikkim,South District,sikkim|south,76128533B10270619600482,88.3918567539142,27.279296305195665,approximate district centroid
+Sikkim,West District,sikkim|west,76128533B30151252629779,88.1794381260957,27.351708432883648,approximate district centroid
+Sikkim,East District,sikkim|east,76128533B67639510673366,88.67726827887805,27.292904033416516,approximate district centroid
+West Bengal,Nadia,west bengal|nadia,76128533B71390118115414,88.51635011453067,23.475343680496753,approximate district centroid
+West Bengal,Dakshin Dinajpur,west bengal|dakshin dinajpur,76128533B43049220506604,88.574085761805,25.366449436725087,approximate district centroid
+West Bengal,Murshidabad,west bengal|murshidabad,76128533B51402332870635,88.2319974910134,24.1732170889324,approximate district centroid
+West Bengal,Kolkata,west bengal|kolkata,76128533B72507508533064,88.35523591998108,22.55575919448004,approximate district centroid
+West Bengal,Maldah,west bengal|maldah,76128533B36734405131975,88.09010251561412,25.13952004400626,approximate district centroid
+West Bengal,South Twenty Four Parganas,west bengal|south twenty four parganas,76128533B2860535426345,88.52595944231788,22.00654596236837,approximate district centroid
+West Bengal,Darjiling,west bengal|darjiling,76128533B17109302371020,88.2627904856352,26.85174120566728,approximate district centroid
+West Bengal,Jalpaiguri,west bengal|jalpaiguri,76128533B99051523080987,88.76984600702465,26.68663276460142,approximate district centroid
+West Bengal,Uttar Dinajpur,west bengal|uttar dinajpur,76128533B7157007143985,87.97052083548178,25.870105000000002,approximate district centroid
+West Bengal,Purba Medinipur,west bengal|purba medinipur,76128533B25373378863054,87.78870273477408,22.032551595780127,approximate district centroid
+West Bengal,Haora,west bengal|haora,76128533B22077262393417,88.06524891481912,22.5241546729005,approximate district centroid
+West Bengal,North Twenty Four Parganas,west bengal|north twenty four parganas,76128533B93453964263910,88.7257521347101,22.730147978277078,approximate district centroid
+West Bengal,Birbhum,west bengal|birbhum,76128533B53366745705922,87.66555736010946,23.953717379788753,approximate district centroid
+West Bengal,Barddhaman,west bengal|barddhaman,76128533B59121537940607,87.95073051243526,23.357764880050148,approximate district centroid
+West Bengal,Bankura,west bengal|bankura,76128533B20752885472650,87.13445140260755,23.141467235804456,approximate district centroid
+West Bengal,Puruliya,west bengal|puruliya,76128533B16811573188243,86.41779104718685,23.27774755484287,approximate district centroid
+West Bengal,Koch Bihar,west bengal|koch bihar,76128533B64156747739715,89.35105777053477,26.293984229955463,approximate district centroid
+West Bengal,Paschim Medinipur,west bengal|paschim medinipur,76128533B88812350838807,87.41805558009654,22.440925523136332,approximate district centroid
+West Bengal,Hugli,west bengal|hugli,76128533B81857725777974,88.0795232340888,22.885376100222658,approximate district centroid
+Punjab,Pathankot,punjab|pathankot,76128533B19630094725383,75.62178036822898,32.29863336642977,approximate district centroid
+Punjab,Gurdaspur,punjab|gurdaspur,76128533B51331331726928,75.29371377844795,31.91616985571162,approximate district centroid
+Punjab,Patiala,punjab|patiala,76128533B39368211148513,76.35158282406285,30.280251708225915,approximate district centroid
+Punjab,Tarn Taran,punjab|tarn taran,76128533B54652028494758,74.8417882207471,31.336883884823926,approximate district centroid
+Punjab,Kapurthala,punjab|kapurthala,76128533B37199077904074,75.40345789853968,31.353051379854953,approximate district centroid
+Punjab,Fatehgarh Sahib,punjab|fatehgarh sahib,76128533B99919205026025,76.37674391886118,30.64215065820013,approximate district centroid
+Punjab,Sangrur,punjab|sangrur,76128533B82601690264832,75.86996167933704,30.21273961809537,approximate district centroid
+Punjab,Mansa,punjab|mansa,76128533B41499938690181,75.43996956110492,29.90820713218236,approximate district centroid
+Punjab,Amritsar,punjab|amritsar,76128533B8426545955058,74.900497452654,31.706156026128703,approximate district centroid
+Punjab,Faridkot,punjab|faridkot,76128533B13552746017223,74.78160165200046,30.610222868303147,approximate district centroid
+Punjab,Ludhiana,punjab|ludhiana,76128533B46195204843409,75.83614321635899,30.804715545305687,approximate district centroid
+Punjab,Bathinda,punjab|bathinda,76128533B13791982054894,75.04161353165237,30.182541569135864,approximate district centroid
+Punjab,Jalandhar,punjab|jalandhar,76128533B91211372620495,75.56837041116721,31.212063308313816,approximate district centroid
+Punjab,Muktsar,punjab|muktsar,76128533B50184713016881,74.54064722092657,30.29799288157158,approximate district centroid
+Punjab,Moga,punjab|moga,76128533B18834172694083,75.17424180496198,30.76240710875285,approximate district centroid
+Punjab,Hoshiarpur,punjab|hoshiarpur,76128533B41747884279129,75.86003515315858,31.625919871903577,approximate district centroid
+Punjab,Rupnagar,punjab|rupnagar,76128533B24759700890118,76.48936497955673,31.062392583211086,approximate district centroid
+Punjab,Firozpur,punjab|firozpur,76128533B421757708753,74.76361019149907,30.949210732036573,approximate district centroid
+Punjab,Fazilka,punjab|fazilka,76128533B7291413308870,74.18889679099792,30.326246180044457,approximate district centroid
+Punjab,Barnala,punjab|barnala,76128533B39051871473194,75.50068209451841,30.38647546804211,approximate district centroid
+Punjab,Sahibzada Ajit Singh Nagar,punjab|sahibzada ajit singh nagar,76128533B12197302963241,76.74099399091757,30.676428368997833,approximate district centroid
+Punjab,Shahid Bhagat Singh Nagar,punjab|shahid bhagat singh nagar,76128533B14984770113274,76.1547070988889,31.110438137981482,approximate district centroid
+Karnataka,Mandya,karnataka|mandya,76128533B43335986553000,76.79790282424729,12.613320775034936,approximate district centroid
+Karnataka,Mysore,karnataka|mysore,76128533B95879808095476,76.44525502665984,12.203853661509596,approximate district centroid
+Karnataka,Chikkaballapura,karnataka|chikkaballapura,76128533B80772392204057,77.83711097804965,13.580638204900756,approximate district centroid
+Karnataka,Yadgir,karnataka|yadgir,76128533B84927972855096,76.91434638040468,16.627119562676093,approximate district centroid
+Karnataka,Chikmagalur,karnataka|chikmagalur,76128533B15550697205080,75.7040009736634,13.460915022967113,approximate district centroid
+Karnataka,Chitradurga,karnataka|chitradurga,76128533B47594161132413,76.51711598521086,14.168464076558918,approximate district centroid
+Karnataka,Haveri,karnataka|haveri,76128533B86721175299079,75.41861255405938,14.739062449423916,approximate district centroid
+Karnataka,Dakshina Kannada,karnataka|dakshina kannada,76128533B54396396829952,75.2514703211646,12.867633329358306,approximate district centroid
+Karnataka,Raichur,karnataka|raichur,76128533B284680734793,76.89388389873169,16.090361786708982,approximate district centroid
+Karnataka,Kolar,karnataka|kolar,76128533B29292403538801,78.20852462965128,13.137023099126708,approximate district centroid
+Karnataka,Bijapur,karnataka|bijapur,76128533B40495457052818,75.95811885808126,16.79787453904208,approximate district centroid
+Karnataka,Uttara Kannada,karnataka|uttara kannada,76128533B79180273895456,74.62221298181593,14.793352337104503,approximate district centroid
+Karnataka,Davanagere,karnataka|davanagere,76128533B49597693387243,75.95530821147669,14.408998579712296,approximate district centroid
+Karnataka,Dharwad,karnataka|dharwad,76128533B75110579117636,75.15880020403411,15.390042965279642,approximate district centroid
+Karnataka,Bidar,karnataka|bidar,76128533B9794868259401,77.22704420652863,17.952935811628617,approximate district centroid
+Karnataka,Chamarajanagar,karnataka|chamarajanagar,76128533B16628456658675,77.09183943120216,11.953765803136948,approximate district centroid
+Karnataka,Gulbarga,karnataka|gulbarga,76128533B1083016608278,76.87019095078404,17.260750795000245,approximate district centroid
+Karnataka,Gadag,karnataka|gadag,76128533B33966968116377,75.6669149476051,15.432208531035599,approximate district centroid
+Karnataka,Udupi,karnataka|udupi,76128533B4839184447445,74.8752128579424,13.522149514093462,approximate district centroid
+Karnataka,Bagalkot,karnataka|bagalkot,76128533B83278580643229,75.62481973309538,16.22513191562055,approximate district centroid
+Karnataka,Hassan,karnataka|hassan,76128533B54775433755383,76.1116563030904,12.997189028666025,approximate district centroid
+Karnataka,Shimoga,karnataka|shimoga,76128533B85389886560116,75.22685628769975,14.041076863112622,approximate district centroid
+Karnataka,Bellary,karnataka|bellary,76128533B92621859299479,76.5361417703094,15.109483515695084,approximate district centroid
+Karnataka,Kodagu,karnataka|kodagu,76128533B57609583882472,75.80546178239275,12.325010274981373,approximate district centroid
+Karnataka,Bangalore Rural,karnataka|bangalore rural,76128533B48075109668277,77.57389668874534,13.223278044804278,approximate district centroid
+Karnataka,Tumkur,karnataka|tumkur,76128533B64905184636422,76.9483691228708,13.521007410700319,approximate district centroid
+Karnataka,Belgaum,karnataka|belgaum,76128533B74319098136622,74.82486700833144,16.12025542732695,approximate district centroid
+Karnataka,Koppal,karnataka|koppal,76128533B79601545186231,76.22363631368484,15.557816929188498,approximate district centroid
+Karnataka,Bangalore,karnataka|bangalore,76128533B76927648517269,77.58292134571792,12.949116522023465,approximate district centroid
+Karnataka,Ramanagara,karnataka|ramanagara,76128533B79600797037735,77.33753622426357,12.678577858392503,approximate district centroid
+Maharashtra,Washim,maharashtra|washim,76128533B59866172845044,77.22051840848259,20.240102786559163,approximate district centroid
+Maharashtra,Ahmadnagar,maharashtra|ahmadnagar,76128533B47816398970283,74.67789366655329,19.204149820119287,approximate district centroid
+Maharashtra,Latur,maharashtra|latur,76128533B98050240849249,76.76169113988583,18.374777825109877,approximate district centroid
+Maharashtra,Solapur,maharashtra|solapur,76128533B62490300334729,75.48466959696394,17.79196014881442,approximate district centroid
+Maharashtra,Nashik,maharashtra|nashik,76128533B50056157736049,74.07264366441875,20.259696390335623,approximate district centroid
+Maharashtra,Osmanabad,maharashtra|osmanabad,76128533B20474666262371,76.03969194107941,18.189585342184063,approximate district centroid
+Maharashtra,Sindhudurg,maharashtra|sindhudurg,76128533B39238815774480,73.73995825284901,16.13324170032783,approximate district centroid
+Maharashtra,Kolhapur,maharashtra|kolhapur,76128533B66719908763317,74.16120297329063,16.47040201325805,approximate district centroid
+Maharashtra,Chandrapur,maharashtra|chandrapur,76128533B31342633028465,79.44424659327971,20.118525449164885,approximate district centroid
+Maharashtra,Akola,maharashtra|akola,76128533B12380735325851,77.05393610681664,20.74944893759899,approximate district centroid
+Maharashtra,Parbhani,maharashtra|parbhani,76128533B27609096170969,76.69690784560578,19.26950390496994,approximate district centroid
+Maharashtra,Yavatmal,maharashtra|yavatmal,76128533B61814103412294,78.16277868066322,20.084522710518144,approximate district centroid
+Maharashtra,Nanded,maharashtra|nanded,76128533B63783580004876,77.62469160086471,19.116693023360884,approximate district centroid
+Maharashtra,Dhule,maharashtra|dhule,76128533B25344721013980,74.60145877193973,21.110252293617144,approximate district centroid
+Maharashtra,Satara,maharashtra|satara,76128533B93152786731267,74.17344090327319,17.66608753477051,approximate district centroid
+Maharashtra,Sangli,maharashtra|sangli,76128533B9892158671522,74.78319263679234,17.11087167350762,approximate district centroid
+Maharashtra,Hingoli,maharashtra|hingoli,76128533B86424887513424,77.1060474596738,19.64531274637182,approximate district centroid
+Maharashtra,Pune,maharashtra|pune,76128533B71380851181380,74.07002562778739,18.571659636138467,approximate district centroid
+Maharashtra,Gondiya,maharashtra|gondiya,76128533B76286653784168,80.22074678135778,21.166720246244275,approximate district centroid
+Maharashtra,Amravati,maharashtra|amravati,76128533B63815467309300,77.5724248044937,21.188614813007938,approximate district centroid
+Maharashtra,Nandurbar,maharashtra|nandurbar,76128533B61304308285665,74.21968689839072,21.55027757672063,approximate district centroid
+Maharashtra,Ratnagiri,maharashtra|ratnagiri,76128533B8575303957680,73.4573270402005,17.273360949916974,approximate district centroid
+Maharashtra,Wardha,maharashtra|wardha,76128533B37486272752374,78.58820212558027,20.7963340085792,approximate district centroid
+Maharashtra,Aurangabad,maharashtra|aurangabad,76128533B39329594544563,75.2816295261453,20.029075304710304,approximate district centroid
+Maharashtra,Buldana,maharashtra|buldana,76128533B70021405538438,76.4090259745681,20.511712824215525,approximate district centroid
+Maharashtra,Gadchiroli,maharashtra|gadchiroli,76128533B36958871695926,80.24134739387335,19.78550769907559,approximate district centroid
+Maharashtra,Jalgaon,maharashtra|jalgaon,76128533B40156838070,75.48821838653508,20.938615724072577,approximate district centroid
+Maharashtra,Raigarh,maharashtra|raigarh,76128533B99895802074414,73.22406654912022,18.50948651412224,approximate district centroid
+Maharashtra,Bhandara,maharashtra|bhandara,76128533B14243635342908,79.76751076229327,21.110065688618224,approximate district centroid
+Maharashtra,Bid,maharashtra|bid,76128533B5215906594478,75.83949915623703,18.947767071677106,approximate district centroid
+Maharashtra,Jalna,maharashtra|jalna,76128533B55603381222870,75.98331823504189,19.81451019421224,approximate district centroid
+Maharashtra,Thane,maharashtra|thane,76128533B74859418903113,73.3278940298267,19.360012009145827,approximate district centroid
+Maharashtra,Palghar,maharashtra|palghar,76128533B37148244536449,73.01653111837898,19.791310136122302,approximate district centroid
+Maharashtra,Mumbai,maharashtra|mumbai,76128533B16442413169750,72.83382022943405,18.980664728473986,approximate district centroid
+Maharashtra,Mumbai Suburban,maharashtra|mumbai suburban,76128533B67326016655833,72.88232347603417,19.139335943776903,approximate district centroid
+Maharashtra,Nagpur,maharashtra|nagpur,76128533B3026318797185,79.08799409987887,21.176911350246407,approximate district centroid
+Odisha,Subarnapur,odisha|subarnapur,76128533B6884509901047,83.82525019757425,20.93245848457024,approximate district centroid
+Odisha,Puri,odisha|puri,76128533B80656256583567,85.72123857871163,19.878600610314283,approximate district centroid
+Odisha,Anugul,odisha|anugul,76128533B60186573304899,84.91328177246427,20.984792625875386,approximate district centroid
+Odisha,Debagarh,odisha|debagarh,76128533B64749652826710,84.78084116290484,21.46294366286012,approximate district centroid
+Odisha,Koraput,odisha|koraput,76128533B47448948912370,82.72099035697273,18.814848720083674,approximate district centroid
+Odisha,Nabarangapur,odisha|nabarangapur,76128533B99037046327658,82.33546344375564,19.58117936952783,approximate district centroid
+Odisha,Bargarh,odisha|bargarh,76128533B74482494441458,83.35327253003422,21.220601346141414,approximate district centroid
+Odisha,Jagatsinghapur,odisha|jagatsinghapur,76128533B32949331695897,86.33997279879982,20.219122980344284,approximate district centroid
+Odisha,Kandhamal,odisha|kandhamal,76128533B8798165946807,84.04779087552255,20.127506426711314,approximate district centroid
+Odisha,Khordha,odisha|khordha,76128533B52802748445403,85.51951912012466,20.097395587209764,approximate district centroid
+Odisha,Mayurbhanj,odisha|mayurbhanj,76128533B34216851275023,86.41201094267852,21.894865178308503,approximate district centroid
+Odisha,Malkangiri,odisha|malkangiri,76128533B85917349021677,81.95638892449928,18.258820899133514,approximate district centroid
+Odisha,Baleshwar,odisha|baleshwar,76128533B81147724102706,86.91318244903839,21.49674388399951,approximate district centroid
+Odisha,Sambalpur,odisha|sambalpur,76128533B84129562351919,84.27575285918188,21.453578404950512,approximate district centroid
+Odisha,Gajapati,odisha|gajapati,76128533B73854359719990,84.1612203521734,19.17472993315712,approximate district centroid
+Odisha,Dhenkanal,odisha|dhenkanal,76128533B32509926596077,85.5307779767147,20.82691996896052,approximate district centroid
+Odisha,Nayagarh,odisha|nayagarh,76128533B77719785699048,85.00308972709823,20.216130775178527,approximate district centroid
+Odisha,Cuttack,odisha|cuttack,76128533B70842759816811,85.70405911514223,20.451457230271558,approximate district centroid
+Odisha,Jajapur,odisha|jajapur,76128533B91818883767147,86.1486146649352,20.852204133904696,approximate district centroid
+Odisha,Kalahandi,odisha|kalahandi,76128533B70759200975708,83.10904887421434,19.868253526215224,approximate district centroid
+Odisha,Baudh,odisha|baudh,76128533B84772375641700,84.17735723112295,20.647338698243264,approximate district centroid
+Odisha,Kendrapara,odisha|kendrapara,76128533B98951704707517,86.60560755930885,20.55336933637808,approximate district centroid
+Odisha,Kendujhar,odisha|kendujhar,76128533B59504628511334,85.7047895887223,21.537622517759782,approximate district centroid
+Odisha,Ganjam,odisha|ganjam,76128533B633842538351,84.67371936061599,19.62772937048724,approximate district centroid
+Odisha,Sundargarh,odisha|sundargarh,76128533B6128685860104,83.93305362619874,22.060305,approximate district centroid
+Odisha,Bhadrak,odisha|bhadrak,76128533B58797478961083,86.6195769186693,20.986818281073408,approximate district centroid
+Odisha,Nuapada,odisha|nuapada,76128533B33451850475260,82.5781849821599,20.46664949468901,approximate district centroid
+Odisha,Jharsuguda,odisha|jharsuguda,76128533B93240759409313,83.95474888176139,21.806447271349697,approximate district centroid
+Odisha,Rayagada,odisha|rayagada,76128533B50498617372937,83.51363965185755,19.362785393800163,approximate district centroid
+Odisha,Balangir,odisha|balangir,76128533B44395557448920,83.17416797972356,20.591022321491803,approximate district centroid
+Rajasthan,Jhunjhunun,rajasthan|jhunjhunun,76128533B86135761305702,75.55148170525814,28.091200583921005,approximate district centroid
+Rajasthan,Jaisalmer,rajasthan|jaisalmer,76128533B14849085202492,70.90365127776992,27.0771793310711,approximate district centroid
+Rajasthan,Sikar,rajasthan|sikar,76128533B20732636837048,75.28715111315474,27.63622661577836,approximate district centroid
+Rajasthan,Hanumangarh,rajasthan|hanumangarh,76128533B92044109913630,74.5427896869016,29.260935871765362,approximate district centroid
+Rajasthan,Nagaur,rajasthan|nagaur,76128533B43544960343942,74.1882092050406,27.064790872160263,approximate district centroid
+Rajasthan,Barmer,rajasthan|barmer,76128533B75922461866405,71.47415031390273,25.73556844423042,approximate district centroid
+Rajasthan,Ganganagar,rajasthan|ganganagar,76128533B72079972234594,73.56369417877195,29.405465512711345,approximate district centroid
+Rajasthan,Jodhpur,rajasthan|jodhpur,76128533B84094142280102,72.78925106385086,26.750902014322683,approximate district centroid
+Rajasthan,Churu,rajasthan|churu,76128533B66825707357376,74.69386502671065,28.34191106436209,approximate district centroid
+Rajasthan,Bikaner,rajasthan|bikaner,76128533B55039756001726,73.17425761465094,28.179511741557754,approximate district centroid
+Rajasthan,Pratapgarh,rajasthan|pratapgarh,76128533B50613523798301,74.67580009328871,24.033801830749784,approximate district centroid
+Rajasthan,Bhilwara,rajasthan|bhilwara,76128533B93441663686573,74.72902386579253,25.480471896274235,approximate district centroid
+Rajasthan,Tonk,rajasthan|tonk,76128533B54301724756864,75.67260357195467,26.145377238865485,approximate district centroid
+Rajasthan,Bundi,rajasthan|bundi,76128533B69412164931619,75.79759871046295,25.481516061694165,approximate district centroid
+Rajasthan,Jaipur,rajasthan|jaipur,76128533B28755611410447,75.72584113571364,26.979426043973373,approximate district centroid
+Rajasthan,Kota,rajasthan|kota,76128533B74447895476194,76.12455635583663,25.096466571687397,approximate district centroid
+Rajasthan,Pali,rajasthan|pali,76128533B9783509419210,73.52177986692584,25.70805833392705,approximate district centroid
+Rajasthan,Rajsamand,rajasthan|rajsamand,76128533B11082155919544,73.90222459730161,25.23140101550524,approximate district centroid
+Rajasthan,Ajmer,rajasthan|ajmer,76128533B60180372390230,74.7791558405347,26.231849301876817,approximate district centroid
+Rajasthan,Bharatpur,rajasthan|bharatpur,76128533B25576352747885,77.27897167308792,27.247363651530186,approximate district centroid
+Rajasthan,Dungarpur,rajasthan|dungarpur,76128533B12079567451207,73.85611503996851,23.732790352291804,approximate district centroid
+Rajasthan,Chittaurgarh,rajasthan|chittaurgarh,76128533B58527154065354,74.78156459606672,24.831542361623008,approximate district centroid
+Rajasthan,Udaipur,rajasthan|udaipur,76128533B37392223136185,73.7063683885134,24.413364305519252,approximate district centroid
+Rajasthan,Jalor,rajasthan|jalor,76128533B59459156188335,72.21317183891792,25.097596378601594,approximate district centroid
+Rajasthan,Dausa,rajasthan|dausa,76128533B73809971322123,76.52761116515141,26.85809190000935,approximate district centroid
+Rajasthan,Sirohi,rajasthan|sirohi,76128533B49867917697487,72.77630242764232,24.75930840031166,approximate district centroid
+Tamil Nadu,Ariyalur,tamil nadu|ariyalur,76128533B16889790752134,79.24342855037709,11.162425636168006,approximate district centroid
+Tamil Nadu,Sivaganga,tamil nadu|sivaganga,76128533B89925537847414,78.60200677924296,9.914243622032718,approximate district centroid
+Tamil Nadu,Thanjavur,tamil nadu|thanjavur,76128533B54279577656282,79.24425811222847,10.668328201255331,approximate district centroid
+Tamil Nadu,Tiruvannamalai,tamil nadu|tiruvannamalai,76128533B89575258858457,79.16867321986341,12.43366051096735,approximate district centroid
+Tamil Nadu,Ramanathapuram,tamil nadu|ramanathapuram,76128533B1629699732681,78.69099581033717,9.43281439166244,approximate district centroid
+Tamil Nadu,Tirunelveli,tamil nadu|tirunelveli,76128533B52639434516056,77.6001297406504,8.573333354087374,approximate district centroid
+Tamil Nadu,Virudhunagar,tamil nadu|virudhunagar,76128533B70974512658911,77.90962763907858,9.49156167029972,approximate district centroid
+Tamil Nadu,Thiruvarur,tamil nadu|thiruvarur,76128533B45072089356239,79.53687063921394,10.680434087460858,approximate district centroid
+Tamil Nadu,Thiruvallur,tamil nadu|thiruvallur,76128533B45592431373253,79.9446342178054,13.239634098429471,approximate district centroid
+Tamil Nadu,Tiruchirappalli,tamil nadu|tiruchirappalli,76128533B1645877589145,78.57082247521743,10.890111046963298,approximate district centroid
+Tamil Nadu,Tiruppur,tamil nadu|tiruppur,76128533B57036825942975,77.40796065044374,10.838536022878815,approximate district centroid
+Tamil Nadu,Theni,tamil nadu|theni,76128533B79135514077232,77.44001611043211,9.891613520707624,approximate district centroid
+Tamil Nadu,Salem,tamil nadu|salem,76128533B52590639744160,78.22265622210159,11.675907196509941,approximate district centroid
+Tamil Nadu,Madurai,tamil nadu|madurai,76128533B71824979235503,78.00764766848086,9.921135982297585,approximate district centroid
+Tamil Nadu,Perambalur,tamil nadu|perambalur,76128533B51799781997546,78.8915336174343,11.275679131829206,approximate district centroid
+Tamil Nadu,Dindigul,tamil nadu|dindigul,76128533B28879432621383,77.82060955951397,10.391057727504409,approximate district centroid
+Tamil Nadu,Karur,tamil nadu|karur,76128533B19335918192159,78.13411745544082,10.844268809271883,approximate district centroid
+Tamil Nadu,Dharmapuri,tamil nadu|dharmapuri,76128533B4743808419896,78.19059627131132,12.108957853859394,approximate district centroid
+Tamil Nadu,Namakkal,tamil nadu|namakkal,76128533B51372664315362,78.13680100894422,11.317739031517926,approximate district centroid
+Uttar Pradesh,Moradabad,uttar pradesh|moradabad,76128533B51849218363622,78.78543566703095,28.91419416278176,approximate district centroid
+Uttar Pradesh,Sambhal,uttar pradesh|sambhal,76128533B7545062765383,78.55385501108547,28.437653545210445,approximate district centroid
+Uttar Pradesh,Budaun,uttar pradesh|budaun,76128533B84679668760735,79.03992075501775,28.080099859244935,approximate district centroid
+Uttar Pradesh,Kanshiram Nagar,uttar pradesh|kanshiram nagar,76128533B7643504807381,78.84795073375138,27.773344633382365,approximate district centroid
+Uttar Pradesh,Bahraich,uttar pradesh|bahraich,76128533B66612397499770,81.49463590258472,27.700616502017823,approximate district centroid
+Uttar Pradesh,Hapur,uttar pradesh|hapur,76128533B87317961648652,77.87617507592428,28.711573375666863,approximate district centroid
+Uttar Pradesh,Sitapur,uttar pradesh|sitapur,76128533B8998698404381,80.85752661253565,27.517779275777812,approximate district centroid
+Uttar Pradesh,Samli,uttar pradesh|samli,76128533B35465481868600,77.28644592617252,29.489791749932436,approximate district centroid
+Uttar Pradesh,Shrawasti,uttar pradesh|shrawasti,76128533B34832354589031,81.89989758540801,27.721267758532232,approximate district centroid
+Uttar Pradesh,Meerut,uttar pradesh|meerut,76128533B61760400952464,77.79490102192415,29.03556699405993,approximate district centroid
+Uttar Pradesh,Aligarh,uttar pradesh|aligarh,76128533B60862799554879,78.06375670623694,27.91690295048742,approximate district centroid
+Uttar Pradesh,Bulandshahr,uttar pradesh|bulandshahr,76128533B13272482176343,77.99690901610967,28.34921344650938,approximate district centroid
+Uttar Pradesh,Bijnor,uttar pradesh|bijnor,76128533B14534161138054,78.39846417168401,29.390005736644564,approximate district centroid
+Uttar Pradesh,Baghpat,uttar pradesh|baghpat,76128533B46268976217915,77.31167761031111,29.055514754459583,approximate district centroid
+Uttar Pradesh,Kheri,uttar pradesh|kheri,76128533B76479861129777,80.66726067937807,28.122075348503618,approximate district centroid
+Uttar Pradesh,Rampur,uttar pradesh|rampur,76128533B46682008877369,79.12317091561688,28.79440181372785,approximate district centroid
+Uttar Pradesh,Bareilly,uttar pradesh|bareilly,76128533B68554447699730,79.42376724570721,28.453571361680265,approximate district centroid
+Uttar Pradesh,Mathura,uttar pradesh|mathura,76128533B88758450653156,77.62803070729251,27.597093806454673,approximate district centroid
+Uttar Pradesh,Etah,uttar pradesh|etah,76128533B15342706434354,78.70969358333156,27.509737698402954,approximate district centroid
+Uttar Pradesh,Hardoi,uttar pradesh|hardoi,76128533B25208535254310,80.1628861634464,27.328980555747663,approximate district centroid
+Uttar Pradesh,Balrampur,uttar pradesh|balrampur,76128533B87371000929659,82.3745029158624,27.490652921950645,approximate district centroid
+Uttar Pradesh,Mahamaya Nagar,uttar pradesh|mahamaya nagar,76128533B8878807356913,78.16209350093617,27.577504932290694,approximate district centroid
+Uttar Pradesh,Shahjahanpur,uttar pradesh|shahjahanpur,76128533B96870418529164,79.82905051426162,27.95984145689227,approximate district centroid
+Uttar Pradesh,Farrukhabad,uttar pradesh|farrukhabad,76128533B59596968713717,79.46198256854491,27.430359102936436,approximate district centroid
+Uttar Pradesh,Kannauj,uttar pradesh|kannauj,76128533B80966996849325,79.6887862449679,27.01207410105404,approximate district centroid
+Uttar Pradesh,Pilibhit,uttar pradesh|pilibhit,76128533B90071703601852,79.97523016979608,28.534750413534574,approximate district centroid
+Uttar Pradesh,Mainpuri,uttar pradesh|mainpuri,76128533B84772439394056,79.0621870408195,27.185908747856537,approximate district centroid
+Uttar Pradesh,Jyotiba Phule Nagar,uttar pradesh|jyotiba phule nagar,76128533B21119051307760,78.32978100425174,28.81224275277966,approximate district centroid
+Uttar Pradesh,Firozabad,uttar pradesh|firozabad,76128533B91640519747726,78.5405047112579,27.181338966362453,approximate district centroid
+Uttar Pradesh,Sultanpur,uttar pradesh|sultanpur,76128533B1996088953603,82.22670088812941,26.242464904320958,approximate district centroid
+Uttar Pradesh,Chitrakoot,uttar pradesh|chitrakoot,76128533B53725063754801,81.08943208381979,25.203410548918754,approximate district centroid
+Uttar Pradesh,Basti,uttar pradesh|basti,76128533B18648944871057,82.61721146716522,26.82122608592043,approximate district centroid
+Uttar Pradesh,Gorakhpur,uttar pradesh|gorakhpur,76128533B40226077866964,83.36138710543345,26.657933363649843,approximate district centroid
+Uttar Pradesh,Lucknow,uttar pradesh|lucknow,76128533B49436035281620,80.90695595087674,26.841570700703237,approximate district centroid
+Uttar Pradesh,Azamgarh,uttar pradesh|azamgarh,76128533B73925919155567,83.07974850402874,26.046237665685055,approximate district centroid
+Uttar Pradesh,Faizabad,uttar pradesh|faizabad,76128533B60320291189162,81.99890392276434,26.653725280234735,approximate district centroid
+Uttar Pradesh,Ambedkar Nagar,uttar pradesh|ambedkar nagar,76128533B7879459377699,82.67086829724511,26.420150201303155,approximate district centroid
+Uttar Pradesh,Ballia,uttar pradesh|ballia,76128533B73769926250842,84.10522222201254,25.875172298171925,approximate district centroid
+Uttar Pradesh,Kanpur Nagar,uttar pradesh|kanpur nagar,76128533B23710487943819,80.21237090603967,26.389194187590302,approximate district centroid
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),uttar pradesh|sant ravidas nagar bhadohi,76128533B87515288456202,82.46416100255952,25.34828420223384,approximate district centroid
+Uttar Pradesh,Siddharthnagar,uttar pradesh|siddharthnagar,76128533B40509297062120,82.86344391918092,27.273430000780333,approximate district centroid
+Uttar Pradesh,Auraiya,uttar pradesh|auraiya,76128533B20660206691661,79.48318664840096,26.660820038807568,approximate district centroid
+Uttar Pradesh,Sant Kabir Nagar,uttar pradesh|sant kabir nagar,76128533B54279951806726,83.02281571717884,26.78826525043427,approximate district centroid
+Uttar Pradesh,Kaushambi,uttar pradesh|kaushambi,76128533B98420041301261,81.41806298228751,25.497477705937275,approximate district centroid
+Uttar Pradesh,Jalaun,uttar pradesh|jalaun,76128533B15835290978888,79.3828077930532,26.093923359548253,approximate district centroid
+Uttar Pradesh,Varanasi,uttar pradesh|varanasi,76128533B7622369120497,82.91767105175711,25.38869795669767,approximate district centroid
+Uttar Pradesh,Pratapgarh,uttar pradesh|pratapgarh,76128533B20647769792365,81.83158715255256,25.87278303659085,approximate district centroid
+Uttar Pradesh,Hamirpur,uttar pradesh|hamirpur,76128533B27201270098470,79.87105268084785,25.74615997341628,approximate district centroid
+Uttar Pradesh,Gonda,uttar pradesh|gonda,76128533B67530641452031,82.02555265097673,27.08414223921702,approximate district centroid
+Uttar Pradesh,Kanpur Dehat,uttar pradesh|kanpur dehat,76128533B80299348876357,79.85861420171426,26.437643198852577,approximate district centroid
+Uttar Pradesh,Jaunpur,uttar pradesh|jaunpur,76128533B64732849735713,82.57593617135512,25.746133391813807,approximate district centroid
+Uttar Pradesh,Bara Banki,uttar pradesh|bara banki,76128533B74938989340684,81.33411076754338,26.937725863455952,approximate district centroid
+Uttar Pradesh,Mahoba,uttar pradesh|mahoba,76128533B11083100419963,79.71932723085986,25.354929100107583,approximate district centroid
+Uttar Pradesh,Mahrajganj,uttar pradesh|mahrajganj,76128533B29554440319099,83.53279376092912,27.203494634506736,approximate district centroid
+Uttar Pradesh,Mirzapur,uttar pradesh|mirzapur,76128533B18243475101734,82.60942995530934,24.987143730981522,approximate district centroid
+Uttar Pradesh,Kushinagar,uttar pradesh|kushinagar,76128533B26931973511551,83.93475059728844,26.86178976839776,approximate district centroid
+Uttar Pradesh,Deoria,uttar pradesh|deoria,76128533B40023971667984,83.83663695494207,26.422669544917127,approximate district centroid
+Uttar Pradesh,Unnao,uttar pradesh|unnao,76128533B42623703243160,80.55960118204814,26.60936124452619,approximate district centroid
+Uttar Pradesh,Fatehpur,uttar pradesh|fatehpur,76128533B7124697440629,80.80736287437959,25.87355913005714,approximate district centroid
+Uttar Pradesh,Mau,uttar pradesh|mau,76128533B88623139855224,83.5749461708136,26.040465068290445,approximate district centroid
+Uttar Pradesh,Rae Bareli,uttar pradesh|rae bareli,76128533B74057284038879,81.1909812857643,26.20314239382866,approximate district centroid
+Uttar Pradesh,Amethi,uttar pradesh|amethi,76128533B13908294104682,81.68734321458867,26.332810460242474,approximate district centroid
+Uttar Pradesh,Ghaziabad,uttar pradesh|ghaziabad,76128533B68984344044805,77.4856393914545,28.764335391604135,approximate district centroid
+Uttar Pradesh,Muzaffarnagar,uttar pradesh|muzaffarnagar,76128533B87051210355251,77.74334913655139,29.41465593031054,approximate district centroid
+Uttar Pradesh,Gautam Buddha Nagar,uttar pradesh|gautam buddha nagar,76128533B34462889864078,77.53499163404125,28.401438906479168,approximate district centroid
+Uttar Pradesh,Saharanpur,uttar pradesh|saharanpur,76128533B33437990510331,77.54867631579216,29.948647453619632,approximate district centroid
+Uttar Pradesh,Etawah,uttar pradesh|etawah,76128533B79784438258239,79.09313972002985,26.76511778150844,approximate district centroid
+Uttar Pradesh,Agra,uttar pradesh|agra,76128533B26296891809198,78.08087395494273,27.03735586571677,approximate district centroid
+Tamil Nadu,Cuddalore,tamil nadu|cuddalore,76128533B61321395333865,79.45264294208548,11.536121107692642,approximate district centroid
+Tamil Nadu,Pudukkottai,tamil nadu|pudukkottai,76128533B64003397477352,78.87969201213394,10.360455939309238,approximate district centroid
+Tamil Nadu,Vellore,tamil nadu|vellore,76128533B89374164863010,78.92684515107561,12.89212629754142,approximate district centroid
+Tamil Nadu,Chennai,tamil nadu|chennai,76128533B89024397489955,80.24386750576676,13.063388709667587,approximate district centroid
+Tamil Nadu,Nagapattinam,tamil nadu|nagapattinam,76128533B88466433485589,79.763630723555,10.577816152444253,approximate district centroid
+Tamil Nadu,Viluppuram,tamil nadu|viluppuram,76128533B86430586962522,79.5189859073126,12.121753779494844,approximate district centroid
+Tamil Nadu,Kancheepuram,tamil nadu|kancheepuram,76128533B83644689337946,80.00577811947223,12.584574144909324,approximate district centroid
+Tamil Nadu,Kanniyakumari,tamil nadu|kanniyakumari,76128533B53796141759805,77.3635654992946,8.307773872848339,approximate district centroid
+Tamil Nadu,Thoothukkudi,tamil nadu|thoothukkudi,76128533B31241181851990,77.99974215839056,8.902573886180276,approximate district centroid
+Uttar Pradesh,Allahabad,uttar pradesh|allahabad,76128533B51368558457506,81.96136300049122,25.303092486865996,approximate district centroid
+Uttar Pradesh,Chandauli,uttar pradesh|chandauli,76128533B13673614951516,83.26096988991786,25.137616688245384,approximate district centroid
+Uttar Pradesh,Jhansi,uttar pradesh|jhansi,76128533B66072086060089,78.9519561050158,25.504346225766433,approximate district centroid
+Uttar Pradesh,Banda,uttar pradesh|banda,76128533B45099378029175,80.56186332079847,25.46353219592591,approximate district centroid
+Uttar Pradesh,Sonbhadra,uttar pradesh|sonbhadra,76128533B52058654769647,83.0530118512504,24.408314751676205,approximate district centroid
+Uttar Pradesh,Lalitpur,uttar pradesh|lalitpur,76128533B59256192226816,78.56240522370315,24.654498363444397,approximate district centroid
+Uttar Pradesh,Ghazipur,uttar pradesh|ghazipur,76128533B49460554954204,83.5561391301021,25.622575217758257,approximate district centroid
+Tamil Nadu,Krishnagiri,tamil nadu|krishnagiri,76128533B35717069663408,78.23737413899694,12.51293,approximate district centroid
+Tamil Nadu,Erode,tamil nadu|erode,76128533B15337568968545,77.41396132813408,11.517095390065101,approximate district centroid
+Tamil Nadu,Coimbatore,tamil nadu|coimbatore,76128533B4753404177348,76.97809572683053,10.87763832947278,approximate district centroid
+Tamil Nadu,The Nilgiris,tamil nadu|the nilgiris,76128533B21812274124310,76.64593149634875,11.450708602465212,approximate district centroid
+Rajasthan,Jhalawar,rajasthan|jhalawar,76128533B91943656836526,76.19747960610584,24.329078343133983,approximate district centroid
+Rajasthan,Alwar,rajasthan|alwar,76128533B5628791558965,76.60615099555041,27.59208591243006,approximate district centroid
+Rajasthan,Baran,rajasthan|baran,76128533B98308664713511,76.7420084910275,24.984655381204288,approximate district centroid
+Rajasthan,Dhaulpur,rajasthan|dhaulpur,76128533B64898456093948,77.70385177207035,26.68088400773813,approximate district centroid
+Rajasthan,Sawai Madhopur,rajasthan|sawai madhopur,76128533B28138828116492,76.46810926414439,26.202399743807725,approximate district centroid
+Rajasthan,Banswara,rajasthan|banswara,76128533B96584288929219,74.36517887044072,23.47602185468613,approximate district centroid
+Rajasthan,Karauli,rajasthan|karauli,76128533B34069028331411,76.96377543694733,26.527012695413944,approximate district centroid
+Telangana,Jangaon,telangana|jangaon,76128533B8930157583904,79.29434181875322,17.791432230736913,approximate district centroid
+Telangana,Bhadradri,telangana|bhadradri,76128533B30246762498957,80.84657788247117,17.762099292650127,approximate district centroid
+Telangana,Hydrabad,telangana|hydrabad,76128533B84676164211579,78.47715030747973,17.417053340966923,approximate district centroid
+Telangana,Mancherial,telangana|mancherial,76128533B53018054761164,79.51787250822433,18.998931470898714,approximate district centroid
+Telangana,Karimnagar,telangana|karimnagar,76128533B58104976570569,79.24487602814948,18.375968019397156,approximate district centroid
+Telangana,Nizamabad,telangana|nizamabad,76128533B58493775523243,78.21309030263654,18.69592319300049,approximate district centroid
+Telangana,Medak,telangana|medak,76128533B97126567441665,78.25685850516787,17.955394591515116,approximate district centroid
+Telangana,Rangareddy,telangana|rangareddy,76128533B31175522938788,78.41116555017874,17.13162010656072,approximate district centroid
+Telangana,Nalgonda,telangana|nalgonda,76128533B8892495882090,79.20093710921458,16.875983601309645,approximate district centroid
+Telangana,Nagarkurnool,telangana|nagarkurnool,76128533B31246189674263,78.59798946885476,16.392837364912808,approximate district centroid
+Telangana,Adilabad,telangana|adilabad,76128533B38354309367879,78.57396395577462,19.51577516743578,approximate district centroid
+Telangana,Komaram Bheem,telangana|komaram bheem,76128533B33226396095315,79.42088832912162,19.358852451151794,approximate district centroid
+Telangana,Nirmal,telangana|nirmal,76128533B25280172436550,78.31857145450866,19.11095050180761,approximate district centroid
+Telangana,Kamareddy,telangana|kamareddy,76128533B21068662878849,78.06246461622374,18.324270839097633,approximate district centroid
+Telangana,Jagtial,telangana|jagtial,76128533B67054925852429,78.884919384525,18.833655197973197,approximate district centroid
+Telangana,Jayashankar,telangana|jayashankar,76128533B60322704115131,79.93106970324745,18.50655558704223,approximate district centroid
+Telangana,Peddapalli,telangana|peddapalli,76128533B53373614632193,79.45751168510544,18.624808432708605,approximate district centroid
+Telangana,Rajanna Sircilla,telangana|rajanna sircilla,76128533B21485897206517,78.7653471330436,18.419989138227958,approximate district centroid
+Telangana,Sangareddy,telangana|sangareddy,76128533B40480360118262,77.87429819521883,17.785977142843986,approximate district centroid
+Telangana,Siddipet,telangana|siddipet,76128533B31111781432113,78.85431700092371,18.011431669468923,approximate district centroid
+Telangana,Khammam,telangana|khammam,76128533B96571577519224,80.3653938941215,17.209373113534046,approximate district centroid
+Telangana,Mahabubabad,telangana|mahabubabad,76128533B28290181894983,79.98355032263227,17.668132370991245,approximate district centroid
+Telangana,Warangal (R),telangana|warangal r,76128533B63833971372360,79.75817855335823,17.92180750798118,approximate district centroid
+Telangana,Warangal (U),telangana|warangal u,76128533B34824326075805,79.5212475032511,18.007933329168612,approximate district centroid
+Telangana,Suryapet,telangana|suryapet,76128533B24594618908349,79.75774206737448,17.08432877193315,approximate district centroid
+Telangana,Yadadri Bhongiri,telangana|yadadri bhongiri,76128533B85157820615002,79.00155254537046,17.453767155176166,approximate district centroid
+Telangana,Medchal,telangana|medchal,76128533B71056110198347,78.56125336713153,17.546657699544813,approximate district centroid
+Telangana,Vikarabad,telangana|vikarabad,76128533B74887942950962,77.74190453504902,17.251221954025837,approximate district centroid
+Telangana,Jogulamba,telangana|jogulamba,76128533B72829420975835,77.78219171001606,16.066611593680292,approximate district centroid
+Telangana,Wanaparthy,telangana|wanaparthy,76128533B49394025943542,78.03518550225344,16.29211358846037,approximate district centroid
+Telangana,Mahabubnagar,telangana|mahabubnagar,76128533B58170186574016,77.99568507681023,16.7533304394462,approximate district centroid
+Arunachal Pradesh,Tirap,arunachal pradesh|tirap,76128533B99469070633974,95.53377740141727,27.01896374795591,approximate district centroid
+Arunachal Pradesh,Namsai,arunachal pradesh|namsai,76128533B1875965515331,96.05639408348907,27.695853067906082,approximate district centroid
+Arunachal Pradesh,East Siang,arunachal pradesh|east siang,76128533B53717296822608,95.2556753510903,28.005105943896503,approximate district centroid
+Arunachal Pradesh,Kra Daadi,arunachal pradesh|kra daadi,76128533B12129983841645,93.71523667479343,28.007747474682326,approximate district centroid
+Assam,Charaideo,assam|charaideo,76128533B89228414823983,95.05413475632315,27.06337006953672,approximate district centroid
+Assam,Majuli,assam|majuli,76128533B15157901669242,94.18894844307437,26.942926275530684,approximate district centroid
+Assam,Biswanath,assam|biswanath,76128533B40714385808093,93.40163651939253,26.828576137472425,approximate district centroid
+Assam,Hojai,assam|hojai,76128533B70315194619807,92.98185036644375,25.977571621543127,approximate district centroid
+Assam,Karbi Anglong West,assam|karbi anglong west,76128533B57995625790051,92.53394752392296,25.852974848668755,approximate district centroid
+Assam,South Salmara-Mankachar,assam|south salmara mankachar,76128533B20298037622173,89.96792868783064,25.82883005125884,approximate district centroid
+Madhya Pradesh,Agar,madhya pradesh|agar,76128533B29721759389119,76.07297125795006,23.825011286904388,approximate district centroid
+Manipur,Pherzawl,manipur|pherzawl,76128533B71254158898830,93.22189424075233,24.32032352155778,approximate district centroid
+Manipur,Noney,manipur|noney,76128533B36594996191182,93.45924785085423,24.683713028173905,approximate district centroid
+Manipur,Tengnoupal,manipur|tengnoupal,76128533B61831576863813,94.23170929897043,24.42128109728555,approximate district centroid
+Manipur,Kamjong,manipur|kamjong,76128533B66815680293072,94.43341774834839,24.8166771609855,approximate district centroid
+Manipur,Senapati,manipur|senapati,76128533B95642877176862,94.13251717225083,25.396970179635698,approximate district centroid
+Manipur,Kakching,manipur|kakching,76128533B82279368215419,93.91930770619011,24.438584434167524,approximate district centroid
+Manipur,Jiribam,manipur|jiribam,76128533B64881202564500,93.1358620285522,24.71915457980872,approximate district centroid
+Delhi,North West,delhi|north west,76128533B71353370080255,77.03533514839758,28.728202141693878,approximate district centroid
+Delhi,New Delhi,delhi|new delhi,76128533B58262202014972,77.14553781218511,28.57347009470563,approximate district centroid
+Delhi,East,delhi|east,76128533B72485933575946,77.2927501575541,28.63100947657747,approximate district centroid
+Delhi,South West,delhi|south west,76128533B53136419849111,76.96380601944077,28.57473608180022,approximate district centroid
+Delhi,West,delhi|west,76128533B68379889579232,77.06346250821956,28.65344512531267,approximate district centroid
+Delhi,South,delhi|south,76128533B97089774514948,77.19516636180751,28.476921112533166,approximate district centroid
+Delhi,North,delhi|north,76128533B45574198291616,77.1121638551494,28.79107316467573,approximate district centroid
+Delhi,North East,delhi|north east,76128533B9976625304286,77.25089642613041,28.72183362316211,approximate district centroid
+Delhi,South East,delhi|south east,76128533B1420136949169,77.26895524642867,28.545413387118014,approximate district centroid
+Delhi,Central,delhi|central,76128533B19832024635761,77.22064152131998,28.700516366000045,approximate district centroid
+Delhi,Shahdara,delhi|shahdara,76128533B81419063387740,77.28982368612648,28.687622883020136,approximate district centroid
+West Bengal,Alipurduar,west bengal|alipurduar,76128533B23858286755005,89.46726686469911,26.632847270451855,approximate district centroid
+West Bengal,Jhargram,west bengal|jhargram,76128533B24861976740713,86.95699104160141,22.363756045168817,approximate district centroid
+West Bengal,Paschim Barddhaman,west bengal|paschim barddhaman,76128533B60845263086042,87.16508276982564,23.658787229391745,approximate district centroid
+West Bengal,Kalimpong,west bengal|kalimpong,76128533B78458325839103,88.63500242683556,27.0343410818418,approximate district centroid
+Telangana,Narayanpet,telangana|narayanpet,76128533B14968875277413,77.5791678040163,16.640742615314128,approximate district centroid
+Telangana,Mulugu,telangana|mulugu,76128533B84398038505400,80.23410092960576,18.253649259480937,approximate district centroid
+Madhya Pradesh,Niwari,madhya pradesh|niwari,76128533B38767180038480,78.74943785901206,25.28017528324136,approximate district centroid
+Arunachal Pradesh,Pakke Kessang,arunachal pradesh|pakke kessang,76128533B24017517661394,93.05916747802975,27.10812980870207,approximate district centroid
+Arunachal Pradesh,Kamle,arunachal pradesh|kamle,76128533B19898496046456,94.08480105095845,27.716543444151274,approximate district centroid
+Arunachal Pradesh,Shi Yomi,arunachal pradesh|shi yomi,76128533B46084756537322,94.33480628026038,28.675340302386676,approximate district centroid
+Arunachal Pradesh,Leparada,arunachal pradesh|leparada,76128533B25448742967716,94.71695430012578,27.964478611615817,approximate district centroid
+Arunachal Pradesh,Lower Siang,arunachal pradesh|lower siang,76128533B49993259380917,94.55340827440001,27.72924764470297,approximate district centroid
+Mizoram,Hnahthial,mizoram|hnahthial,76128533B64903504311414,92.98516483184865,22.945123635146686,approximate district centroid
+Mizoram,Saitual,mizoram|saitual,76128533B62486414019241,93.14636360533102,23.887304579061038,approximate district centroid
+Mizoram,Khawzawl,mizoram|khawzawl,76128533B41321006511827,93.16253922603211,23.505516727816627,approximate district centroid
+Tamil Nadu,Tirupathur,tamil nadu|tirupathur,76128533B11403491783632,78.65588768531741,12.578771208324545,approximate district centroid
+Tamil Nadu,Ranipet,tamil nadu|ranipet,76128533B22687502928564,79.4483432077578,12.957602236481824,approximate district centroid
+Tamil Nadu,Chengalputtu,tamil nadu|chengalputtu,76128533B88669134807148,79.84558526590028,12.836788609793734,approximate district centroid
+Tamil Nadu,Kallakurichi,tamil nadu|kallakurichi,76128533B19545859035458,79.00923012628523,11.792628846974957,approximate district centroid
+Tamil Nadu,Mayiladuthurai,tamil nadu|mayiladuthurai,76128533B63176236753619,79.7103910870651,11.153363280745276,approximate district centroid
+Tamil Nadu,Tenkasi,tamil nadu|tenkasi,76128533B27604563137530,77.4558827583029,9.084529164614935,approximate district centroid
+Chhattisgarh,Gaurella Pendra Marwahi,chhattisgarh|gaurella pendra marwahi,76128533B38203190611533,82.00246348995377,22.805136466258627,approximate district centroid

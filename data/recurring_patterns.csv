@@ -1,0 +1,312 @@
+﻿pattern_id,state,department,category,district,locality,total_complaints,reopened_count,open_count,reopened_rate,first_seen,last_seen,similarity_score
+PAT-00D9A09A89D8,Uttar Pradesh,Municipal Corporation,Drainage,Mirzapur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-14,2026-11-20,0.324
+PAT-00F78A448926,Karnataka,Water Supply,Water,Udupi,District-level aggregate (synthetic),2,1,1,50.0,2026-09-17,2026-11-09,0.175
+PAT-02F771D8938A,Uttar Pradesh,Municipal Corporation,Streetlight,Mainpuri,District-level aggregate (synthetic),2,0,2,0.0,2026-11-02,2026-11-10,1.0
+PAT-03D65245D518,Bihar,Municipal Corporation,Streetlight,Madhubani,District-level aggregate (synthetic),2,0,2,0.0,2026-09-22,2026-10-21,1.0
+PAT-03E607766314,Tripura,Electricity,Electricity,Khowai,District-level aggregate (synthetic),2,0,0,0.0,2026-09-11,2026-11-10,0.165
+PAT-053B57AF000F,Chhattisgarh,Municipal Corporation,Drainage,Bemetra,District-level aggregate (synthetic),2,0,0,0.0,2026-09-27,2026-10-27,0.149
+PAT-05E0EB9625E5,Haryana,Water Supply,Water,Gurgaon,District-level aggregate (synthetic),2,0,0,0.0,2026-09-10,2026-09-20,0.344
+PAT-064F74B6A947,Gujarat,Water Supply,Water,Panch Mahals,District-level aggregate (synthetic),2,0,0,0.0,2026-10-24,2026-11-19,1.0
+PAT-073E0F60E577,Madhya Pradesh,Water Supply,Water,Agar,District-level aggregate (synthetic),2,0,1,0.0,2026-10-11,2026-11-16,1.0
+PAT-08433D6FEDC3,Tripura,Public Works,Road,Unokoti,District-level aggregate (synthetic),2,0,1,0.0,2026-11-15,2026-11-18,1.0
+PAT-08845CC23139,Uttar Pradesh,Public Works,Road,Kaushambi,District-level aggregate (synthetic),2,0,0,0.0,2026-09-05,2026-11-13,1.0
+PAT-08C82594ED3B,Assam,Municipal Corporation,Drainage,Chirang,District-level aggregate (synthetic),2,1,0,50.0,2026-10-26,2026-11-15,0.149
+PAT-08FD59A30891,Maharashtra,Electricity,Electricity,Sindhudurg,District-level aggregate (synthetic),2,1,0,50.0,2026-09-03,2026-10-01,1.0
+PAT-0D4B877413E2,Jharkhand,Public Works,Road,Pashchimi Singhbhum,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-10-20,0.259
+PAT-0D7FF5F3EC17,Uttar Pradesh,Electricity,Electricity,Farrukhabad,District-level aggregate (synthetic),2,1,0,50.0,2026-09-26,2026-11-14,1.0
+PAT-0D83BC560D95,Madhya Pradesh,Water Supply,Water,Khandwa (East Nimar),District-level aggregate (synthetic),2,1,0,50.0,2026-10-03,2026-11-07,0.14
+PAT-0EA0E4480809,Andhra Pradesh,Public Works,Road,Guntur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-22,2026-09-23,0.259
+PAT-0F01553030C3,Assam,Water Supply,Water,Sivasagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-09-22,1.0
+PAT-0F5C4B8448EC,Bihar,Public Works,Road,Kishanganj,District-level aggregate (synthetic),2,1,0,50.0,2026-10-28,2026-11-09,0.31
+PAT-1195C70C571D,Mizoram,Municipal Corporation,Streetlight,Saiha,District-level aggregate (synthetic),2,1,1,50.0,2026-09-24,2026-11-21,1.0
+PAT-11B990B2E32C,Arunachal Pradesh,Public Works,Road,Namsai,District-level aggregate (synthetic),2,0,0,0.0,2026-10-01,2026-11-18,1.0
+PAT-1265053880B5,Tamil Nadu,Water Supply,Water,Karur,District-level aggregate (synthetic),2,0,0,0.0,2026-10-04,2026-10-19,0.126
+PAT-135D4744309E,Uttar Pradesh,Public Works,Road,Mau,District-level aggregate (synthetic),2,1,0,50.0,2026-09-18,2026-11-11,1.0
+PAT-13B008058D69,Jharkhand,Public Works,Road,Deoghar,District-level aggregate (synthetic),2,0,1,0.0,2026-10-05,2026-10-18,0.259
+PAT-1529447B61E8,Bihar,Electricity,Electricity,Purnia,District-level aggregate (synthetic),2,0,0,0.0,2026-09-03,2026-11-07,0.152
+PAT-15B089DB9C0D,Punjab,Water Supply,Water,Fazilka,District-level aggregate (synthetic),2,2,1,100.0,2026-10-11,2026-10-20,0.14
+PAT-15CE56B67F78,Chhattisgarh,Water Supply,Water,Bilaspur,District-level aggregate (synthetic),2,1,0,50.0,2026-11-08,2026-11-13,0.344
+PAT-162C228DAA5C,Bihar,Municipal Corporation,Drainage,Banka,District-level aggregate (synthetic),2,0,1,0.0,2026-09-25,2026-10-31,0.265
+PAT-16391A119E5B,Madhya Pradesh,Municipal Corporation,Streetlight,Dewas,District-level aggregate (synthetic),2,1,0,50.0,2026-11-13,2026-11-17,0.292
+PAT-164E5BC0124E,Madhya Pradesh,Water Supply,Water,Hoshangabad,District-level aggregate (synthetic),2,1,2,50.0,2026-09-05,2026-09-09,0.344
+PAT-1826A83D08A5,Nagaland,Water Supply,Water,Longleng,District-level aggregate (synthetic),2,0,0,0.0,2026-09-21,2026-10-10,0.167
+PAT-188886C50116,Haryana,Water Supply,Water,Sonipat,District-level aggregate (synthetic),2,1,1,50.0,2026-11-10,2026-11-12,0.25
+PAT-19880064CACD,Gujarat,Municipal Corporation,Drainage,The Dangs,District-level aggregate (synthetic),2,1,0,50.0,2026-09-22,2026-10-10,0.21
+PAT-1C554AC354BD,Odisha,Electricity,Electricity,Kandhamal,District-level aggregate (synthetic),2,1,0,50.0,2026-09-29,2026-11-16,0.237
+PAT-1CE440399DB4,Tamil Nadu,Water Supply,Water,Namakkal,District-level aggregate (synthetic),2,0,0,0.0,2026-09-26,2026-11-25,1.0
+PAT-1EA1BA855796,Gujarat,Public Works,Road,Surendranagar,District-level aggregate (synthetic),2,0,1,0.0,2026-09-08,2026-11-07,0.288
+PAT-1F2BCD898DC7,Rajasthan,Public Works,Road,Sikar,District-level aggregate (synthetic),2,0,1,0.0,2026-10-05,2026-10-31,1.0
+PAT-1FBA3187608A,Madhya Pradesh,Electricity,Electricity,Shahdol,District-level aggregate (synthetic),2,0,2,0.0,2026-10-08,2026-10-12,0.133
+PAT-1FDCAA7AE166,Gujarat,Electricity,Electricity,Tapi,District-level aggregate (synthetic),2,2,0,100.0,2026-10-20,2026-11-16,1.0
+PAT-2128650FBC0F,Maharashtra,Water Supply,Water,Wardha,District-level aggregate (synthetic),2,0,0,0.0,2026-10-16,2026-10-22,0.175
+PAT-225DBC0EE6CB,Jharkhand,Electricity,Electricity,Dhanbad,District-level aggregate (synthetic),2,2,0,100.0,2026-10-09,2026-10-14,0.293
+PAT-23AE323FE26C,Madhya Pradesh,Public Works,Road,Alirajpur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-20,2026-10-24,0.227
+PAT-23C556E0831A,Uttar Pradesh,Public Works,Road,Ambedkar Nagar,District-level aggregate (synthetic),2,0,1,0.0,2026-09-03,2026-10-31,1.0
+PAT-23C8EBEE7646,Arunachal Pradesh,Water Supply,Water,Siang,District-level aggregate (synthetic),2,1,0,50.0,2026-09-23,2026-10-31,1.0
+PAT-23E6687A7D0D,Karnataka,Municipal Corporation,Drainage,Koppal,District-level aggregate (synthetic),2,0,0,0.0,2026-09-14,2026-09-18,1.0
+PAT-250EE232B956,Chhattisgarh,Water Supply,Water,Gaurella Pendra Marwahi,District-level aggregate (synthetic),2,1,0,50.0,2026-09-15,2026-09-19,1.0
+PAT-2553F39A72EF,Tamil Nadu,Electricity,Electricity,Madurai,District-level aggregate (synthetic),2,0,2,0.0,2026-09-09,2026-11-22,1.0
+PAT-2578756515C2,Uttar Pradesh,Water Supply,Water,Saharanpur,District-level aggregate (synthetic),2,0,1,0.0,2026-11-04,2026-11-11,0.175
+PAT-2581A85FAAA0,Himachal Pradesh,Municipal Corporation,Drainage,Una,District-level aggregate (synthetic),2,0,1,0.0,2026-09-20,2026-10-12,0.265
+PAT-25EA2C24A461,Assam,Water Supply,Water,Golaghat,District-level aggregate (synthetic),2,1,0,50.0,2026-09-21,2026-11-22,0.14
+PAT-27DF4F80B26E,Jharkhand,Water Supply,Water,Giridih,District-level aggregate (synthetic),2,0,1,0.0,2026-10-25,2026-10-26,0.124
+PAT-27E1C87706CE,Gujarat,Public Works,Road,Mahisagar,District-level aggregate (synthetic),2,0,2,0.0,2026-09-06,2026-10-04,0.145
+PAT-28BCD28FA2ED,Karnataka,Electricity,Electricity,Ramanagara,District-level aggregate (synthetic),2,1,0,50.0,2026-10-24,2026-11-16,0.139
+PAT-2946FD8B6ACE,Uttar Pradesh,Municipal Corporation,Streetlight,Firozabad,District-level aggregate (synthetic),2,0,0,0.0,2026-09-28,2026-10-05,1.0
+PAT-2972CCF3222C,Jammu & Kashmir,Water Supply,Water,Jammu,District-level aggregate (synthetic),2,0,0,0.0,2026-10-18,2026-11-27,1.0
+PAT-2A2F73768D21,Gujarat,Public Works,Road,Patan,District-level aggregate (synthetic),2,0,1,0.0,2026-09-06,2026-09-24,1.0
+PAT-2EAC26884691,Odisha,Electricity,Electricity,Anugul,District-level aggregate (synthetic),2,1,1,50.0,2026-10-05,2026-11-10,0.165
+PAT-2F353F7D4699,Tamil Nadu,Municipal Corporation,Streetlight,Ranipet,District-level aggregate (synthetic),2,0,1,0.0,2026-11-07,2026-11-13,0.292
+PAT-2F5A3C73E3BA,Maharashtra,Water Supply,Water,Sangli,District-level aggregate (synthetic),2,1,0,50.0,2026-09-03,2026-10-13,0.25
+PAT-2FA0370BC217,Karnataka,Public Works,Road,Raichur,District-level aggregate (synthetic),2,1,1,50.0,2026-10-06,2026-11-18,0.163
+PAT-31D58BE943CB,Telangana,Public Works,Road,Khammam,District-level aggregate (synthetic),2,0,0,0.0,2026-09-05,2026-11-10,1.0
+PAT-32541DE95BBF,Chhattisgarh,Municipal Corporation,Streetlight,Kondagaon,District-level aggregate (synthetic),2,1,1,50.0,2026-09-05,2026-10-18,1.0
+PAT-3281689C2898,Bihar,Water Supply,Water,Araria,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-10-28,0.175
+PAT-3337D046C3D4,Uttar Pradesh,Electricity,Electricity,Hardoi,District-level aggregate (synthetic),2,1,0,50.0,2026-09-03,2026-10-17,0.165
+PAT-33394186CCD4,Meghalaya,Electricity,Electricity,East Khasi Hills,District-level aggregate (synthetic),2,1,0,50.0,2026-09-03,2026-10-02,0.143
+PAT-34046C4E42FA,Tripura,Water Supply,Water,Dhalai,District-level aggregate (synthetic),2,1,0,50.0,2026-10-31,2026-11-23,0.197
+PAT-342F97FB42C4,Rajasthan,Public Works,Road,Barmer,District-level aggregate (synthetic),2,0,0,0.0,2026-10-03,2026-11-20,1.0
+PAT-34A185CB0493,Sikkim,Water Supply,Water,East District,District-level aggregate (synthetic),2,1,1,50.0,2026-11-15,2026-11-27,0.197
+PAT-34C8A2A2B2BF,Telangana,Water Supply,Water,Vikarabad,District-level aggregate (synthetic),2,2,1,100.0,2026-10-05,2026-10-15,0.14
+PAT-377168756C8F,Jharkhand,Electricity,Electricity,Gumla,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-11-25,0.152
+PAT-37ABBB89F878,Lakshadweep,Municipal Corporation,Streetlight,Lakshadweep,District-level aggregate (synthetic),2,1,0,50.0,2026-09-14,2026-10-20,1.0
+PAT-38ED7BD4B82E,Andhra Pradesh,Municipal Corporation,Drainage,Visakhapatnam,District-level aggregate (synthetic),2,2,1,100.0,2026-09-08,2026-09-15,0.261
+PAT-395D77133078,Madhya Pradesh,Water Supply,Water,Chhatarpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-13,2026-10-03,0.159
+PAT-3A6815787634,Madhya Pradesh,Water Supply,Water,Shivpuri,District-level aggregate (synthetic),2,2,1,100.0,2026-10-26,2026-11-20,1.0
+PAT-3A89EB6CC3F6,Uttar Pradesh,Water Supply,Water,Muzaffarnagar,District-level aggregate (synthetic),2,1,0,50.0,2026-09-25,2026-11-16,0.25
+PAT-3AFC2EACBB98,Bihar,Public Works,Road,Saran,District-level aggregate (synthetic),2,0,2,0.0,2026-09-10,2026-10-02,1.0
+PAT-3BAD5E4DFF60,Gujarat,Electricity,Electricity,Porbandar,District-level aggregate (synthetic),2,0,1,0.0,2026-09-09,2026-09-18,0.152
+PAT-3BB91C60E54D,Sikkim,Municipal Corporation,Drainage,West District,District-level aggregate (synthetic),2,0,0,0.0,2026-10-09,2026-10-24,1.0
+PAT-3C4C8EE820AF,Uttar Pradesh,Water Supply,Water,Baghpat,District-level aggregate (synthetic),2,0,0,0.0,2026-10-15,2026-10-18,0.14
+PAT-3C935D83D309,Assam,Electricity,Electricity,Dibrugarh,District-level aggregate (synthetic),2,1,0,50.0,2026-09-04,2026-09-14,0.293
+PAT-3CA70A2B2DEA,Maharashtra,Public Works,Road,Bhandara,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-09-18,0.191
+PAT-3CD1D5D1DFB6,Madhya Pradesh,Electricity,Electricity,Damoh,District-level aggregate (synthetic),2,1,1,50.0,2026-10-01,2026-10-24,0.237
+PAT-3D51AAECFDA8,Maharashtra,Municipal Corporation,Drainage,Solapur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-25,2026-10-11,1.0
+PAT-3E974DFA838D,Uttarakhand,Electricity,Electricity,Rudraprayag,District-level aggregate (synthetic),2,1,0,50.0,2026-09-09,2026-10-30,1.0
+PAT-3ED65FC8BFA2,Andhra Pradesh,Water Supply,Water,West Godavari,District-level aggregate (synthetic),2,2,0,100.0,2026-09-18,2026-11-30,1.0
+PAT-3F382CF73815,Maharashtra,Water Supply,Water,Palghar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-07,2026-11-09,0.14
+PAT-3F4233B348A5,Himachal Pradesh,Water Supply,Water,Shimla,District-level aggregate (synthetic),2,0,1,0.0,2026-09-18,2026-10-10,0.126
+PAT-4087037A6BD4,Odisha,Electricity,Electricity,Malkangiri,District-level aggregate (synthetic),2,0,0,0.0,2026-09-16,2026-11-14,0.334
+PAT-40A17FBC4172,Rajasthan,Water Supply,Water,Kota,District-level aggregate (synthetic),2,1,1,50.0,2026-10-13,2026-10-29,0.26
+PAT-40CD2F38FB54,Punjab,Public Works,Road,Barnala,District-level aggregate (synthetic),2,1,1,50.0,2026-09-17,2026-10-30,0.145
+PAT-4270498559FE,Bihar,Water Supply,Water,Khagaria,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-11-03,0.159
+PAT-42A3C780F8C2,Uttar Pradesh,Municipal Corporation,Drainage,Gonda,District-level aggregate (synthetic),2,0,1,0.0,2026-09-22,2026-10-04,0.339
+PAT-42AE244E4352,Rajasthan,Municipal Corporation,Streetlight,Bikaner,District-level aggregate (synthetic),2,0,0,0.0,2026-10-01,2026-10-21,0.285
+PAT-42B2B4F0905C,Bihar,Water Supply,Water,Patna,District-level aggregate (synthetic),2,0,0,0.0,2026-11-17,2026-11-23,0.14
+PAT-434D9101AF3E,Punjab,Water Supply,Water,Kapurthala,District-level aggregate (synthetic),2,1,1,50.0,2026-10-15,2026-10-16,1.0
+PAT-435CF3AAC4DC,Odisha,Public Works,Road,Kalahandi,District-level aggregate (synthetic),2,0,1,0.0,2026-09-05,2026-11-16,0.31
+PAT-43FE733FED9B,Uttar Pradesh,Municipal Corporation,Drainage,Balrampur,District-level aggregate (synthetic),2,1,0,50.0,2026-11-11,2026-11-17,0.339
+PAT-444EA9406384,Gujarat,Public Works,Road,Jamnagar,District-level aggregate (synthetic),2,0,1,0.0,2026-11-15,2026-11-30,0.163
+PAT-45406B03C75D,Assam,Public Works,Road,Dhubri,District-level aggregate (synthetic),2,0,0,0.0,2026-09-22,2026-11-21,0.145
+PAT-464BF11B4351,Jharkhand,Municipal Corporation,Streetlight,Pakur,District-level aggregate (synthetic),2,0,0,0.0,2026-11-13,2026-11-30,0.131
+PAT-479BA737FCB6,Arunachal Pradesh,Municipal Corporation,Drainage,Kra Daadi,District-level aggregate (synthetic),2,1,0,50.0,2026-10-13,2026-11-24,0.324
+PAT-4811DA875C9B,Manipur,Municipal Corporation,Streetlight,Chandel,District-level aggregate (synthetic),2,1,1,50.0,2026-09-12,2026-10-21,0.257
+PAT-48B47EBF9BEB,Uttar Pradesh,Municipal Corporation,Streetlight,Moradabad,District-level aggregate (synthetic),2,0,0,0.0,2026-10-16,2026-11-06,1.0
+PAT-48EB4A2A8E20,West Bengal,Municipal Corporation,Streetlight,Paschim Medinipur,District-level aggregate (synthetic),2,0,1,0.0,2026-10-11,2026-11-10,1.0
+PAT-49316C84EE73,West Bengal,Water Supply,Water,Purba Medinipur,District-level aggregate (synthetic),2,1,1,50.0,2026-11-09,2026-11-27,0.14
+PAT-4B9FD73E695A,Tamil Nadu,Water Supply,Water,Dindigul,District-level aggregate (synthetic),2,0,0,0.0,2026-10-23,2026-11-30,0.167
+PAT-4BEC4970BCA1,Telangana,Water Supply,Water,Mancherial,District-level aggregate (synthetic),2,1,0,50.0,2026-10-03,2026-10-23,0.197
+PAT-509213F46897,Uttar Pradesh,Electricity,Electricity,Ballia,District-level aggregate (synthetic),2,0,0,0.0,2026-09-13,2026-09-17,0.181
+PAT-51C251FCE4EF,Karnataka,Public Works,Road,Chikkaballapura,District-level aggregate (synthetic),2,1,2,50.0,2026-10-15,2026-10-28,1.0
+PAT-5214BA5E85EC,Tamil Nadu,Public Works,Road,Thiruvallur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-10,2026-09-12,0.191
+PAT-535ECA3C8346,Jharkhand,Water Supply,Water,Sahibganj,District-level aggregate (synthetic),2,1,1,50.0,2026-09-02,2026-11-02,0.159
+PAT-543D6EA8FFEE,Odisha,Municipal Corporation,Drainage,Jagatsinghapur,District-level aggregate (synthetic),2,0,2,0.0,2026-10-03,2026-11-06,0.21
+PAT-54E83158E349,Karnataka,Water Supply,Water,Chamarajanagar,District-level aggregate (synthetic),2,1,0,50.0,2026-10-26,2026-11-28,1.0
+PAT-55C53788FD57,Haryana,Municipal Corporation,Drainage,Rohtak,District-level aggregate (synthetic),2,1,0,50.0,2026-11-12,2026-11-28,1.0
+PAT-56585BD158AC,Manipur,Municipal Corporation,Streetlight,Pherzawl,District-level aggregate (synthetic),2,1,0,50.0,2026-09-13,2026-11-13,1.0
+PAT-578ABF59D0B8,Mizoram,Municipal Corporation,Drainage,Mamit,District-level aggregate (synthetic),2,0,0,0.0,2026-09-10,2026-11-30,0.324
+PAT-57D68BF9B5AA,Assam,Water Supply,Water,Lakhimpur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-22,2026-11-17,0.124
+PAT-58E57A270FAB,Arunachal Pradesh,Electricity,Electricity,Kamle,District-level aggregate (synthetic),2,1,1,50.0,2026-09-30,2026-10-19,1.0
+PAT-5A2558632A55,Maharashtra,Water Supply,Water,Nagpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-07,2026-09-21,0.26
+PAT-5A8F57CF9984,Uttar Pradesh,Public Works,Road,Hapur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-10-28,0.259
+PAT-5C6B906C7B9F,Madhya Pradesh,Public Works,Road,Chhindwara,District-level aggregate (synthetic),2,0,1,0.0,2026-09-11,2026-10-24,0.227
+PAT-5E178E17A83E,Delhi,Water Supply,Water,West,District-level aggregate (synthetic),2,1,0,50.0,2026-10-02,2026-11-05,0.175
+PAT-5F29686718D7,Telangana,Municipal Corporation,Drainage,Siddipet,District-level aggregate (synthetic),2,1,1,50.0,2026-11-13,2026-11-30,1.0
+PAT-5F8A2C84C0DA,Uttar Pradesh,Water Supply,Water,Bulandshahr,District-level aggregate (synthetic),2,0,1,0.0,2026-10-01,2026-10-18,1.0
+PAT-612B107AD4CF,Odisha,Water Supply,Water,Khordha,District-level aggregate (synthetic),2,0,1,0.0,2026-09-17,2026-10-11,0.126
+PAT-6323906A5ED9,Jharkhand,Municipal Corporation,Streetlight,Bokaro,District-level aggregate (synthetic),2,1,1,50.0,2026-09-26,2026-11-11,0.257
+PAT-6385E222DA80,Telangana,Water Supply,Water,Nalgonda,District-level aggregate (synthetic),2,1,0,50.0,2026-11-02,2026-11-15,0.126
+PAT-6449AE588CFF,Haryana,Electricity,Electricity,Mahendragarh,District-level aggregate (synthetic),2,2,1,100.0,2026-09-04,2026-11-13,0.293
+PAT-645F0834B45B,Uttar Pradesh,Public Works,Road,Jyotiba Phule Nagar,District-level aggregate (synthetic),2,1,1,50.0,2026-09-21,2026-10-24,0.259
+PAT-672088F1F9DC,Uttar Pradesh,Water Supply,Water,Jhansi,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-10-05,0.197
+PAT-68D4B6BB7218,Arunachal Pradesh,Municipal Corporation,Streetlight,Upper Subansiri,District-level aggregate (synthetic),2,1,0,50.0,2026-10-07,2026-11-07,1.0
+PAT-69919A0B2E27,Manipur,Water Supply,Water,Churachandpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-11-02,0.266
+PAT-6A2326266B8A,Uttar Pradesh,Municipal Corporation,Streetlight,Budaun,District-level aggregate (synthetic),2,0,1,0.0,2026-09-25,2026-11-06,0.128
+PAT-6A2539E11F0E,Nagaland,Public Works,Road,Mokokchung,District-level aggregate (synthetic),2,1,0,50.0,2026-09-13,2026-10-21,0.288
+PAT-6A6F011935B2,Manipur,Water Supply,Water,Senapati,District-level aggregate (synthetic),2,1,0,50.0,2026-11-22,2026-11-27,0.216
+PAT-6B55618224DF,Bihar,Municipal Corporation,Streetlight,Katihar,District-level aggregate (synthetic),2,1,1,50.0,2026-09-20,2026-09-23,0.257
+PAT-6B6CDC76CDD9,Karnataka,Municipal Corporation,Drainage,Gulbarga,District-level aggregate (synthetic),2,0,1,0.0,2026-11-06,2026-11-17,1.0
+PAT-6C59C5D2E32A,Uttar Pradesh,Water Supply,Water,Shahjahanpur,District-level aggregate (synthetic),2,1,1,50.0,2026-11-29,2026-11-30,0.253
+PAT-6C6934D3C01D,Maharashtra,Water Supply,Water,Jalna,District-level aggregate (synthetic),2,0,1,0.0,2026-10-18,2026-10-26,0.14
+PAT-6CA363EF69AF,Telangana,Municipal Corporation,Drainage,Jogulamba,District-level aggregate (synthetic),2,1,1,50.0,2026-11-08,2026-11-26,1.0
+PAT-6CCA38908397,Jammu & Kashmir,Electricity,Electricity,Kishtwar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-18,2026-09-21,0.152
+PAT-6D6521E6BF5A,Maharashtra,Municipal Corporation,Drainage,Buldana,District-level aggregate (synthetic),2,1,0,50.0,2026-09-20,2026-10-25,1.0
+PAT-6F4421C1EEE0,Maharashtra,Public Works,Road,Nanded,District-level aggregate (synthetic),2,0,2,0.0,2026-10-04,2026-11-23,0.288
+PAT-707B76F112E6,Chhattisgarh,Electricity,Electricity,Dhamtari,District-level aggregate (synthetic),2,0,0,0.0,2026-09-30,2026-11-11,1.0
+PAT-70E8EF8FAB15,Bihar,Electricity,Electricity,Jehanabad,District-level aggregate (synthetic),2,0,2,0.0,2026-11-07,2026-11-24,1.0
+PAT-7488461925FD,Tamil Nadu,Water Supply,Water,Salem,District-level aggregate (synthetic),2,0,1,0.0,2026-10-27,2026-11-04,0.197
+PAT-74FA260BA9DB,Karnataka,Public Works,Road,Belgaum,District-level aggregate (synthetic),2,0,1,0.0,2026-09-26,2026-11-24,1.0
+PAT-751F911D9FAA,Rajasthan,Electricity,Electricity,Sirohi,District-level aggregate (synthetic),2,0,0,0.0,2026-09-03,2026-10-25,0.237
+PAT-76CD73D78639,Manipur,Electricity,Electricity,Tengnoupal,District-level aggregate (synthetic),2,0,2,0.0,2026-09-13,2026-10-18,0.181
+PAT-781E836A7DE6,Madhya Pradesh,Electricity,Electricity,Bhind,District-level aggregate (synthetic),2,1,0,50.0,2026-09-27,2026-09-29,1.0
+PAT-784AC38F7AAA,Madhya Pradesh,Municipal Corporation,Drainage,Ashoknagar,District-level aggregate (synthetic),2,1,1,50.0,2026-10-03,2026-10-28,1.0
+PAT-78DF1BC396FA,Bihar,Municipal Corporation,Drainage,Nawada,District-level aggregate (synthetic),2,0,1,0.0,2026-09-20,2026-10-16,1.0
+PAT-79065D5EEE96,Madhya Pradesh,Municipal Corporation,Streetlight,Satna,District-level aggregate (synthetic),2,0,0,0.0,2026-10-17,2026-11-19,1.0
+PAT-79BB83C22560,Tamil Nadu,Public Works,Road,Perambalur,District-level aggregate (synthetic),2,1,0,50.0,2026-11-10,2026-11-19,0.246
+PAT-79D9A758AE66,Himachal Pradesh,Water Supply,Water,Kangra,District-level aggregate (synthetic),2,0,1,0.0,2026-09-24,2026-10-04,0.216
+PAT-7A82E3588EF8,Andhra Pradesh,Municipal Corporation,Streetlight,Vizianagaram,District-level aggregate (synthetic),2,1,0,50.0,2026-09-16,2026-10-29,0.285
+PAT-7BFF0E67DC87,Tamil Nadu,Public Works,Road,Chennai,District-level aggregate (synthetic),2,1,1,50.0,2026-09-09,2026-11-08,0.191
+PAT-7CE1553B2768,Jharkhand,Water Supply,Water,Chatra,District-level aggregate (synthetic),2,0,1,0.0,2026-09-11,2026-11-25,1.0
+PAT-7D05188404A6,Nagaland,Water Supply,Water,Wokha,District-level aggregate (synthetic),2,0,0,0.0,2026-09-24,2026-10-27,1.0
+PAT-7DD0F9D8AEAB,Tamil Nadu,Public Works,Road,Tirupathur,District-level aggregate (synthetic),2,0,1,0.0,2026-10-18,2026-10-29,0.288
+PAT-7E5E70789518,Jammu & Kashmir,Municipal Corporation,Drainage,Ramban,District-level aggregate (synthetic),2,1,1,50.0,2026-09-09,2026-10-22,0.149
+PAT-801A291B9521,Odisha,Municipal Corporation,Drainage,Rayagada,District-level aggregate (synthetic),2,1,0,50.0,2026-10-15,2026-11-04,0.286
+PAT-8049801587ED,Jharkhand,Electricity,Electricity,Latehar,District-level aggregate (synthetic),2,0,0,0.0,2026-10-26,2026-11-25,1.0
+PAT-8095D59DA36D,Assam,Municipal Corporation,Streetlight,Darrang,District-level aggregate (synthetic),2,0,1,0.0,2026-10-13,2026-11-10,0.292
+PAT-83566FEF6797,Arunachal Pradesh,Electricity,Electricity,Anjaw,District-level aggregate (synthetic),2,1,1,50.0,2026-09-16,2026-10-16,0.152
+PAT-83922A0CA715,West Bengal,Electricity,Electricity,South Twenty Four Parganas,District-level aggregate (synthetic),2,1,0,50.0,2026-09-09,2026-09-15,0.165
+PAT-8393C10BF4ED,Delhi,Public Works,Road,East,District-level aggregate (synthetic),2,2,0,100.0,2026-11-06,2026-11-12,1.0
+PAT-860ED3773677,Bihar,Municipal Corporation,Drainage,Sheohar,District-level aggregate (synthetic),2,1,1,50.0,2026-10-12,2026-10-19,1.0
+PAT-864950FE70D0,West Bengal,Water Supply,Water,Dakshin Dinajpur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-10,2026-10-17,1.0
+PAT-8AE787BE76DC,Andhra Pradesh,Municipal Corporation,Streetlight,Kurnool,District-level aggregate (synthetic),2,0,1,0.0,2026-09-08,2026-10-15,1.0
+PAT-8BDCE80828F8,Gujarat,Water Supply,Water,Bhavnagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-04,2026-10-04,0.167
+PAT-8BF255600BF7,Mizoram,Water Supply,Water,Saitual,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-09-06,0.14
+PAT-8D0D0C4DEC46,Maharashtra,Electricity,Electricity,Yavatmal,District-level aggregate (synthetic),2,2,1,100.0,2026-10-12,2026-10-16,0.181
+PAT-8E2FC823A673,Madhya Pradesh,Municipal Corporation,Drainage,Jhabua,District-level aggregate (synthetic),2,1,0,50.0,2026-11-04,2026-11-07,0.324
+PAT-8EB701530937,Jammu & Kashmir,Public Works,Road,Shupiyan,District-level aggregate (synthetic),2,1,0,50.0,2026-09-28,2026-11-08,0.191
+PAT-8EE21D6EF56C,Tripura,Electricity,Electricity,West Tripura,District-level aggregate (synthetic),2,1,2,50.0,2026-10-12,2026-10-23,0.152
+PAT-8F2C74B2A2D1,Punjab,Public Works,Road,Firozpur,District-level aggregate (synthetic),2,2,1,100.0,2026-09-02,2026-11-24,0.163
+PAT-8F7B9495E77F,Uttarakhand,Municipal Corporation,Drainage,Garhwal,District-level aggregate (synthetic),2,0,0,0.0,2026-09-19,2026-11-02,0.261
+PAT-8FFF2C26AC07,Rajasthan,Municipal Corporation,Drainage,Jodhpur,District-level aggregate (synthetic),2,1,1,50.0,2026-09-10,2026-10-29,0.149
+PAT-90BB43187583,Jharkhand,Municipal Corporation,Drainage,Dumka,District-level aggregate (synthetic),2,1,0,50.0,2026-10-13,2026-11-26,0.339
+PAT-91A28E26A2A5,Nagaland,Electricity,Electricity,Mon,District-level aggregate (synthetic),2,1,1,50.0,2026-10-15,2026-11-07,1.0
+PAT-91A2FFC5C16D,Madhya Pradesh,Municipal Corporation,Drainage,Sagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-05,2026-11-10,1.0
+PAT-944C730AABF5,Bihar,Water Supply,Water,Munger,District-level aggregate (synthetic),2,0,1,0.0,2026-11-18,2026-11-20,0.253
+PAT-948C3F4E270D,Madhya Pradesh,Water Supply,Water,Narsimhapur,District-level aggregate (synthetic),2,0,1,0.0,2026-10-31,2026-11-08,0.14
+PAT-94D035FF3B98,Madhya Pradesh,Electricity,Electricity,Mandla,District-level aggregate (synthetic),2,2,1,100.0,2026-10-04,2026-11-08,0.181
+PAT-9511E0C3D241,Haryana,Water Supply,Water,Karnal,District-level aggregate (synthetic),2,1,0,50.0,2026-10-05,2026-11-27,0.14
+PAT-970501761B69,Maharashtra,Municipal Corporation,Drainage,Hingoli,District-level aggregate (synthetic),2,2,1,100.0,2026-09-20,2026-11-06,1.0
+PAT-98D4A3192941,Manipur,Water Supply,Water,Kamjong,District-level aggregate (synthetic),2,1,0,50.0,2026-09-20,2026-11-27,0.216
+PAT-998203022292,Uttar Pradesh,Municipal Corporation,Streetlight,Sant Ravidas Nagar (Bhadohi),District-level aggregate (synthetic),2,1,1,50.0,2026-10-14,2026-10-28,0.131
+PAT-9BCFC554928F,Jharkhand,Municipal Corporation,Streetlight,Ranchi,District-level aggregate (synthetic),2,0,0,0.0,2026-11-14,2026-11-23,0.128
+PAT-9C26A343CD5D,Jharkhand,Municipal Corporation,Drainage,Lohardaga,District-level aggregate (synthetic),2,0,2,0.0,2026-10-13,2026-11-23,0.324
+PAT-9C53D0A60EA2,Dadra and Nagar Haveli and Daman and Diu,Electricity,Electricity,Dadra & Nagar Haveli,District-level aggregate (synthetic),2,0,0,0.0,2026-10-05,2026-10-13,0.133
+PAT-9CD7C2C249C7,Gujarat,Water Supply,Water,Surat,District-level aggregate (synthetic),2,0,0,0.0,2026-09-13,2026-10-12,0.25
+PAT-9D05D113DA2F,West Bengal,Municipal Corporation,Drainage,Kolkata,District-level aggregate (synthetic),2,1,1,50.0,2026-10-12,2026-11-11,0.149
+PAT-9DF0E8868BAC,Gujarat,Water Supply,Water,Mahesana,District-level aggregate (synthetic),2,0,0,0.0,2026-09-21,2026-11-08,0.26
+PAT-9F23BEC73B8B,Chhattisgarh,Public Works,Road,Koriya,District-level aggregate (synthetic),2,0,0,0.0,2026-09-12,2026-11-22,0.227
+PAT-9F3D64C2086A,Uttar Pradesh,Municipal Corporation,Streetlight,Gorakhpur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-10,2026-11-01,0.292
+PAT-9FE40DB42570,Punjab,Municipal Corporation,Streetlight,Muktsar,District-level aggregate (synthetic),2,1,1,50.0,2026-09-27,2026-09-28,1.0
+PAT-A1DB56A469F4,Telangana,Electricity,Electricity,Nirmal,District-level aggregate (synthetic),2,1,0,50.0,2026-09-13,2026-11-14,0.152
+PAT-A201E8886072,Nagaland,Public Works,Road,Zunheboto,District-level aggregate (synthetic),2,0,0,0.0,2026-09-21,2026-10-24,0.31
+PAT-A4000A8F7BA5,Gujarat,Electricity,Electricity,Junagadh,District-level aggregate (synthetic),2,1,2,50.0,2026-09-23,2026-11-06,0.168
+PAT-A4764549EA3F,Madhya Pradesh,Water Supply,Water,Dhar,District-level aggregate (synthetic),2,0,0,0.0,2026-10-05,2026-11-08,0.14
+PAT-A4CD1FA5E8FE,West Bengal,Electricity,Electricity,Koch Bihar,District-level aggregate (synthetic),2,1,0,50.0,2026-09-11,2026-11-02,0.168
+PAT-A4DB311E144A,Punjab,Water Supply,Water,Pathankot,District-level aggregate (synthetic),2,0,0,0.0,2026-10-02,2026-10-07,0.14
+PAT-A4F445F40DAE,Andhra Pradesh,Electricity,Electricity,Srikakulam,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-10-22,0.152
+PAT-A5D45C07F3CE,Chhattisgarh,Municipal Corporation,Streetlight,Balod,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-09-15,0.292
+PAT-A64D12E567CD,Kerala,Public Works,Road,Wayanad,District-level aggregate (synthetic),2,1,0,50.0,2026-10-14,2026-11-15,0.246
+PAT-A6752744B64B,Rajasthan,Public Works,Road,Nagaur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-03,2026-09-19,0.191
+PAT-A7539FF606AC,Madhya Pradesh,Public Works,Road,Seoni,District-level aggregate (synthetic),2,0,1,0.0,2026-09-27,2026-10-12,1.0
+PAT-A78D043F7A6B,Maharashtra,Municipal Corporation,Streetlight,Ratnagiri,District-level aggregate (synthetic),2,1,1,50.0,2026-10-25,2026-10-28,1.0
+PAT-A9AB55230047,West Bengal,Municipal Corporation,Drainage,Uttar Dinajpur,District-level aggregate (synthetic),2,1,2,50.0,2026-11-19,2026-11-27,0.21
+PAT-A9EE8A31BEC8,Meghalaya,Public Works,Road,East Jaintia Hills,District-level aggregate (synthetic),2,1,0,50.0,2026-09-19,2026-11-16,0.31
+PAT-AA085FDCAD50,Meghalaya,Water Supply,Water,East Garo Hills,District-level aggregate (synthetic),2,0,1,0.0,2026-09-19,2026-10-28,1.0
+PAT-AB8F7E1330D7,Uttar Pradesh,Public Works,Road,Bahraich,District-level aggregate (synthetic),2,0,2,0.0,2026-10-19,2026-11-30,1.0
+PAT-AB9AD975AA93,Uttar Pradesh,Water Supply,Water,Lucknow,District-level aggregate (synthetic),2,0,0,0.0,2026-11-05,2026-11-29,0.216
+PAT-AD836AD528AB,Arunachal Pradesh,Public Works,Road,Lohit,District-level aggregate (synthetic),2,0,0,0.0,2026-10-21,2026-10-23,1.0
+PAT-ADC7F4D51405,Uttar Pradesh,Municipal Corporation,Drainage,Deoria,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-11-24,0.339
+PAT-AF2FB9785753,Uttar Pradesh,Water Supply,Water,Hamirpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-07,2026-10-04,1.0
+PAT-AF372124D877,Assam,Municipal Corporation,Streetlight,Goalpara,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-11-14,1.0
+PAT-AF3A0BE35A25,Goa,Electricity,Electricity,South Goa,District-level aggregate (synthetic),2,0,1,0.0,2026-09-13,2026-11-25,0.334
+PAT-AF566B1F60F6,Assam,Water Supply,Water,Bongaigaon,District-level aggregate (synthetic),2,0,1,0.0,2026-09-06,2026-11-24,0.122
+PAT-B34DB9BAC0BA,Meghalaya,Water Supply,Water,West Khasi Hills,District-level aggregate (synthetic),2,0,0,0.0,2026-11-03,2026-11-27,0.14
+PAT-B35764B720DE,Arunachal Pradesh,Electricity,Electricity,Pakke Kessang,District-level aggregate (synthetic),2,0,1,0.0,2026-09-23,2026-10-07,0.237
+PAT-B35EE953057E,Karnataka,Municipal Corporation,Drainage,Shimoga,District-level aggregate (synthetic),2,1,2,50.0,2026-09-26,2026-10-08,0.149
+PAT-B3F42BC22243,Uttar Pradesh,Water Supply,Water,Kanshiram Nagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-09-07,0.26
+PAT-B40C71C9FC74,Karnataka,Municipal Corporation,Streetlight,Tumkur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-12,2026-11-15,0.285
+PAT-B4FFD983FE28,Andhra Pradesh,Municipal Corporation,Streetlight,Chittoor,District-level aggregate (synthetic),2,0,0,0.0,2026-09-26,2026-11-18,0.128
+PAT-B56DC501ED3E,Delhi,Water Supply,Water,North West,District-level aggregate (synthetic),2,0,0,0.0,2026-10-21,2026-11-07,0.167
+PAT-B5B4664D2B7C,Manipur,Electricity,Electricity,Noney,District-level aggregate (synthetic),2,0,0,0.0,2026-09-19,2026-10-24,1.0
+PAT-B68A3D9B64C6,Uttar Pradesh,Municipal Corporation,Streetlight,Aligarh,District-level aggregate (synthetic),2,0,0,0.0,2026-11-17,2026-11-18,0.168
+PAT-B7A0482442CE,Meghalaya,Municipal Corporation,Streetlight,Ribhoi,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-10-08,0.168
+PAT-B84D027E8578,Himachal Pradesh,Electricity,Electricity,Kullu,District-level aggregate (synthetic),2,0,1,0.0,2026-10-12,2026-10-21,1.0
+PAT-B916D398C18D,Kerala,Water Supply,Water,Kozhikode,District-level aggregate (synthetic),2,1,0,50.0,2026-09-04,2026-09-28,1.0
+PAT-B9852ADF2A6F,Haryana,Public Works,Road,Hisar,District-level aggregate (synthetic),2,1,0,50.0,2026-09-05,2026-11-23,0.31
+PAT-B9B1178EBF1A,Tripura,Water Supply,Water,South Tripura,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-09-09,1.0
+PAT-BB8083AE631F,Maharashtra,Municipal Corporation,Drainage,Akola,District-level aggregate (synthetic),2,1,1,50.0,2026-11-01,2026-11-28,0.339
+PAT-BC1DDB8500D3,Arunachal Pradesh,Water Supply,Water,West Kameng,District-level aggregate (synthetic),2,0,0,0.0,2026-10-11,2026-11-07,0.197
+PAT-BC3C444541F3,Chhattisgarh,Electricity,Electricity,Jashpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-05,2026-09-22,1.0
+PAT-BED715BA75A5,Maharashtra,Public Works,Road,Kolhapur,District-level aggregate (synthetic),2,0,0,0.0,2026-10-15,2026-11-08,1.0
+PAT-BF4D84D8FAEC,Uttar Pradesh,Electricity,Electricity,Samli,District-level aggregate (synthetic),2,0,1,0.0,2026-09-05,2026-11-17,1.0
+PAT-BF66138D270F,Uttar Pradesh,Water Supply,Water,Allahabad,District-level aggregate (synthetic),2,0,0,0.0,2026-09-10,2026-10-16,0.122
+PAT-C0183CAAED4D,Jharkhand,Water Supply,Water,Khunti,District-level aggregate (synthetic),2,0,0,0.0,2026-10-04,2026-10-10,1.0
+PAT-C0AFEBD3182D,Gujarat,Municipal Corporation,Streetlight,Vadodara,District-level aggregate (synthetic),2,1,1,50.0,2026-09-11,2026-11-12,0.128
+PAT-C2845A8B071E,Karnataka,Water Supply,Water,Bangalore Rural,District-level aggregate (synthetic),2,0,0,0.0,2026-10-13,2026-11-11,0.344
+PAT-C2B2CC1DFE55,Maharashtra,Municipal Corporation,Streetlight,Osmanabad,District-level aggregate (synthetic),2,0,1,0.0,2026-11-12,2026-11-18,1.0
+PAT-C2D579AD36A7,Tamil Nadu,Public Works,Road,Krishnagiri,District-level aggregate (synthetic),2,1,0,50.0,2026-10-18,2026-11-20,0.145
+PAT-C428FCACC599,Rajasthan,Water Supply,Water,Jalor,District-level aggregate (synthetic),2,1,1,50.0,2026-10-02,2026-11-25,0.253
+PAT-C4A7DE15DF54,Haryana,Municipal Corporation,Drainage,Jind,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-11-27,0.286
+PAT-C4C6756276F0,Uttarakhand,Water Supply,Water,Uttarkashi,District-level aggregate (synthetic),2,1,1,50.0,2026-09-26,2026-11-26,0.167
+PAT-C512B67E35FC,Telangana,Municipal Corporation,Drainage,Bhadradri,District-level aggregate (synthetic),2,0,1,0.0,2026-09-26,2026-10-28,0.265
+PAT-C67FE2E9E474,Tamil Nadu,Municipal Corporation,Streetlight,Dharmapuri,District-level aggregate (synthetic),2,0,0,0.0,2026-11-09,2026-11-29,0.285
+PAT-C7ECC4B42989,Madhya Pradesh,Municipal Corporation,Drainage,Tikamgarh,District-level aggregate (synthetic),2,0,1,0.0,2026-11-02,2026-11-30,0.265
+PAT-C8FF85CA17DD,Manipur,Public Works,Road,Tamenglong,District-level aggregate (synthetic),2,0,0,0.0,2026-09-12,2026-10-04,0.246
+PAT-C98A7AE805B2,Andhra Pradesh,Water Supply,Water,East Godavari,District-level aggregate (synthetic),2,0,0,0.0,2026-10-16,2026-11-25,0.344
+PAT-CAAB9B4E0086,Mizoram,Water Supply,Water,Kolasib,District-level aggregate (synthetic),2,0,0,0.0,2026-09-22,2026-10-11,0.122
+PAT-CBF3AEADA4BB,Uttarakhand,Water Supply,Water,Chamoli,District-level aggregate (synthetic),2,2,1,100.0,2026-11-03,2026-11-05,0.124
+PAT-CEABD717A96E,Assam,Public Works,Road,Hailakandi,District-level aggregate (synthetic),2,0,1,0.0,2026-10-14,2026-11-18,0.145
+PAT-CF01556FB7F6,Jammu & Kashmir,Water Supply,Water,Badgam,District-level aggregate (synthetic),2,0,0,0.0,2026-09-10,2026-11-09,0.159
+PAT-CFAE52CE4DCF,Maharashtra,Municipal Corporation,Drainage,Mumbai,District-level aggregate (synthetic),2,1,0,50.0,2026-11-15,2026-11-29,1.0
+PAT-CFFE6F7702DE,Assam,Electricity,Electricity,Baksa,District-level aggregate (synthetic),2,0,1,0.0,2026-09-27,2026-11-11,0.139
+PAT-D01EFD728392,Bihar,Municipal Corporation,Streetlight,Saharsa,District-level aggregate (synthetic),2,1,0,50.0,2026-10-08,2026-11-10,1.0
+PAT-D13938D23292,Arunachal Pradesh,Water Supply,Water,East Kameng,District-level aggregate (synthetic),2,0,1,0.0,2026-09-28,2026-10-27,0.197
+PAT-D27B7E278B3E,Sikkim,Public Works,Road,North District,District-level aggregate (synthetic),2,2,0,100.0,2026-10-19,2026-11-29,0.145
+PAT-D37B85F754F2,Telangana,Municipal Corporation,Streetlight,Nagarkurnool,District-level aggregate (synthetic),2,0,1,0.0,2026-10-09,2026-10-17,0.292
+PAT-D5AFE8F36D50,Jharkhand,Electricity,Electricity,Simdega,District-level aggregate (synthetic),2,1,0,50.0,2026-10-22,2026-11-19,0.133
+PAT-D6B616485AC7,Telangana,Electricity,Electricity,Warangal (R),District-level aggregate (synthetic),2,1,0,50.0,2026-10-01,2026-10-20,0.168
+PAT-D7FD2404276E,Haryana,Public Works,Road,Ambala,District-level aggregate (synthetic),2,0,2,0.0,2026-10-19,2026-11-30,0.163
+PAT-D8E9706D0DB1,Maharashtra,Water Supply,Water,Dhule,District-level aggregate (synthetic),2,0,2,0.0,2026-10-27,2026-11-19,1.0
+PAT-DCACFFFBC255,Bihar,Municipal Corporation,Drainage,Rohtas,District-level aggregate (synthetic),2,0,0,0.0,2026-10-17,2026-11-17,0.21
+PAT-DF0EA9DA7468,Rajasthan,Municipal Corporation,Drainage,Alwar,District-level aggregate (synthetic),2,0,1,0.0,2026-10-06,2026-10-20,1.0
+PAT-DFAFCE107C98,Uttar Pradesh,Water Supply,Water,Etawah,District-level aggregate (synthetic),2,0,0,0.0,2026-10-05,2026-10-21,0.159
+PAT-E09CDD7B0125,Assam,Municipal Corporation,Drainage,Dima Hasao,District-level aggregate (synthetic),2,0,0,0.0,2026-10-10,2026-11-19,0.265
+PAT-E1680A129CAB,Assam,Electricity,Electricity,Karbi Anglong West,District-level aggregate (synthetic),2,0,0,0.0,2026-10-15,2026-10-23,1.0
+PAT-E1AD387139F6,Gujarat,Municipal Corporation,Drainage,Ahmadabad,District-level aggregate (synthetic),2,1,0,50.0,2026-09-13,2026-11-19,0.324
+PAT-E2F852F5221F,Chandigarh,Municipal Corporation,Drainage,Chandigarh,District-level aggregate (synthetic),2,1,0,50.0,2026-09-21,2026-11-21,0.324
+PAT-E34ACA630967,Tamil Nadu,Electricity,Electricity,Thiruvarur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-09,2026-10-12,0.143
+PAT-E5940F7CE9EC,Arunachal Pradesh,Electricity,Electricity,Tirap,District-level aggregate (synthetic),2,1,0,50.0,2026-09-06,2026-10-09,0.139
+PAT-E5D946F93E2A,Haryana,Municipal Corporation,Streetlight,Palwal,District-level aggregate (synthetic),2,1,1,50.0,2026-09-07,2026-10-23,0.128
+PAT-E81CB83DD111,Meghalaya,Water Supply,Water,South Garo Hills,District-level aggregate (synthetic),2,1,0,50.0,2026-09-12,2026-09-23,0.167
+PAT-E85276D2BC2B,Madhya Pradesh,Electricity,Electricity,Guna,District-level aggregate (synthetic),2,0,0,0.0,2026-10-21,2026-11-24,1.0
+PAT-E887BCEFA0B6,Punjab,Water Supply,Water,Amritsar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-18,2026-09-22,0.197
+PAT-E89AEB6EABE9,Maharashtra,Municipal Corporation,Streetlight,Chandrapur,District-level aggregate (synthetic),2,0,1,0.0,2026-10-31,2026-11-18,0.131
+PAT-E8DD001DADBF,Madhya Pradesh,Public Works,Road,Dindori,District-level aggregate (synthetic),2,0,0,0.0,2026-09-20,2026-10-20,0.163
+PAT-E95DDB1D3DA9,Arunachal Pradesh,Water Supply,Water,Leparada,District-level aggregate (synthetic),2,1,0,50.0,2026-10-28,2026-10-29,0.25
+PAT-E98BF1B391C7,Uttar Pradesh,Electricity,Electricity,Kannauj,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-09-17,0.181
+PAT-E9F97D49FB9E,Punjab,Electricity,Electricity,Rupnagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-22,2026-11-21,0.237
+PAT-EC4685E462D7,Madhya Pradesh,Water Supply,Water,Rajgarh,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-10-22,0.266
+PAT-EC81D2D97AB4,Assam,Public Works,Road,Majuli,District-level aggregate (synthetic),2,1,1,50.0,2026-09-14,2026-10-31,1.0
+PAT-ECBEE8C562C9,Kerala,Public Works,Road,Malappuram,District-level aggregate (synthetic),2,1,0,50.0,2026-09-10,2026-11-20,0.145
+PAT-ECF11A6FC58A,Odisha,Municipal Corporation,Streetlight,Debagarh,District-level aggregate (synthetic),2,1,1,50.0,2026-10-21,2026-10-31,0.131
+PAT-EE59AEA8C8A6,Uttar Pradesh,Public Works,Road,Mahamaya Nagar,District-level aggregate (synthetic),2,0,1,0.0,2026-09-10,2026-10-19,0.246
+PAT-EE763A4EDD5B,Punjab,Water Supply,Water,Shahid Bhagat Singh Nagar,District-level aggregate (synthetic),2,0,1,0.0,2026-11-06,2026-11-09,0.14
+PAT-EED1DE1F3397,Kerala,Municipal Corporation,Drainage,Alappuzha,District-level aggregate (synthetic),2,0,1,0.0,2026-10-01,2026-11-28,0.339
+PAT-EF603B7EE2AD,Karnataka,Municipal Corporation,Drainage,Chitradurga,District-level aggregate (synthetic),2,2,0,100.0,2026-09-10,2026-12-01,1.0
+PAT-EF86238D8F1F,Maharashtra,Public Works,Road,Gadchiroli,District-level aggregate (synthetic),2,1,1,50.0,2026-09-05,2026-11-30,0.227
+PAT-F0547D002E65,Gujarat,Municipal Corporation,Drainage,Narmada,District-level aggregate (synthetic),2,1,1,50.0,2026-09-10,2026-10-03,1.0
+PAT-F0C25097970B,Uttar Pradesh,Public Works,Road,Bareilly,District-level aggregate (synthetic),2,1,1,50.0,2026-09-14,2026-11-05,0.227
+PAT-F1BD063C1BF2,Manipur,Municipal Corporation,Drainage,Thoubal,District-level aggregate (synthetic),2,0,0,0.0,2026-09-04,2026-09-08,0.265
+PAT-F3348D40C0BC,Delhi,Public Works,Road,Shahdara,District-level aggregate (synthetic),2,0,0,0.0,2026-09-16,2026-10-10,1.0
+PAT-F3A82D4BDE75,Andhra Pradesh,Electricity,Electricity,Kadapa(YSR),District-level aggregate (synthetic),2,1,2,50.0,2026-10-09,2026-11-23,1.0
+PAT-F467185999C9,Telangana,Electricity,Electricity,Komaram Bheem,District-level aggregate (synthetic),2,1,2,50.0,2026-09-03,2026-11-03,0.152
+PAT-F4D5F5D16E8D,Tamil Nadu,Electricity,Electricity,Tiruppur,District-level aggregate (synthetic),2,0,0,0.0,2026-10-30,2026-11-09,0.334
+PAT-F648CCD23C94,Tamil Nadu,Electricity,Electricity,Coimbatore,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-11-07,0.143
+PAT-F7001FB25F56,Tamil Nadu,Municipal Corporation,Streetlight,Kanniyakumari,District-level aggregate (synthetic),2,0,0,0.0,2026-09-25,2026-11-22,1.0
+PAT-F74A8E808B42,Tamil Nadu,Water Supply,Water,Tirunelveli,District-level aggregate (synthetic),2,1,1,50.0,2026-09-20,2026-09-23,0.124
+PAT-F7626417473F,Andhra Pradesh,Water Supply,Water,Prakasam,District-level aggregate (synthetic),2,0,0,0.0,2026-09-23,2026-11-03,0.175
+PAT-F9F97A4832E3,Andaman & Nicobar,Water Supply,Water,Nicobars,District-level aggregate (synthetic),2,0,0,0.0,2026-09-25,2026-10-27,0.26
+PAT-FA1590894AD4,Odisha,Water Supply,Water,Dhenkanal,District-level aggregate (synthetic),2,1,2,50.0,2026-09-04,2026-11-12,0.167
+PAT-FD7356356085,Bihar,Water Supply,Water,Siwan,District-level aggregate (synthetic),2,0,0,0.0,2026-09-04,2026-09-26,1.0
+PAT-FE577FC32A29,Maharashtra,Public Works,Road,Washim,District-level aggregate (synthetic),2,0,1,0.0,2026-10-24,2026-11-01,1.0
+PAT-FFB914C56C9A,Telangana,Municipal Corporation,Drainage,Mahabubabad,District-level aggregate (synthetic),2,1,0,50.0,2026-10-14,2026-11-04,1.0
