@@ -35,7 +35,7 @@ def _get_client() -> genai.Client:
         if not api_key:
             try:
                 api_key = st.secrets.get("GEMINI_API_KEY")
-            except (FileNotFoundError, KeyError):
+            except (OSError, KeyError, RuntimeError):
                 api_key = None
         if not api_key:
             raise ValueError("Gemini API key is missing!")

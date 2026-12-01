@@ -11,14 +11,14 @@ from src.geography import normalize_admin_name
 
 
 PALETTE = {
-    "background": "#0B1220",
-    "card": "#172337",
-    "border": "#29384D",
-    "cyan": "#22D3EE",
+    "background": "#070D19",
+    "card": "#111C30",
+    "border": "#1F304A",
+    "cyan": "#38BDF8",
     "teal": "#2DD4BF",
-    "warning": "#FBBF24",
+    "warning": "#F59E0B",
     "critical": "#FB7185",
-    "text": "#F8FAFC",
+    "text": "#F1F5F9",
     "muted": "#94A3B8",
 }
 
@@ -79,7 +79,7 @@ def _mix_hex(first: str, second: str, fraction: float) -> str:
 
 
 def _map_fill_color(value: int, maximum: int) -> str:
-    stops = [(0.0, "#26384F"), (0.28, "#24556B"), (0.7, PALETTE["cyan"]), (1.0, PALETTE["teal"])]
+    stops = [(0.0, "#1B2B44"), (0.28, "#1E4E68"), (0.7, PALETTE["cyan"]), (1.0, PALETTE["teal"])]
     position = min(1.0, max(0.0, value / max(1, maximum)))
     for (start, first), (end, second) in zip(stops, stops[1:]):
         if position <= end:
@@ -117,7 +117,7 @@ def _district_shapes(map_geojson: dict, map_values: pd.DataFrame, maximum: int, 
                     "xref": "x",
                     "yref": "y",
                     "layer": "below",
-                    "line": {"color": "#63758A", "width": 0.55},
+                    "line": {"color": "#4B6280", "width": 0.55},
                     "fillcolor": _map_fill_color(int(values.get(key, 0) or 0), maximum),
                 }
             )
@@ -170,8 +170,8 @@ def build_india_map(
                     "size": marker_data["marker_size"],
                     "color": marker_data[measure],
                     "colorscale": [
-                        [0.0, "#26384F"],
-                        [0.28, "#24556B"],
+                        [0.0, "#1B2B44"],
+                        [0.28, "#1E4E68"],
                         [0.7, PALETTE["cyan"]],
                         [1.0, PALETTE["teal"]],
                     ],

@@ -16,12 +16,14 @@ from src.ai_engine import (
     analyze_pattern,
     redact_sensitive_text,
 )
-from src.dashboard_utils import (
-    add_priority_score,
-    aggregate_filtered_patterns,
-    filter_complaints,
-    prepare_complaints,
-)
+from src import dashboard_utils as _dashboard_utils
+_dashboard_utils = importlib.reload(_dashboard_utils)
+add_priority_score = _dashboard_utils.add_priority_score
+aggregate_filtered_patterns = _dashboard_utils.aggregate_filtered_patterns
+filter_complaints = _dashboard_utils.filter_complaints
+filter_records_by_location_and_query = _dashboard_utils.filter_records_by_location_and_query
+prepare_complaints = _dashboard_utils.prepare_complaints
+summarize_intervention_metrics = _dashboard_utils.summarize_intervention_metrics
 from src.evaluation import build_synthetic_demo_pairs, evaluate_labeled_pairs
 from src.export_utils import to_safe_csv_bytes
 from src.geography import (
@@ -65,18 +67,18 @@ NAV_ITEMS = [
 ]
 
 COLORS = {
-    "background": "#0B1220",
-    "sidebar": "#101A2C",
-    "card": "#172337",
-    "border": "#29384D",
-    "cyan": "#22D3EE",
+    "background": "#070D19",
+    "sidebar": "#0B1324",
+    "card": "#111C30",
+    "border": "#1F304A",
+    "cyan": "#38BDF8",
     "teal": "#2DD4BF",
-    "warning": "#FBBF24",
+    "warning": "#F59E0B",
     "critical": "#FB7185",
-    "text": "#F8FAFC",
+    "text": "#F1F5F9",
     "muted": "#94A3B8",
 }
-COLOR_SEQUENCE = [COLORS["cyan"], COLORS["teal"], "#60A5FA", COLORS["warning"], "#A78BFA", COLORS["critical"]]
+COLOR_SEQUENCE = [COLORS["cyan"], COLORS["teal"], "#818CF8", COLORS["warning"], "#34D399", COLORS["critical"]]
 STATUS_COLORS = {
     "Open": COLORS["warning"],
     "Resolved": COLORS["teal"],
@@ -130,62 +132,71 @@ def _inject_theme():
         """
         <style>
         :root {
-          --jd-bg:#0B1220; --jd-sidebar:#101A2C; --jd-card:#172337;
-          --jd-border:#29384D; --jd-cyan:#22D3EE; --jd-teal:#2DD4BF;
-          --jd-warning:#FBBF24; --jd-critical:#FB7185; --jd-text:#F8FAFC;
-          --jd-muted:#94A3B8; --jd-soft:#C7D2E0;
+          --jd-bg:#070D19; --jd-sidebar:#0B1324; --jd-card:#111C30;
+          --jd-card-elevated:#16243D; --jd-border:#1F304A;
+          --jd-cyan:#38BDF8; --jd-teal:#2DD4BF; --jd-indigo:#818CF8;
+          --jd-warning:#F59E0B; --jd-critical:#FB7185; --jd-text:#F1F5F9;
+          --jd-muted:#94A3B8; --jd-soft:#CBD5E1;
         }
-        .stApp { background:var(--jd-bg); color:var(--jd-text); }
-        [data-testid="stHeader"] { background:var(--jd-bg); }
-        [data-testid="stAppViewContainer"] { background:var(--jd-bg); }
+        .stApp { background:radial-gradient(circle at top right, rgba(56,189,248,0.06), transparent 36%), var(--jd-bg); color:var(--jd-text); }
+        [data-testid="stHeader"] { background:rgba(7,13,25,0.88); backdrop-filter:blur(8px); }
+        [data-testid="stAppViewContainer"] { background:transparent; }
         .block-container { max-width:1540px; padding:1.45rem 2.25rem 3.3rem; }
         h1,h2,h3,h4,p,label { color:var(--jd-text); }
-        [data-testid="stSidebar"] { background:var(--jd-sidebar); border-right:1px solid var(--jd-border); }
+        [data-testid="stSidebar"] { background:linear-gradient(180deg, #0D172B 0%, var(--jd-sidebar) 100%); border-right:1px solid var(--jd-border); }
         [data-testid="stSidebar"] > div:first-child { padding-top:1rem; }
         [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p { color:var(--jd-muted); }
-        [data-testid="stSidebar"] [data-testid="stRadio"] label { color:#DCE6F2; }
-        [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p { color:#B2C0D1; font-size:.77rem; font-weight:650; }
+        [data-testid="stSidebar"] [data-testid="stRadio"] label { color:#DCE6F2; border-radius:8px; padding:2px 4px; transition:color .15s ease; }
+        [data-testid="stSidebar"] [data-testid="stRadio"] label:hover { color:var(--jd-cyan); }
+        [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p { color:#B6C4D6; font-size:.77rem; font-weight:650; }
         [data-testid="stVerticalBlockBorderWrapper"] { background:var(--jd-card); border:1px solid var(--jd-border); border-radius:14px; }
         [data-testid="stDataFrame"] { border:1px solid var(--jd-border); border-radius:11px; overflow:hidden; }
         [data-testid="stCaptionContainer"] { color:var(--jd-muted); }
         div[data-testid="stButton"] button, div[data-testid="stFormSubmitButton"] button,
-        [data-testid="stDownloadButton"] button { border-radius:9px; font-weight:650; }
+        [data-testid="stDownloadButton"] button { border-radius:9px; font-weight:650; border-color:var(--jd-border); background:var(--jd-card-elevated); color:var(--jd-text); transition:border-color .15s ease, color .15s ease, transform .12s ease; }
         div[data-testid="stButton"] button[kind="primary"],
         div[data-testid="stFormSubmitButton"] button[kind="primary"] {
-          color:#07151C; background:var(--jd-cyan); border-color:var(--jd-cyan);
+          color:#06131F; background:linear-gradient(135deg, var(--jd-cyan) 0%, var(--jd-teal) 100%); border-color:var(--jd-cyan);
         }
         div[data-testid="stButton"] button:hover, [data-testid="stDownloadButton"] button:hover {
-          border-color:var(--jd-teal); color:var(--jd-teal);
+          border-color:var(--jd-cyan); color:var(--jd-cyan);
+        }
+        div[data-testid="stButton"] button[kind="primary"]:hover,
+        div[data-testid="stFormSubmitButton"] button[kind="primary"]:hover {
+          color:#04101A; filter:brightness(1.06);
         }
         [data-testid="stSelectbox"] input, [data-testid="stMultiSelect"] input { color:var(--jd-text); }
-        [data-testid="stMetric"] { background:transparent; }
+        [data-testid="stMetric"] { background:var(--jd-card); border:1px solid var(--jd-border); border-radius:12px; padding:12px 14px; }
+        [data-testid="stMetric"] [data-testid="stMetricValue"] { font-variant-numeric:tabular-nums; color:var(--jd-text); }
         [data-testid="stAlert"] { border-radius:10px; }
         .jd-brand { display:flex; align-items:center; gap:11px; padding:0 3px 17px; border-bottom:1px solid var(--jd-border); margin-bottom:17px; }
-        .jd-logo { width:40px; height:40px; border:1px solid #2C6680; border-radius:11px; background:#10283A; display:grid; place-items:center; color:var(--jd-cyan); font-size:13px; font-weight:850; letter-spacing:.04em; }
+        .jd-logo { width:40px; height:40px; border:1px solid rgba(56,189,248,0.42); border-radius:11px; background:linear-gradient(135deg, rgba(56,189,248,0.18), rgba(45,212,191,0.12)); display:grid; place-items:center; color:var(--jd-cyan); font-size:13px; font-weight:850; letter-spacing:.04em; box-shadow:0 4px 16px rgba(56,189,248,0.10); }
         .jd-brand-name { color:var(--jd-text); font-size:13px; font-weight:850; letter-spacing:.12em; }
         .jd-brand-sub { color:var(--jd-muted); font-size:9px; letter-spacing:.11em; text-transform:uppercase; margin-top:3px; }
         .jd-topline { display:flex; justify-content:space-between; align-items:center; color:var(--jd-muted); font-size:10px; letter-spacing:.13em; text-transform:uppercase; margin:1px 0 16px; }
         .jd-topline strong { color:var(--jd-cyan); font-weight:750; }
         .jd-title { color:var(--jd-text); font-family:Inter, 'Segoe UI', sans-serif; font-size:clamp(27px,3vw,36px); font-weight:760; letter-spacing:-.035em; line-height:1.14; margin:0 0 6px; }
-        .jd-subtitle { color:var(--jd-muted); font-size:13px; line-height:1.55; margin:0 0 17px; }
-        .jd-banner { display:flex; align-items:flex-start; gap:10px; padding:11px 14px; border:1px solid #624D23; border-radius:10px; background:#201C16; color:#E8D5A4; font-size:11px; line-height:1.55; margin:0 0 17px; }
-        .jd-banner-dot { flex:0 0 7px; width:7px; height:7px; margin-top:4px; border-radius:50%; background:var(--jd-warning); }
-        .jd-kpi { min-height:112px; position:relative; overflow:hidden; padding:15px 16px 13px; border:1px solid var(--jd-border); border-radius:13px; background:var(--jd-card); }
+        .jd-subtitle { color:var(--jd-soft); font-size:13px; line-height:1.55; margin:0 0 17px; }
+        .jd-banner { display:flex; align-items:flex-start; gap:10px; padding:11px 14px; border:1px solid rgba(245,158,11,0.35); border-radius:10px; background:linear-gradient(90deg, rgba(245,158,11,0.10), rgba(17,28,48,0.85)); color:#FDE68A; font-size:11px; line-height:1.55; margin:0 0 17px; }
+        .jd-banner-dot { flex:0 0 7px; width:7px; height:7px; margin-top:4px; border-radius:50%; background:var(--jd-warning); box-shadow:0 0 8px rgba(245,158,11,0.7); }
+        .jd-kpi { min-height:112px; position:relative; overflow:hidden; padding:15px 16px 13px; border:1px solid var(--jd-border); border-radius:13px; background:linear-gradient(180deg, var(--jd-card-elevated) 0%, var(--jd-card) 100%); transition:border-color .15s ease; }
+        .jd-kpi:hover { border-color:rgba(56,189,248,0.38); }
         .jd-kpi:before { content:''; position:absolute; inset:0 auto 0 0; width:3px; background:var(--jd-cyan); }
         .jd-kpi.teal:before { background:var(--jd-teal); }
         .jd-kpi.warning:before { background:var(--jd-warning); }
         .jd-kpi.critical:before { background:var(--jd-critical); }
         .jd-kpi-label { color:var(--jd-muted); font-size:9px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
-        .jd-kpi-value { color:var(--jd-text); font-size:29px; line-height:1.15; font-weight:760; margin:11px 0 5px; }
-        .jd-kpi-note { color:#8293A9; font-size:10px; }
+        .jd-kpi-value { color:var(--jd-text); font-size:29px; line-height:1.15; font-weight:760; margin:11px 0 5px; font-variant-numeric:tabular-nums; overflow-wrap:break-word; word-break:normal; }
+        .jd-kpi-value.compact { font-size:20px; line-height:1.25; }
+        .jd-kpi-note { color:#8FA2B8; font-size:10px; }
         .jd-section { margin:27px 0 13px; }
         .jd-eyebrow { color:var(--jd-cyan); font-size:9px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
         .jd-section-title { color:var(--jd-text); font-size:21px; font-weight:720; letter-spacing:-.02em; margin:5px 0 4px; }
         .jd-section-copy { color:var(--jd-muted); font-size:11px; line-height:1.55; }
         .jd-panel-title { color:#DCE7F3; font-size:12px; font-weight:750; margin:0; }
-        .jd-chip { display:inline-block; padding:4px 8px; border-radius:99px; background:#102B39; color:var(--jd-cyan); border:1px solid #245065; font-size:9px; font-weight:750; letter-spacing:.06em; text-transform:uppercase; }
-        .jd-source { color:#71839A; font-size:10px; }
-        .jd-footer { border-top:1px solid var(--jd-border); margin-top:30px; padding-top:12px; color:#71839A; font-size:10px; }
+        .jd-chip { display:inline-block; padding:4px 9px; border-radius:99px; background:rgba(56,189,248,0.12); color:var(--jd-cyan); border:1px solid rgba(56,189,248,0.32); font-size:9px; font-weight:750; letter-spacing:.06em; text-transform:uppercase; }
+        .jd-source { color:#7E92AA; font-size:10px; }
+        .jd-footer { border-top:1px solid var(--jd-border); margin-top:30px; padding-top:12px; color:#7E92AA; font-size:10px; }
         @media (max-width: 800px) {
           .block-container { padding:1.2rem 1rem 2.5rem; }
           .jd-kpi { min-height:100px; padding:13px; }
@@ -198,11 +209,13 @@ def _inject_theme():
 
 
 def _metric_card(label, value, note, accent="cyan"):
-    label, value, note = map(html.escape, (str(label), str(value), str(note)))
+    raw_value = str(value)
+    label, value, note = map(html.escape, (str(label), raw_value, str(note)))
     accent = accent if accent in {"cyan", "teal", "warning", "critical"} else "cyan"
+    size_class = " compact" if len(raw_value) > 12 else ""
     st.markdown(
         f'<div class="jd-kpi {accent}"><div class="jd-kpi-label">{label}</div>'
-        f'<div class="jd-kpi-value">{value}</div><div class="jd-kpi-note">{note}</div></div>',
+        f'<div class="jd-kpi-value{size_class}">{value}</div><div class="jd-kpi-note">{note}</div></div>',
         unsafe_allow_html=True,
     )
 
@@ -226,10 +239,10 @@ def _chart_layout(fig, height=320):
         font={"color": COLORS["muted"], "family": "Inter, Segoe UI, sans-serif", "size": 11},
         margin={"l": 10, "r": 12, "t": 20, "b": 10},
         legend={"bgcolor": "rgba(0,0,0,0)", "font": {"color": COLORS["muted"]}},
-        hoverlabel={"bgcolor": "#101A2C", "bordercolor": COLORS["border"], "font": {"color": COLORS["text"]}},
+        hoverlabel={"bgcolor": COLORS["sidebar"], "bordercolor": COLORS["border"], "font": {"color": COLORS["text"]}},
     )
     fig.update_xaxes(showgrid=False, zeroline=False, linecolor=COLORS["border"], tickfont_color=COLORS["muted"])
-    fig.update_yaxes(showgrid=True, gridcolor="#253247", zeroline=False, linecolor=COLORS["border"], tickfont_color=COLORS["muted"])
+    fig.update_yaxes(showgrid=True, gridcolor="#1C2B42", zeroline=False, linecolor=COLORS["border"], tickfont_color=COLORS["muted"])
     return fig
 
 
@@ -299,27 +312,55 @@ def _make_sidebar(complaints):
             unsafe_allow_html=True,
         )
         st.markdown("##### WORKSPACE")
-        page = st.radio("Dashboard section", NAV_ITEMS, label_visibility="collapsed")
+        if "_nav_target" in st.session_state:
+            st.session_state["workspace_page"] = st.session_state.pop("_nav_target")
+        page = st.radio(
+            "Dashboard section",
+            NAV_ITEMS,
+            label_visibility="collapsed",
+            key="workspace_page",
+        )
         st.divider()
         st.markdown("##### GLOBAL FILTERS")
         st.caption("Filters apply across the dashboard. Leave State and District blank for all locations.")
         states = sorted(state for state in complaints["state"].dropna().unique().tolist() if state != "Unknown")
+        st.session_state.setdefault("filter_states", [])
+        st.session_state.setdefault("filter_districts", [])
+        if "Madhya Pradesh" in states:
+            preset_cols = st.columns(2, gap="small")
+            with preset_cols[0]:
+                if st.button(
+                    "MP 181 focus",
+                    width="stretch",
+                    help="Filter to Madhya Pradesh (CM Helpline 181 pilot context)",
+                ):
+                    st.session_state["filter_states"] = ["Madhya Pradesh"]
+                    st.session_state["filter_districts"] = []
+            with preset_cols[1]:
+                if st.button(
+                    "All India",
+                    width="stretch",
+                    help="Clear state and district filters",
+                ):
+                    st.session_state["filter_states"] = []
+                    st.session_state["filter_districts"] = []
         selected_states = st.multiselect(
             "State / union territory",
             states,
-            default=[],
             placeholder="All states and union territories",
             key="filter_states",
         )
         state_scope = complaints.loc[complaints["state"].isin(selected_states)] if selected_states else complaints
         districts = sorted((state_scope["district"].astype(str) + " · " + state_scope["state"].astype(str)).dropna().unique().tolist())
+        st.session_state["filter_districts"] = [
+            d for d in st.session_state.get("filter_districts", []) if d in districts
+        ]
         departments = sorted(complaints["department"].dropna().unique().tolist())
         categories = sorted(complaints["category"].dropna().unique().tolist())
         statuses = ["Open", "Resolved", "Other"]
         selected_districts = st.multiselect(
             "District",
             districts,
-            default=[],
             placeholder="All districts in selected scope",
             key="filter_districts",
         )
@@ -482,7 +523,7 @@ def _render_complaint_analytics(complaints):
         reopened_by_district["Reopened rate"] = (100 * reopened_by_district["Reopened"] / reopened_by_district["Complaints"].replace(0, 1)).round(1)
         reopened_by_district["District"] = reopened_by_district["district"] + " · " + reopened_by_district["state"]
         fig = px.bar(reopened_by_district.sort_values("Reopened rate"), x="District", y="Reopened rate", color="Reopened rate",
-                     color_continuous_scale=["#1E6974", COLORS["cyan"], COLORS["critical"]], hover_data=["Reopened", "Complaints"])
+                     color_continuous_scale=["#1E4E68", COLORS["cyan"], COLORS["critical"]], hover_data=["Reopened", "Complaints"])
         fig.update_layout(title={"text": "Reopened complaint analysis", "x": 0.02, "font": {"size": 13, "color": COLORS["text"]}}, xaxis_title="District · state", yaxis_title="Reopened rate (%)", coloraxis_showscale=False)
         _show_chart(fig, "analytics-reopened")
 
@@ -544,166 +585,256 @@ def _snapshot_key(version, object_id):
     return f"{hash(version)}:{object_id}"
 
 
-def _render_root_cause(complaints, patterns, memberships, version):
-    _section("ROOT-CAUSE INTELLIGENCE", "Review evidence with AI assistance", "Gemini runs only when requested. Responses are cached for this session and remain subject to officer review.")
-    complaint_tab, pattern_tab = st.tabs(["Individual complaint", "Recurring pattern"])
+def _location_search_controls(
+    frame: pd.DataFrame,
+    *,
+    key_prefix: str,
+    search_columns: tuple[str, ...],
+    search_placeholder: str,
+) -> pd.DataFrame:
+    """Render shared State -> District -> Text search controls for fast record lookup."""
+    state_key = f"{key_prefix}_state"
+    district_key = f"{key_prefix}_district"
+    search_key = f"{key_prefix}_search"
 
-    with complaint_tab:
+    states = sorted(
+        {
+            str(val).strip()
+            for val in frame.get("state", pd.Series(dtype=str)).dropna()
+            if str(val).strip()
+        }
+    )
+    state_options = ["All states", *states]
+    if st.session_state.get(state_key) not in state_options:
+        st.session_state[state_key] = "All states"
+
+    col_state, col_district, col_search = st.columns([1.0, 1.0, 1.3], gap="small")
+    with col_state:
+        chosen_state = st.selectbox("Filter by state", state_options, key=state_key)
+
+    state_scoped = filter_records_by_location_and_query(frame, state=chosen_state)
+    districts = sorted(
+        {
+            str(val).strip()
+            for val in state_scoped.get("district", pd.Series(dtype=str)).dropna()
+            if str(val).strip()
+        }
+    )
+    district_options = ["All districts", *districts]
+    if st.session_state.get(district_key) not in district_options:
+        st.session_state[district_key] = "All districts"
+
+    with col_district:
+        chosen_district = st.selectbox("Filter by district", district_options, key=district_key)
+    with col_search:
+        query = st.text_input(
+            "Search ID, category, locality, or text",
+            placeholder=search_placeholder,
+            key=search_key,
+        )
+
+    return filter_records_by_location_and_query(
+        state_scoped,
+        district=chosen_district,
+        query=query,
+        search_columns=search_columns,
+    )
+
+
+def _render_root_cause(complaints, patterns, memberships, version):
+    _section("ROOT-CAUSE INTELLIGENCE", "Review evidence with AI assistance", "Filter by state, district, or keyword to find a complaint or pattern quickly. Gemini runs only when requested.")
+    if "_pending_root_cause_mode" in st.session_state:
+        st.session_state["root_cause_mode"] = st.session_state.pop("_pending_root_cause_mode")
+    if "_pending_pattern_id" in st.session_state:
+        pending_pid = str(st.session_state.pop("_pending_pattern_id"))
+        st.session_state["rc_pattern_state"] = "All states"
+        st.session_state["rc_pattern_district"] = "All districts"
+        st.session_state["rc_pattern_search"] = ""
+        st.session_state["pattern_ai_selector"] = pending_pid
+
+    mode = st.radio(
+        "Review mode",
+        ["Individual complaint", "Recurring pattern"],
+        horizontal=True,
+        label_visibility="collapsed",
+        key="root_cause_mode",
+    )
+
+    if mode == "Individual complaint":
         if complaints.empty:
             _empty_state("No complaints match the current filters.")
         else:
-            complaint_lookup = {
-                str(row["complaint_id"]): row
-                for row in complaints.to_dict(orient="records")
-            }
-            complaint_ids = list(complaint_lookup)
-            selected_complaint_id = st.selectbox(
-                "Select a complaint",
-                complaint_ids,
-                format_func=lambda value: (
-                    f"{value} · {complaint_lookup[value]['category']} · "
-                    f"{str(complaint_lookup[value]['description_clean'])[:62]}"
-                ),
-                key="individual_complaint_selector",
+            matched_complaints = _location_search_controls(
+                complaints,
+                key_prefix="rc_complaint",
+                search_columns=("complaint_id", "category", "department", "locality", "description_clean"),
+                search_placeholder="e.g. BBMP-212, pothole, water...",
             )
-            complaint = complaint_lookup[selected_complaint_id]
-            with st.container(border=True):
-                st.markdown(f"**{complaint['department']} · {complaint['category']}**")
-                st.caption(f"{complaint['district']}, {complaint['state']} · {complaint['locality']} · {complaint['registered_at']}")
-                st.text(redact_sensitive_text(str(complaint["description_clean"])))
-                analysis_key = _snapshot_key(version, f"complaint:{selected_complaint_id}")
-                ai_consent = st.checkbox(
-                    "I confirm I’m authorized to send this redacted complaint excerpt and its department/category to Google Gemini for analysis.",
-                    key=f"ai-consent-{analysis_key}",
+            if matched_complaints.empty:
+                _empty_state("No complaints match that state, district, or search filter.")
+            else:
+                complaint_lookup = {
+                    str(row["complaint_id"]): row
+                    for row in matched_complaints.to_dict(orient="records")
+                }
+                complaint_ids = list(complaint_lookup)
+                selected_complaint_id = st.selectbox(
+                    f"Select a complaint ({len(complaint_ids):,} matching)",
+                    complaint_ids,
+                    format_func=lambda value: (
+                        f"{value} · {complaint_lookup[value]['district']}, {complaint_lookup[value]['state']} · "
+                        f"{complaint_lookup[value]['category']} · {str(complaint_lookup[value]['description_clean'])[:48]}"
+                    ),
+                    key="individual_complaint_selector",
                 )
-                if st.button("Analyze complaint with Gemini", type="primary", disabled=not ai_consent, key=f"analyze-complaint-{analysis_key}"):
-                    try:
-                        with st.spinner("Reviewing complaint evidence with Gemini…"):
-                            result = analyze_complaint(complaint)
-                    except (APIError, ValueError, json.JSONDecodeError) as error:
-                        _show_gemini_error(error)
-                    else:
-                        st.session_state.setdefault("complaint_analyses", {})[analysis_key] = result
-                cached = st.session_state.get("complaint_analyses", {}).get(analysis_key)
-                if cached:
-                    st.divider()
-                    _show_complaint_analysis(cached)
+                complaint = complaint_lookup[selected_complaint_id]
+                with st.container(border=True):
+                    st.markdown(f"**{complaint['department']} · {complaint['category']}**")
+                    st.caption(f"{complaint['district']}, {complaint['state']} · {complaint['locality']} · {complaint['registered_at']}")
+                    st.text(redact_sensitive_text(str(complaint["description_clean"])))
+                    analysis_key = _snapshot_key(version, f"complaint:{selected_complaint_id}")
+                    ai_consent = st.checkbox(
+                        "I confirm I’m authorized to send this redacted complaint excerpt and its department/category to Google Gemini for analysis.",
+                        key=f"ai-consent-{analysis_key}",
+                    )
+                    if st.button("Analyze complaint with Gemini", type="primary", disabled=not ai_consent, key=f"analyze-complaint-{analysis_key}"):
+                        try:
+                            with st.spinner("Reviewing complaint evidence with Gemini…"):
+                                result = analyze_complaint(complaint)
+                        except (APIError, ValueError, json.JSONDecodeError) as error:
+                            _show_gemini_error(error)
+                        else:
+                            st.session_state.setdefault("complaint_analyses", {})[analysis_key] = result
+                    cached = st.session_state.get("complaint_analyses", {}).get(analysis_key)
+                    if cached:
+                        st.divider()
+                        _show_complaint_analysis(cached)
 
-    with pattern_tab:
+    else:
         if patterns.empty:
             _empty_state("No recurring patterns remain after applying the current filters.")
         else:
-            lookup = {str(row["pattern_id"]): row for row in patterns.to_dict(orient="records")}
-            pattern_ids = list(lookup)
-            selected_pattern_id = st.selectbox(
-                "Select a recurring pattern",
-                pattern_ids,
-                format_func=lambda value: (
-                    f"{lookup[value]['category']} · {lookup[value]['district']}, {lookup[value].get('state', 'Unknown')} / "
-                    f"{lookup[value]['locality']} · {lookup[value]['total_complaints']} complaints"
-                ),
-                key="pattern_ai_selector",
+            sorted_patterns = patterns.sort_values(["priority_score", "total_complaints"], ascending=[False, False])
+            matched_patterns = _location_search_controls(
+                sorted_patterns,
+                key_prefix="rc_pattern",
+                search_columns=("pattern_id", "category", "department", "locality"),
+                search_placeholder="e.g. PAT-, Streetlight, Bhopal...",
             )
-            pattern = lookup[selected_pattern_id]
-            examples = representative_examples(selected_pattern_id, memberships, complaints)
-            analysis_key = _snapshot_key(version, f"pattern:{selected_pattern_id}")
-            with st.container(border=True):
-                info, evidence = st.columns([0.95, 1.05], gap="large")
-                with info:
-                    st.markdown(f"**{pattern['department']} · {pattern['category']}**")
-                    st.caption(f"{pattern['district']}, {pattern.get('state', 'Unknown')} · {pattern['locality']}")
-                    st.write(f"{int(pattern['total_complaints']):,} complaints · {int(pattern['open_count']):,} open · {int(pattern['reopened_count']):,} reopened")
-                    st.caption(f"Observed {pattern['first_seen']} to {pattern['last_seen']} · lexical similarity {pattern['similarity_score']:.2f}")
-                with evidence:
-                    st.markdown("**Representative evidence**")
-                    if examples:
-                        for excerpt in examples:
-                            st.text(redact_sensitive_text(excerpt))
-                    else:
-                        st.caption("No complaint excerpts match the current filters.")
-                ai_consent = st.checkbox(
-                    "I confirm I’m authorized to send these screened excerpts and aggregate counts to Google Gemini for analysis.",
-                    key=f"ai-consent-{analysis_key}",
+            if matched_patterns.empty:
+                _empty_state("No recurring patterns match that state, district, or search filter.")
+            else:
+                lookup = {str(row["pattern_id"]): row for row in matched_patterns.to_dict(orient="records")}
+                pattern_ids = list(lookup)
+                selected_pattern_id = st.selectbox(
+                    f"Select a recurring pattern ({len(pattern_ids):,} matching)",
+                    pattern_ids,
+                    format_func=lambda value: (
+                        f"{lookup[value]['district']}, {lookup[value].get('state', 'Unknown')} · "
+                        f"{lookup[value]['category']} / {lookup[value]['locality']} · {lookup[value]['total_complaints']} complaints"
+                    ),
+                    key="pattern_ai_selector",
                 )
-                if st.button("Analyze recurring pattern with Gemini", type="primary", disabled=not ai_consent, key=f"analyze-pattern-{analysis_key}"):
-                    try:
-                        with st.spinner("Assessing the pattern and its evidence with Gemini…"):
-                            result = analyze_pattern(pattern, examples=examples)
-                    except (APIError, ValueError, json.JSONDecodeError) as error:
-                        _show_gemini_error(error)
-                    else:
-                        st.session_state.setdefault("pattern_analyses", {})[analysis_key] = result
-                cached = st.session_state.get("pattern_analyses", {}).get(analysis_key)
-                if cached:
-                    st.divider()
-                    _show_pattern_analysis(cached)
-                    feedback = get_feedback(selected_pattern_id)
-                    if feedback:
-                        st.markdown("**Latest officer response**")
-                        st.write(f"Decision: {feedback['decision']}")
-                        if feedback.get("cause_hypothesis"):
-                            st.write(f"Root-cause review: {feedback.get('cause_review', 'Not reviewed')} · {feedback['cause_hypothesis']}")
-                        if feedback.get("officer_action"):
-                            st.write(f"Recorded action: {feedback['officer_action']}")
-                        if feedback.get("rationale"):
-                            st.caption(f"Rationale: {feedback['rationale']}")
-                        st.caption(f"Saved {feedback['updated_at']} (UTC)")
-                    with st.form(f"officer-response-{selected_pattern_id}"):
-                        cause_reviews = sorted(CAUSE_REVIEW_STATUSES)
-                        current_cause_review = feedback.get("cause_review", "Not reviewed") if feedback else "Not reviewed"
-                        cause_review = st.selectbox(
-                            "Review the AI root-cause hypothesis",
-                            cause_reviews,
-                            index=cause_reviews.index(current_cause_review) if current_cause_review in cause_reviews else 0,
-                        )
-                        cause_hypothesis = st.text_area(
-                            "Root-cause hypothesis to retain (optional)",
-                            value=feedback.get("cause_hypothesis", cached.get("possible_causes", "")) if feedback else cached.get("possible_causes", ""),
-                            max_chars=1200,
-                        )
-                        decisions = sorted(DECISIONS)
-                        decision = st.selectbox("Officer response", decisions, index=decisions.index(feedback["decision"]) if feedback and feedback["decision"] in DECISIONS else 0)
-                        revised_action = st.text_area("Revised intervention (required when edited)", value=feedback.get("officer_action", "") if feedback and feedback.get("decision") == "Edited" else "", max_chars=1000)
-                        rationale = st.text_area("Review note (optional; no personal details)", value=feedback.get("rationale", "") if feedback else "", max_chars=1000)
-                        owner = st.text_input("Action owner or team", value=feedback.get("owner", "") if feedback else "", max_chars=120)
-                        due_date = st.text_input("Due date (YYYY-MM-DD, optional)", value=feedback.get("due_date", "") if feedback else "")
-                        statuses = sorted(INTERVENTION_STATUSES)
-                        current_status = feedback.get("status", "Proposed") if feedback else "Proposed"
-                        status = st.selectbox("Implementation status", statuses, index=statuses.index(current_status) if current_status in statuses else 0)
-                        outcome_notes = st.text_area("Implementation / follow-up outcome (optional; no personal details)", value=feedback.get("outcome_notes", "") if feedback else "", max_chars=1000)
-                        count_known = st.checkbox(
-                            "Follow-up repeat complaint count is known",
-                            value=feedback.get("follow_up_repeat_count") is not None if feedback else False,
-                        )
-                        follow_up_repeat_count = st.number_input(
-                            "Repeat complaints in follow-up window",
-                            min_value=0,
-                            step=1,
-                            value=int(feedback.get("follow_up_repeat_count") or 0) if feedback else 0,
-                            disabled=not count_known,
-                        )
-                        submitted = st.form_submit_button("Save officer response", type="primary")
-                    if submitted:
-                        try:
-                            save_feedback(
-                                selected_pattern_id,
-                                decision,
-                                cached["recommended_action"],
-                                revised_action,
-                                rationale,
-                                owner=owner,
-                                due_date=due_date,
-                                status=status,
-                                outcome_notes=outcome_notes,
-                                follow_up_repeat_count=int(follow_up_repeat_count) if count_known else None,
-                                cause_hypothesis=cause_hypothesis,
-                                cause_review=cause_review,
-                            )
-                        except ValueError as error:
-                            st.error(str(error))
+                pattern = lookup[selected_pattern_id]
+                examples = representative_examples(selected_pattern_id, memberships, complaints)
+                analysis_key = _snapshot_key(version, f"pattern:{selected_pattern_id}")
+                with st.container(border=True):
+                    info, evidence = st.columns([0.95, 1.05], gap="large")
+                    with info:
+                        st.markdown(f"**{pattern['department']} · {pattern['category']}**")
+                        st.caption(f"{pattern['district']}, {pattern.get('state', 'Unknown')} · {pattern['locality']}")
+                        st.write(f"{int(pattern['total_complaints']):,} complaints · {int(pattern['open_count']):,} open · {int(pattern['reopened_count']):,} reopened")
+                        st.caption(f"Observed {pattern['first_seen']} to {pattern['last_seen']} · lexical similarity {pattern['similarity_score']:.2f}")
+                    with evidence:
+                        st.markdown("**Representative evidence**")
+                        if examples:
+                            for excerpt in examples:
+                                st.text(redact_sensitive_text(excerpt))
                         else:
-                            st.success("Officer response saved locally.")
-                            st.rerun()
+                            st.caption("No complaint excerpts match the current filters.")
+                    ai_consent = st.checkbox(
+                        "I confirm I’m authorized to send these screened excerpts and aggregate counts to Google Gemini for analysis.",
+                        key=f"ai-consent-{analysis_key}",
+                    )
+                    if st.button("Analyze recurring pattern with Gemini", type="primary", disabled=not ai_consent, key=f"analyze-pattern-{analysis_key}"):
+                        try:
+                            with st.spinner("Assessing the pattern and its evidence with Gemini…"):
+                                result = analyze_pattern(pattern, examples=examples)
+                        except (APIError, ValueError, json.JSONDecodeError) as error:
+                            _show_gemini_error(error)
+                        else:
+                            st.session_state.setdefault("pattern_analyses", {})[analysis_key] = result
+                    cached = st.session_state.get("pattern_analyses", {}).get(analysis_key)
+                    if cached:
+                        st.divider()
+                        _show_pattern_analysis(cached)
+                        feedback = get_feedback(selected_pattern_id)
+                        if feedback:
+                            st.markdown("**Latest officer response**")
+                            st.write(f"Decision: {feedback['decision']}")
+                            if feedback.get("cause_hypothesis"):
+                                st.write(f"Root-cause review: {feedback.get('cause_review', 'Not reviewed')} · {feedback['cause_hypothesis']}")
+                            if feedback.get("officer_action"):
+                                st.write(f"Recorded action: {feedback['officer_action']}")
+                            if feedback.get("rationale"):
+                                st.caption(f"Rationale: {feedback['rationale']}")
+                            st.caption(f"Saved {feedback['updated_at']} (UTC)")
+                        with st.form(f"officer-response-{selected_pattern_id}"):
+                            cause_reviews = sorted(CAUSE_REVIEW_STATUSES)
+                            current_cause_review = feedback.get("cause_review", "Not reviewed") if feedback else "Not reviewed"
+                            cause_review = st.selectbox(
+                                "Review the AI root-cause hypothesis",
+                                cause_reviews,
+                                index=cause_reviews.index(current_cause_review) if current_cause_review in cause_reviews else 0,
+                            )
+                            cause_hypothesis = st.text_area(
+                                "Root-cause hypothesis to retain (optional)",
+                                value=feedback.get("cause_hypothesis", cached.get("possible_causes", "")) if feedback else cached.get("possible_causes", ""),
+                                max_chars=1200,
+                            )
+                            decisions = sorted(DECISIONS)
+                            decision = st.selectbox("Officer response", decisions, index=decisions.index(feedback["decision"]) if feedback and feedback["decision"] in DECISIONS else 0)
+                            revised_action = st.text_area("Revised intervention (required when edited)", value=feedback.get("officer_action", "") if feedback and feedback.get("decision") == "Edited" else "", max_chars=1000)
+                            rationale = st.text_area("Review note (optional; no personal details)", value=feedback.get("rationale", "") if feedback else "", max_chars=1000)
+                            owner = st.text_input("Action owner or team", value=feedback.get("owner", "") if feedback else "", max_chars=120)
+                            due_date = st.text_input("Due date (YYYY-MM-DD, optional)", value=feedback.get("due_date", "") if feedback else "")
+                            statuses = sorted(INTERVENTION_STATUSES)
+                            current_status = feedback.get("status", "Proposed") if feedback else "Proposed"
+                            status = st.selectbox("Implementation status", statuses, index=statuses.index(current_status) if current_status in statuses else 0)
+                            outcome_notes = st.text_area("Implementation / follow-up outcome (optional; no personal details)", value=feedback.get("outcome_notes", "") if feedback else "", max_chars=1000)
+                            count_known = st.checkbox(
+                                "Follow-up repeat complaint count is known",
+                                value=feedback.get("follow_up_repeat_count") is not None if feedback else False,
+                            )
+                            follow_up_repeat_count = st.number_input(
+                                "Repeat complaints in follow-up window",
+                                min_value=0,
+                                step=1,
+                                value=int(feedback.get("follow_up_repeat_count") or 0) if feedback else 0,
+                                disabled=not count_known,
+                            )
+                            submitted = st.form_submit_button("Save officer response", type="primary")
+                        if submitted:
+                            try:
+                                save_feedback(
+                                    selected_pattern_id,
+                                    decision,
+                                    cached["recommended_action"],
+                                    revised_action,
+                                    rationale,
+                                    owner=owner,
+                                    due_date=due_date,
+                                    status=status,
+                                    outcome_notes=outcome_notes,
+                                    follow_up_repeat_count=int(follow_up_repeat_count) if count_known else None,
+                                    cause_hypothesis=cause_hypothesis,
+                                    cause_review=cause_review,
+                                )
+                            except ValueError as error:
+                                st.error(str(error))
+                            else:
+                                st.success("Officer response saved locally.")
+                                st.rerun()
 
 
 def _render_patterns(patterns):
@@ -778,7 +909,7 @@ def _render_districts(complaints, patterns):
     district_metrics["District"] = district_metrics["district"] + " · " + district_metrics["state"]
     a, b = st.columns(2, gap="medium")
     with a:
-        fig = px.bar(district_metrics.sort_values("Complaints"), x="Complaints", y="District", orientation="h", color="Complaints", color_continuous_scale=["#164B61", COLORS["cyan"]], hover_data=["Open", "Reopened", "Reopened rate"])
+        fig = px.bar(district_metrics.sort_values("Complaints"), x="Complaints", y="District", orientation="h", color="Complaints", color_continuous_scale=["#1E4E68", COLORS["cyan"]], hover_data=["Open", "Reopened", "Reopened rate"])
         fig.update_layout(title={"text": "Complaint volume by district", "x": .02, "font": {"size": 13, "color": COLORS["text"]}}, coloraxis_showscale=False)
         _show_chart(fig, "district-volume")
     with b:
@@ -973,6 +1104,15 @@ def _recommendation_action(category):
     return CATEGORY_ACTIONS.get(str(category), CATEGORY_ACTIONS["Other"])
 
 
+def _jump_to_root_cause(pattern_id: str):
+    st.session_state["workspace_page"] = "Root-cause intelligence"
+    st.session_state["root_cause_mode"] = "Recurring pattern"
+    st.session_state["rc_pattern_state"] = "All states"
+    st.session_state["rc_pattern_district"] = "All districts"
+    st.session_state["rc_pattern_search"] = ""
+    st.session_state["pattern_ai_selector"] = pattern_id
+
+
 def _render_action_center(patterns, version):
     _section("PREVENTIVE ACTION CENTER", "Turn repeat signals into follow-up", "Draft operational actions are category-based prompts. AI hypotheses appear only after an officer requests analysis.")
     if patterns.empty:
@@ -1027,7 +1167,14 @@ def _render_action_center(patterns, version):
         st.write(item["Suggested preventive follow-up"])
         st.caption(f"Source: {item['Action source']}. Draft for officer review; not an automated instruction.")
         if item["Action source"] != "Gemini hypothesis":
-            st.info("Request a Gemini assessment on the Root-cause intelligence page to add an evidence-linked AI hypothesis and intervention.")
+            st.caption("Showing a category-based draft because no Gemini assessment has been run for this pattern yet.")
+            st.button(
+                "Analyze this pattern in Root-cause intelligence ->",
+                type="primary",
+                key="jump-root-cause",
+                on_click=_jump_to_root_cause,
+                args=(str(selected),),
+            )
     st.download_button(
         "Export preventive action proposals as CSV",
         to_safe_csv_bytes(recommendations),
@@ -1095,15 +1242,48 @@ def _render_intervention_tracker(patterns):
             if column in patterns.columns
         ]
         frame = frame.merge(patterns[context_columns].drop_duplicates("pattern_id"), on="pattern_id", how="left")
-    today = pd.Timestamp.now().date()
-    due = pd.to_datetime(frame.get("due_date", pd.Series(index=frame.index, dtype=object)), errors="coerce").dt.date
-    active = ~frame["status"].isin(["Completed", "Closed"])
-    overdue_count = int((active & due.notna() & due.lt(today)).sum())
-    status_counts = frame["status"].value_counts()
-    metric_cols = st.columns(3)
-    metric_cols[0].metric("Tracked interventions", len(frame))
-    metric_cols[1].metric("Overdue", overdue_count)
-    metric_cols[2].metric("Completed", int(status_counts.get("Completed", 0)))
+    summary = summarize_intervention_metrics(records)
+    closure_display = (
+        f"{summary['action_closure_rate']:.1f}%"
+        if summary["action_closure_rate"] is not None
+        else "—"
+    )
+    cause_display = (
+        f"{summary['cause_acceptance_rate']:.1f}%"
+        if summary["cause_acceptance_rate"] is not None
+        else "—"
+    )
+    decision_display = (
+        f"{summary['decision_acceptance_rate']:.1f}%"
+        if summary["decision_acceptance_rate"] is not None
+        else "—"
+    )
+    metric_cols = st.columns(5, gap="small")
+    with metric_cols[0]:
+        _metric_card("Tracked interventions", f"{summary['tracked_count']:,}", "Officer-reviewed pattern records", "cyan")
+    with metric_cols[1]:
+        _metric_card("Action closure rate", closure_display, f"{summary['closed_count']} completed or closed", "teal")
+    with metric_cols[2]:
+        _metric_card(
+            "Root-cause acceptance",
+            cause_display,
+            f"{summary['supported_causes_count']} supported of {summary['reviewed_causes_count']} reviewed",
+            "teal",
+        )
+    with metric_cols[3]:
+        _metric_card(
+            "Action plan acceptance",
+            decision_display,
+            f"{summary['accepted_decisions_count']} accepted or edited",
+            "cyan",
+        )
+    with metric_cols[4]:
+        _metric_card(
+            "Overdue actions",
+            f"{summary['overdue_count']:,}",
+            "Active records past due date",
+            "critical" if summary["overdue_count"] else "warning",
+        )
     display_columns = [
         "pattern_id", "state", "district", "department", "category", "decision",
         "cause_review", "cause_hypothesis", "owner", "due_date", "status",
@@ -1273,6 +1453,12 @@ def _render_about(complaints, patterns):
         "All bundled complaint records are synthetic. Similar text does not establish a shared cause. "
         "Priority is a relative sorting index, not a severity rating. AI outputs are hypotheses and must be checked against source records."
     )
+    st.markdown("### P1 alignment & pilot measures")
+    st.markdown(
+        "- **Target context:** Built for CM Helpline 181 & line departments (with a one-click **MP 181 focus** preset in the sidebar).\n"
+        "- **Repeat-prevention focus:** Tracks reopened share, 30-day emerging trend alerts, root-cause acceptance, action closure rate, and follow-up repeat counts.\n"
+        "- **Guardrails:** No automated adverse action against complainants or officers; basic PII/location screening before optional Gemini analysis; explicit human confirmation required."
+    )
     st.markdown("### Current filtered scope")
     st.write(f"{len(complaints):,} complaints · {len(patterns):,} recurring clusters")
     st.write("The India Complaint Map uses sourced district boundaries and approximate district centroids, never randomized complaint coordinates.")
@@ -1325,7 +1511,6 @@ def main():
     filtered_patterns = add_priority_score(filtered_patterns)
 
     _render_page_header(page)
-    _render_demo_notice()
     if page == "Executive overview":
         _render_overview(filtered_complaints, filtered_patterns)
     elif page == "Complaint analytics":

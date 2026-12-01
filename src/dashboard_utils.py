@@ -182,3 +182,88 @@ def add_priority_score(patterns: pd.DataFrame) -> pd.DataFrame:
         + 0.10 * recency_component
     ).round(1)
     return scored
+
+
+def summarize_intervention_metrics(
+    records: Iterable[dict[str, object]],
+    *,
+    reference_date: object | None = None,
+) -> dict[str, object]:
+    """Compute P1 follow-through KPIs from officer intervention records."""
+    rows = list(records)
+    if not rows:
+        return {
+            "tracked_count": 0,
+            "overdue_count": 0,
+            "closed_count": 0,
+            "action_closure_rate": None,
+            "reviewed_causes_count": 0,
+            "supported_causes_count": 0,
+            "cause_acceptance_rate": None,
+            "accepted_decisions_count": 0,
+            "decision_acceptance_rate": None,
+        }
+
+    frame = pd.DataFrame(rows)
+    today = (
+        pd.Timestamp(reference_date).date()
+        if reference_date is not None
+        else pd.Timestamp.now().date()
+    )
+    statuses = frame.get("status", pd.Series("Proposed", index=frame.index)).fillna("Proposed").astype(str)
+    closed_mask = statuses.isin(["Completed", "Closed"])
+    due = pd.to_datetime(
+        frame.get("due_date", pd.Series(index=frame.index, dtype=object)),
+        errors="coerce",
+    ).dt.date
+    overdue_count = int((~closed_mask & due.notna() & due.lt(today)).sum())
+    tracked_count = len(frame)
+    closed_count = int(closed_mask.sum())
+
+    cause_reviews = frame.get("cause_review", pd.Series("Not reviewed", index=frame.index)).fillna("Not reviewed").astype(str)
+    reviewed_mask = cause_reviews.ne("Not reviewed") & cause_reviews.ne("")
+    reviewed_causes_count = int(reviewed_mask.sum())
+    supported_causes_count = int(cause_reviews.eq("Supported").sum())
+
+    decisions = frame.get("decision", pd.Series("", index=frame.index)).fillna("").astype(str)
+    accepted_decisions_count = int(decisions.isin(["Accepted", "Edited"]).sum())
+
+    return {
+        "tracked_count": tracked_count,
+        "overdue_count": overdue_count,
+        "closed_count": closed_count,
+        "action_closure_rate": round(closed_count / tracked_count * 100, 1),
+        "reviewed_causes_count": reviewed_causes_count,
+        "supported_causes_count": supported_causes_count,
+        "cause_acceptance_rate": (
+            round(supported_causes_count / reviewed_causes_count * 100, 1)
+            if reviewed_causes_count
+            else None
+        ),
+        "accepted_decisions_count": accepted_decisions_count,
+        "decision_acceptance_rate": round(accepted_decisions_count / tracked_count * 100, 1),
+    }
+
+
+def filter_records_by_location_and_query(
+    frame: pd.DataFrame,
+    *,
+    state: str = "All states",
+    district: str = "All districts",
+    query: str = "",
+    search_columns: Iterable[str] = (),
+) -> pd.DataFrame:
+    """Filter complaints or patterns by state, district, and substring query."""
+    scoped = frame
+    if state and state != "All states" and "state" in scoped.columns:
+        scoped = scoped.loc[scoped["state"].astype(str).eq(state)]
+    if district and district != "All districts" and "district" in scoped.columns:
+        scoped = scoped.loc[scoped["district"].astype(str).eq(district)]
+    normalized_query = str(query or "").strip().lower()
+    if normalized_query and not scoped.empty:
+        mask = pd.Series(False, index=scoped.index)
+        for column in search_columns:
+            if column in scoped.columns:
+                mask |= scoped[column].fillna("").astype(str).str.lower().str.contains(normalized_query, regex=False)
+        scoped = scoped.loc[mask]
+    return scoped.copy()

@@ -1,312 +1,824 @@
 ﻿pattern_id,state,department,category,district,locality,total_complaints,reopened_count,open_count,reopened_rate,first_seen,last_seen,similarity_score
-PAT-00D9A09A89D8,Uttar Pradesh,Municipal Corporation,Drainage,Mirzapur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-14,2026-11-20,0.324
-PAT-00F78A448926,Karnataka,Water Supply,Water,Udupi,District-level aggregate (synthetic),2,1,1,50.0,2026-09-17,2026-11-09,0.175
-PAT-02F771D8938A,Uttar Pradesh,Municipal Corporation,Streetlight,Mainpuri,District-level aggregate (synthetic),2,0,2,0.0,2026-11-02,2026-11-10,1.0
-PAT-03D65245D518,Bihar,Municipal Corporation,Streetlight,Madhubani,District-level aggregate (synthetic),2,0,2,0.0,2026-09-22,2026-10-21,1.0
-PAT-03E607766314,Tripura,Electricity,Electricity,Khowai,District-level aggregate (synthetic),2,0,0,0.0,2026-09-11,2026-11-10,0.165
-PAT-053B57AF000F,Chhattisgarh,Municipal Corporation,Drainage,Bemetra,District-level aggregate (synthetic),2,0,0,0.0,2026-09-27,2026-10-27,0.149
-PAT-05E0EB9625E5,Haryana,Water Supply,Water,Gurgaon,District-level aggregate (synthetic),2,0,0,0.0,2026-09-10,2026-09-20,0.344
-PAT-064F74B6A947,Gujarat,Water Supply,Water,Panch Mahals,District-level aggregate (synthetic),2,0,0,0.0,2026-10-24,2026-11-19,1.0
-PAT-073E0F60E577,Madhya Pradesh,Water Supply,Water,Agar,District-level aggregate (synthetic),2,0,1,0.0,2026-10-11,2026-11-16,1.0
-PAT-08433D6FEDC3,Tripura,Public Works,Road,Unokoti,District-level aggregate (synthetic),2,0,1,0.0,2026-11-15,2026-11-18,1.0
-PAT-08845CC23139,Uttar Pradesh,Public Works,Road,Kaushambi,District-level aggregate (synthetic),2,0,0,0.0,2026-09-05,2026-11-13,1.0
-PAT-08C82594ED3B,Assam,Municipal Corporation,Drainage,Chirang,District-level aggregate (synthetic),2,1,0,50.0,2026-10-26,2026-11-15,0.149
-PAT-08FD59A30891,Maharashtra,Electricity,Electricity,Sindhudurg,District-level aggregate (synthetic),2,1,0,50.0,2026-09-03,2026-10-01,1.0
-PAT-0D4B877413E2,Jharkhand,Public Works,Road,Pashchimi Singhbhum,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-10-20,0.259
-PAT-0D7FF5F3EC17,Uttar Pradesh,Electricity,Electricity,Farrukhabad,District-level aggregate (synthetic),2,1,0,50.0,2026-09-26,2026-11-14,1.0
-PAT-0D83BC560D95,Madhya Pradesh,Water Supply,Water,Khandwa (East Nimar),District-level aggregate (synthetic),2,1,0,50.0,2026-10-03,2026-11-07,0.14
-PAT-0EA0E4480809,Andhra Pradesh,Public Works,Road,Guntur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-22,2026-09-23,0.259
-PAT-0F01553030C3,Assam,Water Supply,Water,Sivasagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-09-22,1.0
-PAT-0F5C4B8448EC,Bihar,Public Works,Road,Kishanganj,District-level aggregate (synthetic),2,1,0,50.0,2026-10-28,2026-11-09,0.31
-PAT-1195C70C571D,Mizoram,Municipal Corporation,Streetlight,Saiha,District-level aggregate (synthetic),2,1,1,50.0,2026-09-24,2026-11-21,1.0
-PAT-11B990B2E32C,Arunachal Pradesh,Public Works,Road,Namsai,District-level aggregate (synthetic),2,0,0,0.0,2026-10-01,2026-11-18,1.0
-PAT-1265053880B5,Tamil Nadu,Water Supply,Water,Karur,District-level aggregate (synthetic),2,0,0,0.0,2026-10-04,2026-10-19,0.126
-PAT-135D4744309E,Uttar Pradesh,Public Works,Road,Mau,District-level aggregate (synthetic),2,1,0,50.0,2026-09-18,2026-11-11,1.0
-PAT-13B008058D69,Jharkhand,Public Works,Road,Deoghar,District-level aggregate (synthetic),2,0,1,0.0,2026-10-05,2026-10-18,0.259
-PAT-1529447B61E8,Bihar,Electricity,Electricity,Purnia,District-level aggregate (synthetic),2,0,0,0.0,2026-09-03,2026-11-07,0.152
-PAT-15B089DB9C0D,Punjab,Water Supply,Water,Fazilka,District-level aggregate (synthetic),2,2,1,100.0,2026-10-11,2026-10-20,0.14
-PAT-15CE56B67F78,Chhattisgarh,Water Supply,Water,Bilaspur,District-level aggregate (synthetic),2,1,0,50.0,2026-11-08,2026-11-13,0.344
-PAT-162C228DAA5C,Bihar,Municipal Corporation,Drainage,Banka,District-level aggregate (synthetic),2,0,1,0.0,2026-09-25,2026-10-31,0.265
-PAT-16391A119E5B,Madhya Pradesh,Municipal Corporation,Streetlight,Dewas,District-level aggregate (synthetic),2,1,0,50.0,2026-11-13,2026-11-17,0.292
-PAT-164E5BC0124E,Madhya Pradesh,Water Supply,Water,Hoshangabad,District-level aggregate (synthetic),2,1,2,50.0,2026-09-05,2026-09-09,0.344
-PAT-1826A83D08A5,Nagaland,Water Supply,Water,Longleng,District-level aggregate (synthetic),2,0,0,0.0,2026-09-21,2026-10-10,0.167
-PAT-188886C50116,Haryana,Water Supply,Water,Sonipat,District-level aggregate (synthetic),2,1,1,50.0,2026-11-10,2026-11-12,0.25
-PAT-19880064CACD,Gujarat,Municipal Corporation,Drainage,The Dangs,District-level aggregate (synthetic),2,1,0,50.0,2026-09-22,2026-10-10,0.21
-PAT-1C554AC354BD,Odisha,Electricity,Electricity,Kandhamal,District-level aggregate (synthetic),2,1,0,50.0,2026-09-29,2026-11-16,0.237
-PAT-1CE440399DB4,Tamil Nadu,Water Supply,Water,Namakkal,District-level aggregate (synthetic),2,0,0,0.0,2026-09-26,2026-11-25,1.0
-PAT-1EA1BA855796,Gujarat,Public Works,Road,Surendranagar,District-level aggregate (synthetic),2,0,1,0.0,2026-09-08,2026-11-07,0.288
-PAT-1F2BCD898DC7,Rajasthan,Public Works,Road,Sikar,District-level aggregate (synthetic),2,0,1,0.0,2026-10-05,2026-10-31,1.0
-PAT-1FBA3187608A,Madhya Pradesh,Electricity,Electricity,Shahdol,District-level aggregate (synthetic),2,0,2,0.0,2026-10-08,2026-10-12,0.133
-PAT-1FDCAA7AE166,Gujarat,Electricity,Electricity,Tapi,District-level aggregate (synthetic),2,2,0,100.0,2026-10-20,2026-11-16,1.0
-PAT-2128650FBC0F,Maharashtra,Water Supply,Water,Wardha,District-level aggregate (synthetic),2,0,0,0.0,2026-10-16,2026-10-22,0.175
-PAT-225DBC0EE6CB,Jharkhand,Electricity,Electricity,Dhanbad,District-level aggregate (synthetic),2,2,0,100.0,2026-10-09,2026-10-14,0.293
-PAT-23AE323FE26C,Madhya Pradesh,Public Works,Road,Alirajpur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-20,2026-10-24,0.227
-PAT-23C556E0831A,Uttar Pradesh,Public Works,Road,Ambedkar Nagar,District-level aggregate (synthetic),2,0,1,0.0,2026-09-03,2026-10-31,1.0
-PAT-23C8EBEE7646,Arunachal Pradesh,Water Supply,Water,Siang,District-level aggregate (synthetic),2,1,0,50.0,2026-09-23,2026-10-31,1.0
-PAT-23E6687A7D0D,Karnataka,Municipal Corporation,Drainage,Koppal,District-level aggregate (synthetic),2,0,0,0.0,2026-09-14,2026-09-18,1.0
-PAT-250EE232B956,Chhattisgarh,Water Supply,Water,Gaurella Pendra Marwahi,District-level aggregate (synthetic),2,1,0,50.0,2026-09-15,2026-09-19,1.0
-PAT-2553F39A72EF,Tamil Nadu,Electricity,Electricity,Madurai,District-level aggregate (synthetic),2,0,2,0.0,2026-09-09,2026-11-22,1.0
-PAT-2578756515C2,Uttar Pradesh,Water Supply,Water,Saharanpur,District-level aggregate (synthetic),2,0,1,0.0,2026-11-04,2026-11-11,0.175
-PAT-2581A85FAAA0,Himachal Pradesh,Municipal Corporation,Drainage,Una,District-level aggregate (synthetic),2,0,1,0.0,2026-09-20,2026-10-12,0.265
-PAT-25EA2C24A461,Assam,Water Supply,Water,Golaghat,District-level aggregate (synthetic),2,1,0,50.0,2026-09-21,2026-11-22,0.14
-PAT-27DF4F80B26E,Jharkhand,Water Supply,Water,Giridih,District-level aggregate (synthetic),2,0,1,0.0,2026-10-25,2026-10-26,0.124
-PAT-27E1C87706CE,Gujarat,Public Works,Road,Mahisagar,District-level aggregate (synthetic),2,0,2,0.0,2026-09-06,2026-10-04,0.145
-PAT-28BCD28FA2ED,Karnataka,Electricity,Electricity,Ramanagara,District-level aggregate (synthetic),2,1,0,50.0,2026-10-24,2026-11-16,0.139
-PAT-2946FD8B6ACE,Uttar Pradesh,Municipal Corporation,Streetlight,Firozabad,District-level aggregate (synthetic),2,0,0,0.0,2026-09-28,2026-10-05,1.0
-PAT-2972CCF3222C,Jammu & Kashmir,Water Supply,Water,Jammu,District-level aggregate (synthetic),2,0,0,0.0,2026-10-18,2026-11-27,1.0
-PAT-2A2F73768D21,Gujarat,Public Works,Road,Patan,District-level aggregate (synthetic),2,0,1,0.0,2026-09-06,2026-09-24,1.0
-PAT-2EAC26884691,Odisha,Electricity,Electricity,Anugul,District-level aggregate (synthetic),2,1,1,50.0,2026-10-05,2026-11-10,0.165
-PAT-2F353F7D4699,Tamil Nadu,Municipal Corporation,Streetlight,Ranipet,District-level aggregate (synthetic),2,0,1,0.0,2026-11-07,2026-11-13,0.292
-PAT-2F5A3C73E3BA,Maharashtra,Water Supply,Water,Sangli,District-level aggregate (synthetic),2,1,0,50.0,2026-09-03,2026-10-13,0.25
-PAT-2FA0370BC217,Karnataka,Public Works,Road,Raichur,District-level aggregate (synthetic),2,1,1,50.0,2026-10-06,2026-11-18,0.163
-PAT-31D58BE943CB,Telangana,Public Works,Road,Khammam,District-level aggregate (synthetic),2,0,0,0.0,2026-09-05,2026-11-10,1.0
-PAT-32541DE95BBF,Chhattisgarh,Municipal Corporation,Streetlight,Kondagaon,District-level aggregate (synthetic),2,1,1,50.0,2026-09-05,2026-10-18,1.0
-PAT-3281689C2898,Bihar,Water Supply,Water,Araria,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-10-28,0.175
-PAT-3337D046C3D4,Uttar Pradesh,Electricity,Electricity,Hardoi,District-level aggregate (synthetic),2,1,0,50.0,2026-09-03,2026-10-17,0.165
-PAT-33394186CCD4,Meghalaya,Electricity,Electricity,East Khasi Hills,District-level aggregate (synthetic),2,1,0,50.0,2026-09-03,2026-10-02,0.143
-PAT-34046C4E42FA,Tripura,Water Supply,Water,Dhalai,District-level aggregate (synthetic),2,1,0,50.0,2026-10-31,2026-11-23,0.197
-PAT-342F97FB42C4,Rajasthan,Public Works,Road,Barmer,District-level aggregate (synthetic),2,0,0,0.0,2026-10-03,2026-11-20,1.0
-PAT-34A185CB0493,Sikkim,Water Supply,Water,East District,District-level aggregate (synthetic),2,1,1,50.0,2026-11-15,2026-11-27,0.197
-PAT-34C8A2A2B2BF,Telangana,Water Supply,Water,Vikarabad,District-level aggregate (synthetic),2,2,1,100.0,2026-10-05,2026-10-15,0.14
-PAT-377168756C8F,Jharkhand,Electricity,Electricity,Gumla,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-11-25,0.152
-PAT-37ABBB89F878,Lakshadweep,Municipal Corporation,Streetlight,Lakshadweep,District-level aggregate (synthetic),2,1,0,50.0,2026-09-14,2026-10-20,1.0
-PAT-38ED7BD4B82E,Andhra Pradesh,Municipal Corporation,Drainage,Visakhapatnam,District-level aggregate (synthetic),2,2,1,100.0,2026-09-08,2026-09-15,0.261
-PAT-395D77133078,Madhya Pradesh,Water Supply,Water,Chhatarpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-13,2026-10-03,0.159
-PAT-3A6815787634,Madhya Pradesh,Water Supply,Water,Shivpuri,District-level aggregate (synthetic),2,2,1,100.0,2026-10-26,2026-11-20,1.0
-PAT-3A89EB6CC3F6,Uttar Pradesh,Water Supply,Water,Muzaffarnagar,District-level aggregate (synthetic),2,1,0,50.0,2026-09-25,2026-11-16,0.25
-PAT-3AFC2EACBB98,Bihar,Public Works,Road,Saran,District-level aggregate (synthetic),2,0,2,0.0,2026-09-10,2026-10-02,1.0
-PAT-3BAD5E4DFF60,Gujarat,Electricity,Electricity,Porbandar,District-level aggregate (synthetic),2,0,1,0.0,2026-09-09,2026-09-18,0.152
-PAT-3BB91C60E54D,Sikkim,Municipal Corporation,Drainage,West District,District-level aggregate (synthetic),2,0,0,0.0,2026-10-09,2026-10-24,1.0
-PAT-3C4C8EE820AF,Uttar Pradesh,Water Supply,Water,Baghpat,District-level aggregate (synthetic),2,0,0,0.0,2026-10-15,2026-10-18,0.14
-PAT-3C935D83D309,Assam,Electricity,Electricity,Dibrugarh,District-level aggregate (synthetic),2,1,0,50.0,2026-09-04,2026-09-14,0.293
-PAT-3CA70A2B2DEA,Maharashtra,Public Works,Road,Bhandara,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-09-18,0.191
-PAT-3CD1D5D1DFB6,Madhya Pradesh,Electricity,Electricity,Damoh,District-level aggregate (synthetic),2,1,1,50.0,2026-10-01,2026-10-24,0.237
-PAT-3D51AAECFDA8,Maharashtra,Municipal Corporation,Drainage,Solapur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-25,2026-10-11,1.0
-PAT-3E974DFA838D,Uttarakhand,Electricity,Electricity,Rudraprayag,District-level aggregate (synthetic),2,1,0,50.0,2026-09-09,2026-10-30,1.0
-PAT-3ED65FC8BFA2,Andhra Pradesh,Water Supply,Water,West Godavari,District-level aggregate (synthetic),2,2,0,100.0,2026-09-18,2026-11-30,1.0
-PAT-3F382CF73815,Maharashtra,Water Supply,Water,Palghar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-07,2026-11-09,0.14
-PAT-3F4233B348A5,Himachal Pradesh,Water Supply,Water,Shimla,District-level aggregate (synthetic),2,0,1,0.0,2026-09-18,2026-10-10,0.126
-PAT-4087037A6BD4,Odisha,Electricity,Electricity,Malkangiri,District-level aggregate (synthetic),2,0,0,0.0,2026-09-16,2026-11-14,0.334
-PAT-40A17FBC4172,Rajasthan,Water Supply,Water,Kota,District-level aggregate (synthetic),2,1,1,50.0,2026-10-13,2026-10-29,0.26
-PAT-40CD2F38FB54,Punjab,Public Works,Road,Barnala,District-level aggregate (synthetic),2,1,1,50.0,2026-09-17,2026-10-30,0.145
-PAT-4270498559FE,Bihar,Water Supply,Water,Khagaria,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-11-03,0.159
-PAT-42A3C780F8C2,Uttar Pradesh,Municipal Corporation,Drainage,Gonda,District-level aggregate (synthetic),2,0,1,0.0,2026-09-22,2026-10-04,0.339
-PAT-42AE244E4352,Rajasthan,Municipal Corporation,Streetlight,Bikaner,District-level aggregate (synthetic),2,0,0,0.0,2026-10-01,2026-10-21,0.285
-PAT-42B2B4F0905C,Bihar,Water Supply,Water,Patna,District-level aggregate (synthetic),2,0,0,0.0,2026-11-17,2026-11-23,0.14
-PAT-434D9101AF3E,Punjab,Water Supply,Water,Kapurthala,District-level aggregate (synthetic),2,1,1,50.0,2026-10-15,2026-10-16,1.0
-PAT-435CF3AAC4DC,Odisha,Public Works,Road,Kalahandi,District-level aggregate (synthetic),2,0,1,0.0,2026-09-05,2026-11-16,0.31
-PAT-43FE733FED9B,Uttar Pradesh,Municipal Corporation,Drainage,Balrampur,District-level aggregate (synthetic),2,1,0,50.0,2026-11-11,2026-11-17,0.339
-PAT-444EA9406384,Gujarat,Public Works,Road,Jamnagar,District-level aggregate (synthetic),2,0,1,0.0,2026-11-15,2026-11-30,0.163
-PAT-45406B03C75D,Assam,Public Works,Road,Dhubri,District-level aggregate (synthetic),2,0,0,0.0,2026-09-22,2026-11-21,0.145
-PAT-464BF11B4351,Jharkhand,Municipal Corporation,Streetlight,Pakur,District-level aggregate (synthetic),2,0,0,0.0,2026-11-13,2026-11-30,0.131
-PAT-479BA737FCB6,Arunachal Pradesh,Municipal Corporation,Drainage,Kra Daadi,District-level aggregate (synthetic),2,1,0,50.0,2026-10-13,2026-11-24,0.324
-PAT-4811DA875C9B,Manipur,Municipal Corporation,Streetlight,Chandel,District-level aggregate (synthetic),2,1,1,50.0,2026-09-12,2026-10-21,0.257
-PAT-48B47EBF9BEB,Uttar Pradesh,Municipal Corporation,Streetlight,Moradabad,District-level aggregate (synthetic),2,0,0,0.0,2026-10-16,2026-11-06,1.0
-PAT-48EB4A2A8E20,West Bengal,Municipal Corporation,Streetlight,Paschim Medinipur,District-level aggregate (synthetic),2,0,1,0.0,2026-10-11,2026-11-10,1.0
-PAT-49316C84EE73,West Bengal,Water Supply,Water,Purba Medinipur,District-level aggregate (synthetic),2,1,1,50.0,2026-11-09,2026-11-27,0.14
-PAT-4B9FD73E695A,Tamil Nadu,Water Supply,Water,Dindigul,District-level aggregate (synthetic),2,0,0,0.0,2026-10-23,2026-11-30,0.167
-PAT-4BEC4970BCA1,Telangana,Water Supply,Water,Mancherial,District-level aggregate (synthetic),2,1,0,50.0,2026-10-03,2026-10-23,0.197
-PAT-509213F46897,Uttar Pradesh,Electricity,Electricity,Ballia,District-level aggregate (synthetic),2,0,0,0.0,2026-09-13,2026-09-17,0.181
-PAT-51C251FCE4EF,Karnataka,Public Works,Road,Chikkaballapura,District-level aggregate (synthetic),2,1,2,50.0,2026-10-15,2026-10-28,1.0
-PAT-5214BA5E85EC,Tamil Nadu,Public Works,Road,Thiruvallur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-10,2026-09-12,0.191
-PAT-535ECA3C8346,Jharkhand,Water Supply,Water,Sahibganj,District-level aggregate (synthetic),2,1,1,50.0,2026-09-02,2026-11-02,0.159
-PAT-543D6EA8FFEE,Odisha,Municipal Corporation,Drainage,Jagatsinghapur,District-level aggregate (synthetic),2,0,2,0.0,2026-10-03,2026-11-06,0.21
-PAT-54E83158E349,Karnataka,Water Supply,Water,Chamarajanagar,District-level aggregate (synthetic),2,1,0,50.0,2026-10-26,2026-11-28,1.0
-PAT-55C53788FD57,Haryana,Municipal Corporation,Drainage,Rohtak,District-level aggregate (synthetic),2,1,0,50.0,2026-11-12,2026-11-28,1.0
-PAT-56585BD158AC,Manipur,Municipal Corporation,Streetlight,Pherzawl,District-level aggregate (synthetic),2,1,0,50.0,2026-09-13,2026-11-13,1.0
-PAT-578ABF59D0B8,Mizoram,Municipal Corporation,Drainage,Mamit,District-level aggregate (synthetic),2,0,0,0.0,2026-09-10,2026-11-30,0.324
-PAT-57D68BF9B5AA,Assam,Water Supply,Water,Lakhimpur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-22,2026-11-17,0.124
-PAT-58E57A270FAB,Arunachal Pradesh,Electricity,Electricity,Kamle,District-level aggregate (synthetic),2,1,1,50.0,2026-09-30,2026-10-19,1.0
-PAT-5A2558632A55,Maharashtra,Water Supply,Water,Nagpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-07,2026-09-21,0.26
-PAT-5A8F57CF9984,Uttar Pradesh,Public Works,Road,Hapur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-10-28,0.259
-PAT-5C6B906C7B9F,Madhya Pradesh,Public Works,Road,Chhindwara,District-level aggregate (synthetic),2,0,1,0.0,2026-09-11,2026-10-24,0.227
-PAT-5E178E17A83E,Delhi,Water Supply,Water,West,District-level aggregate (synthetic),2,1,0,50.0,2026-10-02,2026-11-05,0.175
-PAT-5F29686718D7,Telangana,Municipal Corporation,Drainage,Siddipet,District-level aggregate (synthetic),2,1,1,50.0,2026-11-13,2026-11-30,1.0
-PAT-5F8A2C84C0DA,Uttar Pradesh,Water Supply,Water,Bulandshahr,District-level aggregate (synthetic),2,0,1,0.0,2026-10-01,2026-10-18,1.0
-PAT-612B107AD4CF,Odisha,Water Supply,Water,Khordha,District-level aggregate (synthetic),2,0,1,0.0,2026-09-17,2026-10-11,0.126
-PAT-6323906A5ED9,Jharkhand,Municipal Corporation,Streetlight,Bokaro,District-level aggregate (synthetic),2,1,1,50.0,2026-09-26,2026-11-11,0.257
-PAT-6385E222DA80,Telangana,Water Supply,Water,Nalgonda,District-level aggregate (synthetic),2,1,0,50.0,2026-11-02,2026-11-15,0.126
-PAT-6449AE588CFF,Haryana,Electricity,Electricity,Mahendragarh,District-level aggregate (synthetic),2,2,1,100.0,2026-09-04,2026-11-13,0.293
-PAT-645F0834B45B,Uttar Pradesh,Public Works,Road,Jyotiba Phule Nagar,District-level aggregate (synthetic),2,1,1,50.0,2026-09-21,2026-10-24,0.259
-PAT-672088F1F9DC,Uttar Pradesh,Water Supply,Water,Jhansi,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-10-05,0.197
-PAT-68D4B6BB7218,Arunachal Pradesh,Municipal Corporation,Streetlight,Upper Subansiri,District-level aggregate (synthetic),2,1,0,50.0,2026-10-07,2026-11-07,1.0
-PAT-69919A0B2E27,Manipur,Water Supply,Water,Churachandpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-11-02,0.266
-PAT-6A2326266B8A,Uttar Pradesh,Municipal Corporation,Streetlight,Budaun,District-level aggregate (synthetic),2,0,1,0.0,2026-09-25,2026-11-06,0.128
-PAT-6A2539E11F0E,Nagaland,Public Works,Road,Mokokchung,District-level aggregate (synthetic),2,1,0,50.0,2026-09-13,2026-10-21,0.288
-PAT-6A6F011935B2,Manipur,Water Supply,Water,Senapati,District-level aggregate (synthetic),2,1,0,50.0,2026-11-22,2026-11-27,0.216
-PAT-6B55618224DF,Bihar,Municipal Corporation,Streetlight,Katihar,District-level aggregate (synthetic),2,1,1,50.0,2026-09-20,2026-09-23,0.257
-PAT-6B6CDC76CDD9,Karnataka,Municipal Corporation,Drainage,Gulbarga,District-level aggregate (synthetic),2,0,1,0.0,2026-11-06,2026-11-17,1.0
-PAT-6C59C5D2E32A,Uttar Pradesh,Water Supply,Water,Shahjahanpur,District-level aggregate (synthetic),2,1,1,50.0,2026-11-29,2026-11-30,0.253
-PAT-6C6934D3C01D,Maharashtra,Water Supply,Water,Jalna,District-level aggregate (synthetic),2,0,1,0.0,2026-10-18,2026-10-26,0.14
-PAT-6CA363EF69AF,Telangana,Municipal Corporation,Drainage,Jogulamba,District-level aggregate (synthetic),2,1,1,50.0,2026-11-08,2026-11-26,1.0
-PAT-6CCA38908397,Jammu & Kashmir,Electricity,Electricity,Kishtwar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-18,2026-09-21,0.152
-PAT-6D6521E6BF5A,Maharashtra,Municipal Corporation,Drainage,Buldana,District-level aggregate (synthetic),2,1,0,50.0,2026-09-20,2026-10-25,1.0
-PAT-6F4421C1EEE0,Maharashtra,Public Works,Road,Nanded,District-level aggregate (synthetic),2,0,2,0.0,2026-10-04,2026-11-23,0.288
-PAT-707B76F112E6,Chhattisgarh,Electricity,Electricity,Dhamtari,District-level aggregate (synthetic),2,0,0,0.0,2026-09-30,2026-11-11,1.0
-PAT-70E8EF8FAB15,Bihar,Electricity,Electricity,Jehanabad,District-level aggregate (synthetic),2,0,2,0.0,2026-11-07,2026-11-24,1.0
-PAT-7488461925FD,Tamil Nadu,Water Supply,Water,Salem,District-level aggregate (synthetic),2,0,1,0.0,2026-10-27,2026-11-04,0.197
-PAT-74FA260BA9DB,Karnataka,Public Works,Road,Belgaum,District-level aggregate (synthetic),2,0,1,0.0,2026-09-26,2026-11-24,1.0
-PAT-751F911D9FAA,Rajasthan,Electricity,Electricity,Sirohi,District-level aggregate (synthetic),2,0,0,0.0,2026-09-03,2026-10-25,0.237
-PAT-76CD73D78639,Manipur,Electricity,Electricity,Tengnoupal,District-level aggregate (synthetic),2,0,2,0.0,2026-09-13,2026-10-18,0.181
-PAT-781E836A7DE6,Madhya Pradesh,Electricity,Electricity,Bhind,District-level aggregate (synthetic),2,1,0,50.0,2026-09-27,2026-09-29,1.0
-PAT-784AC38F7AAA,Madhya Pradesh,Municipal Corporation,Drainage,Ashoknagar,District-level aggregate (synthetic),2,1,1,50.0,2026-10-03,2026-10-28,1.0
-PAT-78DF1BC396FA,Bihar,Municipal Corporation,Drainage,Nawada,District-level aggregate (synthetic),2,0,1,0.0,2026-09-20,2026-10-16,1.0
-PAT-79065D5EEE96,Madhya Pradesh,Municipal Corporation,Streetlight,Satna,District-level aggregate (synthetic),2,0,0,0.0,2026-10-17,2026-11-19,1.0
-PAT-79BB83C22560,Tamil Nadu,Public Works,Road,Perambalur,District-level aggregate (synthetic),2,1,0,50.0,2026-11-10,2026-11-19,0.246
-PAT-79D9A758AE66,Himachal Pradesh,Water Supply,Water,Kangra,District-level aggregate (synthetic),2,0,1,0.0,2026-09-24,2026-10-04,0.216
-PAT-7A82E3588EF8,Andhra Pradesh,Municipal Corporation,Streetlight,Vizianagaram,District-level aggregate (synthetic),2,1,0,50.0,2026-09-16,2026-10-29,0.285
-PAT-7BFF0E67DC87,Tamil Nadu,Public Works,Road,Chennai,District-level aggregate (synthetic),2,1,1,50.0,2026-09-09,2026-11-08,0.191
-PAT-7CE1553B2768,Jharkhand,Water Supply,Water,Chatra,District-level aggregate (synthetic),2,0,1,0.0,2026-09-11,2026-11-25,1.0
-PAT-7D05188404A6,Nagaland,Water Supply,Water,Wokha,District-level aggregate (synthetic),2,0,0,0.0,2026-09-24,2026-10-27,1.0
-PAT-7DD0F9D8AEAB,Tamil Nadu,Public Works,Road,Tirupathur,District-level aggregate (synthetic),2,0,1,0.0,2026-10-18,2026-10-29,0.288
-PAT-7E5E70789518,Jammu & Kashmir,Municipal Corporation,Drainage,Ramban,District-level aggregate (synthetic),2,1,1,50.0,2026-09-09,2026-10-22,0.149
-PAT-801A291B9521,Odisha,Municipal Corporation,Drainage,Rayagada,District-level aggregate (synthetic),2,1,0,50.0,2026-10-15,2026-11-04,0.286
-PAT-8049801587ED,Jharkhand,Electricity,Electricity,Latehar,District-level aggregate (synthetic),2,0,0,0.0,2026-10-26,2026-11-25,1.0
-PAT-8095D59DA36D,Assam,Municipal Corporation,Streetlight,Darrang,District-level aggregate (synthetic),2,0,1,0.0,2026-10-13,2026-11-10,0.292
-PAT-83566FEF6797,Arunachal Pradesh,Electricity,Electricity,Anjaw,District-level aggregate (synthetic),2,1,1,50.0,2026-09-16,2026-10-16,0.152
-PAT-83922A0CA715,West Bengal,Electricity,Electricity,South Twenty Four Parganas,District-level aggregate (synthetic),2,1,0,50.0,2026-09-09,2026-09-15,0.165
-PAT-8393C10BF4ED,Delhi,Public Works,Road,East,District-level aggregate (synthetic),2,2,0,100.0,2026-11-06,2026-11-12,1.0
-PAT-860ED3773677,Bihar,Municipal Corporation,Drainage,Sheohar,District-level aggregate (synthetic),2,1,1,50.0,2026-10-12,2026-10-19,1.0
-PAT-864950FE70D0,West Bengal,Water Supply,Water,Dakshin Dinajpur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-10,2026-10-17,1.0
-PAT-8AE787BE76DC,Andhra Pradesh,Municipal Corporation,Streetlight,Kurnool,District-level aggregate (synthetic),2,0,1,0.0,2026-09-08,2026-10-15,1.0
-PAT-8BDCE80828F8,Gujarat,Water Supply,Water,Bhavnagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-04,2026-10-04,0.167
-PAT-8BF255600BF7,Mizoram,Water Supply,Water,Saitual,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-09-06,0.14
-PAT-8D0D0C4DEC46,Maharashtra,Electricity,Electricity,Yavatmal,District-level aggregate (synthetic),2,2,1,100.0,2026-10-12,2026-10-16,0.181
-PAT-8E2FC823A673,Madhya Pradesh,Municipal Corporation,Drainage,Jhabua,District-level aggregate (synthetic),2,1,0,50.0,2026-11-04,2026-11-07,0.324
-PAT-8EB701530937,Jammu & Kashmir,Public Works,Road,Shupiyan,District-level aggregate (synthetic),2,1,0,50.0,2026-09-28,2026-11-08,0.191
-PAT-8EE21D6EF56C,Tripura,Electricity,Electricity,West Tripura,District-level aggregate (synthetic),2,1,2,50.0,2026-10-12,2026-10-23,0.152
-PAT-8F2C74B2A2D1,Punjab,Public Works,Road,Firozpur,District-level aggregate (synthetic),2,2,1,100.0,2026-09-02,2026-11-24,0.163
-PAT-8F7B9495E77F,Uttarakhand,Municipal Corporation,Drainage,Garhwal,District-level aggregate (synthetic),2,0,0,0.0,2026-09-19,2026-11-02,0.261
-PAT-8FFF2C26AC07,Rajasthan,Municipal Corporation,Drainage,Jodhpur,District-level aggregate (synthetic),2,1,1,50.0,2026-09-10,2026-10-29,0.149
-PAT-90BB43187583,Jharkhand,Municipal Corporation,Drainage,Dumka,District-level aggregate (synthetic),2,1,0,50.0,2026-10-13,2026-11-26,0.339
-PAT-91A28E26A2A5,Nagaland,Electricity,Electricity,Mon,District-level aggregate (synthetic),2,1,1,50.0,2026-10-15,2026-11-07,1.0
-PAT-91A2FFC5C16D,Madhya Pradesh,Municipal Corporation,Drainage,Sagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-05,2026-11-10,1.0
-PAT-944C730AABF5,Bihar,Water Supply,Water,Munger,District-level aggregate (synthetic),2,0,1,0.0,2026-11-18,2026-11-20,0.253
-PAT-948C3F4E270D,Madhya Pradesh,Water Supply,Water,Narsimhapur,District-level aggregate (synthetic),2,0,1,0.0,2026-10-31,2026-11-08,0.14
-PAT-94D035FF3B98,Madhya Pradesh,Electricity,Electricity,Mandla,District-level aggregate (synthetic),2,2,1,100.0,2026-10-04,2026-11-08,0.181
-PAT-9511E0C3D241,Haryana,Water Supply,Water,Karnal,District-level aggregate (synthetic),2,1,0,50.0,2026-10-05,2026-11-27,0.14
-PAT-970501761B69,Maharashtra,Municipal Corporation,Drainage,Hingoli,District-level aggregate (synthetic),2,2,1,100.0,2026-09-20,2026-11-06,1.0
-PAT-98D4A3192941,Manipur,Water Supply,Water,Kamjong,District-level aggregate (synthetic),2,1,0,50.0,2026-09-20,2026-11-27,0.216
-PAT-998203022292,Uttar Pradesh,Municipal Corporation,Streetlight,Sant Ravidas Nagar (Bhadohi),District-level aggregate (synthetic),2,1,1,50.0,2026-10-14,2026-10-28,0.131
-PAT-9BCFC554928F,Jharkhand,Municipal Corporation,Streetlight,Ranchi,District-level aggregate (synthetic),2,0,0,0.0,2026-11-14,2026-11-23,0.128
-PAT-9C26A343CD5D,Jharkhand,Municipal Corporation,Drainage,Lohardaga,District-level aggregate (synthetic),2,0,2,0.0,2026-10-13,2026-11-23,0.324
-PAT-9C53D0A60EA2,Dadra and Nagar Haveli and Daman and Diu,Electricity,Electricity,Dadra & Nagar Haveli,District-level aggregate (synthetic),2,0,0,0.0,2026-10-05,2026-10-13,0.133
-PAT-9CD7C2C249C7,Gujarat,Water Supply,Water,Surat,District-level aggregate (synthetic),2,0,0,0.0,2026-09-13,2026-10-12,0.25
-PAT-9D05D113DA2F,West Bengal,Municipal Corporation,Drainage,Kolkata,District-level aggregate (synthetic),2,1,1,50.0,2026-10-12,2026-11-11,0.149
-PAT-9DF0E8868BAC,Gujarat,Water Supply,Water,Mahesana,District-level aggregate (synthetic),2,0,0,0.0,2026-09-21,2026-11-08,0.26
-PAT-9F23BEC73B8B,Chhattisgarh,Public Works,Road,Koriya,District-level aggregate (synthetic),2,0,0,0.0,2026-09-12,2026-11-22,0.227
-PAT-9F3D64C2086A,Uttar Pradesh,Municipal Corporation,Streetlight,Gorakhpur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-10,2026-11-01,0.292
-PAT-9FE40DB42570,Punjab,Municipal Corporation,Streetlight,Muktsar,District-level aggregate (synthetic),2,1,1,50.0,2026-09-27,2026-09-28,1.0
-PAT-A1DB56A469F4,Telangana,Electricity,Electricity,Nirmal,District-level aggregate (synthetic),2,1,0,50.0,2026-09-13,2026-11-14,0.152
-PAT-A201E8886072,Nagaland,Public Works,Road,Zunheboto,District-level aggregate (synthetic),2,0,0,0.0,2026-09-21,2026-10-24,0.31
-PAT-A4000A8F7BA5,Gujarat,Electricity,Electricity,Junagadh,District-level aggregate (synthetic),2,1,2,50.0,2026-09-23,2026-11-06,0.168
-PAT-A4764549EA3F,Madhya Pradesh,Water Supply,Water,Dhar,District-level aggregate (synthetic),2,0,0,0.0,2026-10-05,2026-11-08,0.14
-PAT-A4CD1FA5E8FE,West Bengal,Electricity,Electricity,Koch Bihar,District-level aggregate (synthetic),2,1,0,50.0,2026-09-11,2026-11-02,0.168
-PAT-A4DB311E144A,Punjab,Water Supply,Water,Pathankot,District-level aggregate (synthetic),2,0,0,0.0,2026-10-02,2026-10-07,0.14
-PAT-A4F445F40DAE,Andhra Pradesh,Electricity,Electricity,Srikakulam,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-10-22,0.152
-PAT-A5D45C07F3CE,Chhattisgarh,Municipal Corporation,Streetlight,Balod,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-09-15,0.292
-PAT-A64D12E567CD,Kerala,Public Works,Road,Wayanad,District-level aggregate (synthetic),2,1,0,50.0,2026-10-14,2026-11-15,0.246
-PAT-A6752744B64B,Rajasthan,Public Works,Road,Nagaur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-03,2026-09-19,0.191
-PAT-A7539FF606AC,Madhya Pradesh,Public Works,Road,Seoni,District-level aggregate (synthetic),2,0,1,0.0,2026-09-27,2026-10-12,1.0
-PAT-A78D043F7A6B,Maharashtra,Municipal Corporation,Streetlight,Ratnagiri,District-level aggregate (synthetic),2,1,1,50.0,2026-10-25,2026-10-28,1.0
-PAT-A9AB55230047,West Bengal,Municipal Corporation,Drainage,Uttar Dinajpur,District-level aggregate (synthetic),2,1,2,50.0,2026-11-19,2026-11-27,0.21
-PAT-A9EE8A31BEC8,Meghalaya,Public Works,Road,East Jaintia Hills,District-level aggregate (synthetic),2,1,0,50.0,2026-09-19,2026-11-16,0.31
-PAT-AA085FDCAD50,Meghalaya,Water Supply,Water,East Garo Hills,District-level aggregate (synthetic),2,0,1,0.0,2026-09-19,2026-10-28,1.0
-PAT-AB8F7E1330D7,Uttar Pradesh,Public Works,Road,Bahraich,District-level aggregate (synthetic),2,0,2,0.0,2026-10-19,2026-11-30,1.0
-PAT-AB9AD975AA93,Uttar Pradesh,Water Supply,Water,Lucknow,District-level aggregate (synthetic),2,0,0,0.0,2026-11-05,2026-11-29,0.216
-PAT-AD836AD528AB,Arunachal Pradesh,Public Works,Road,Lohit,District-level aggregate (synthetic),2,0,0,0.0,2026-10-21,2026-10-23,1.0
-PAT-ADC7F4D51405,Uttar Pradesh,Municipal Corporation,Drainage,Deoria,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-11-24,0.339
-PAT-AF2FB9785753,Uttar Pradesh,Water Supply,Water,Hamirpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-07,2026-10-04,1.0
-PAT-AF372124D877,Assam,Municipal Corporation,Streetlight,Goalpara,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-11-14,1.0
-PAT-AF3A0BE35A25,Goa,Electricity,Electricity,South Goa,District-level aggregate (synthetic),2,0,1,0.0,2026-09-13,2026-11-25,0.334
-PAT-AF566B1F60F6,Assam,Water Supply,Water,Bongaigaon,District-level aggregate (synthetic),2,0,1,0.0,2026-09-06,2026-11-24,0.122
-PAT-B34DB9BAC0BA,Meghalaya,Water Supply,Water,West Khasi Hills,District-level aggregate (synthetic),2,0,0,0.0,2026-11-03,2026-11-27,0.14
-PAT-B35764B720DE,Arunachal Pradesh,Electricity,Electricity,Pakke Kessang,District-level aggregate (synthetic),2,0,1,0.0,2026-09-23,2026-10-07,0.237
-PAT-B35EE953057E,Karnataka,Municipal Corporation,Drainage,Shimoga,District-level aggregate (synthetic),2,1,2,50.0,2026-09-26,2026-10-08,0.149
-PAT-B3F42BC22243,Uttar Pradesh,Water Supply,Water,Kanshiram Nagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-09-07,0.26
-PAT-B40C71C9FC74,Karnataka,Municipal Corporation,Streetlight,Tumkur,District-level aggregate (synthetic),2,0,1,0.0,2026-09-12,2026-11-15,0.285
-PAT-B4FFD983FE28,Andhra Pradesh,Municipal Corporation,Streetlight,Chittoor,District-level aggregate (synthetic),2,0,0,0.0,2026-09-26,2026-11-18,0.128
-PAT-B56DC501ED3E,Delhi,Water Supply,Water,North West,District-level aggregate (synthetic),2,0,0,0.0,2026-10-21,2026-11-07,0.167
-PAT-B5B4664D2B7C,Manipur,Electricity,Electricity,Noney,District-level aggregate (synthetic),2,0,0,0.0,2026-09-19,2026-10-24,1.0
-PAT-B68A3D9B64C6,Uttar Pradesh,Municipal Corporation,Streetlight,Aligarh,District-level aggregate (synthetic),2,0,0,0.0,2026-11-17,2026-11-18,0.168
-PAT-B7A0482442CE,Meghalaya,Municipal Corporation,Streetlight,Ribhoi,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-10-08,0.168
-PAT-B84D027E8578,Himachal Pradesh,Electricity,Electricity,Kullu,District-level aggregate (synthetic),2,0,1,0.0,2026-10-12,2026-10-21,1.0
-PAT-B916D398C18D,Kerala,Water Supply,Water,Kozhikode,District-level aggregate (synthetic),2,1,0,50.0,2026-09-04,2026-09-28,1.0
-PAT-B9852ADF2A6F,Haryana,Public Works,Road,Hisar,District-level aggregate (synthetic),2,1,0,50.0,2026-09-05,2026-11-23,0.31
-PAT-B9B1178EBF1A,Tripura,Water Supply,Water,South Tripura,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-09-09,1.0
-PAT-BB8083AE631F,Maharashtra,Municipal Corporation,Drainage,Akola,District-level aggregate (synthetic),2,1,1,50.0,2026-11-01,2026-11-28,0.339
-PAT-BC1DDB8500D3,Arunachal Pradesh,Water Supply,Water,West Kameng,District-level aggregate (synthetic),2,0,0,0.0,2026-10-11,2026-11-07,0.197
-PAT-BC3C444541F3,Chhattisgarh,Electricity,Electricity,Jashpur,District-level aggregate (synthetic),2,0,0,0.0,2026-09-05,2026-09-22,1.0
-PAT-BED715BA75A5,Maharashtra,Public Works,Road,Kolhapur,District-level aggregate (synthetic),2,0,0,0.0,2026-10-15,2026-11-08,1.0
-PAT-BF4D84D8FAEC,Uttar Pradesh,Electricity,Electricity,Samli,District-level aggregate (synthetic),2,0,1,0.0,2026-09-05,2026-11-17,1.0
-PAT-BF66138D270F,Uttar Pradesh,Water Supply,Water,Allahabad,District-level aggregate (synthetic),2,0,0,0.0,2026-09-10,2026-10-16,0.122
-PAT-C0183CAAED4D,Jharkhand,Water Supply,Water,Khunti,District-level aggregate (synthetic),2,0,0,0.0,2026-10-04,2026-10-10,1.0
-PAT-C0AFEBD3182D,Gujarat,Municipal Corporation,Streetlight,Vadodara,District-level aggregate (synthetic),2,1,1,50.0,2026-09-11,2026-11-12,0.128
-PAT-C2845A8B071E,Karnataka,Water Supply,Water,Bangalore Rural,District-level aggregate (synthetic),2,0,0,0.0,2026-10-13,2026-11-11,0.344
-PAT-C2B2CC1DFE55,Maharashtra,Municipal Corporation,Streetlight,Osmanabad,District-level aggregate (synthetic),2,0,1,0.0,2026-11-12,2026-11-18,1.0
-PAT-C2D579AD36A7,Tamil Nadu,Public Works,Road,Krishnagiri,District-level aggregate (synthetic),2,1,0,50.0,2026-10-18,2026-11-20,0.145
-PAT-C428FCACC599,Rajasthan,Water Supply,Water,Jalor,District-level aggregate (synthetic),2,1,1,50.0,2026-10-02,2026-11-25,0.253
-PAT-C4A7DE15DF54,Haryana,Municipal Corporation,Drainage,Jind,District-level aggregate (synthetic),2,0,0,0.0,2026-09-15,2026-11-27,0.286
-PAT-C4C6756276F0,Uttarakhand,Water Supply,Water,Uttarkashi,District-level aggregate (synthetic),2,1,1,50.0,2026-09-26,2026-11-26,0.167
-PAT-C512B67E35FC,Telangana,Municipal Corporation,Drainage,Bhadradri,District-level aggregate (synthetic),2,0,1,0.0,2026-09-26,2026-10-28,0.265
-PAT-C67FE2E9E474,Tamil Nadu,Municipal Corporation,Streetlight,Dharmapuri,District-level aggregate (synthetic),2,0,0,0.0,2026-11-09,2026-11-29,0.285
-PAT-C7ECC4B42989,Madhya Pradesh,Municipal Corporation,Drainage,Tikamgarh,District-level aggregate (synthetic),2,0,1,0.0,2026-11-02,2026-11-30,0.265
-PAT-C8FF85CA17DD,Manipur,Public Works,Road,Tamenglong,District-level aggregate (synthetic),2,0,0,0.0,2026-09-12,2026-10-04,0.246
-PAT-C98A7AE805B2,Andhra Pradesh,Water Supply,Water,East Godavari,District-level aggregate (synthetic),2,0,0,0.0,2026-10-16,2026-11-25,0.344
-PAT-CAAB9B4E0086,Mizoram,Water Supply,Water,Kolasib,District-level aggregate (synthetic),2,0,0,0.0,2026-09-22,2026-10-11,0.122
-PAT-CBF3AEADA4BB,Uttarakhand,Water Supply,Water,Chamoli,District-level aggregate (synthetic),2,2,1,100.0,2026-11-03,2026-11-05,0.124
-PAT-CEABD717A96E,Assam,Public Works,Road,Hailakandi,District-level aggregate (synthetic),2,0,1,0.0,2026-10-14,2026-11-18,0.145
-PAT-CF01556FB7F6,Jammu & Kashmir,Water Supply,Water,Badgam,District-level aggregate (synthetic),2,0,0,0.0,2026-09-10,2026-11-09,0.159
-PAT-CFAE52CE4DCF,Maharashtra,Municipal Corporation,Drainage,Mumbai,District-level aggregate (synthetic),2,1,0,50.0,2026-11-15,2026-11-29,1.0
-PAT-CFFE6F7702DE,Assam,Electricity,Electricity,Baksa,District-level aggregate (synthetic),2,0,1,0.0,2026-09-27,2026-11-11,0.139
-PAT-D01EFD728392,Bihar,Municipal Corporation,Streetlight,Saharsa,District-level aggregate (synthetic),2,1,0,50.0,2026-10-08,2026-11-10,1.0
-PAT-D13938D23292,Arunachal Pradesh,Water Supply,Water,East Kameng,District-level aggregate (synthetic),2,0,1,0.0,2026-09-28,2026-10-27,0.197
-PAT-D27B7E278B3E,Sikkim,Public Works,Road,North District,District-level aggregate (synthetic),2,2,0,100.0,2026-10-19,2026-11-29,0.145
-PAT-D37B85F754F2,Telangana,Municipal Corporation,Streetlight,Nagarkurnool,District-level aggregate (synthetic),2,0,1,0.0,2026-10-09,2026-10-17,0.292
-PAT-D5AFE8F36D50,Jharkhand,Electricity,Electricity,Simdega,District-level aggregate (synthetic),2,1,0,50.0,2026-10-22,2026-11-19,0.133
-PAT-D6B616485AC7,Telangana,Electricity,Electricity,Warangal (R),District-level aggregate (synthetic),2,1,0,50.0,2026-10-01,2026-10-20,0.168
-PAT-D7FD2404276E,Haryana,Public Works,Road,Ambala,District-level aggregate (synthetic),2,0,2,0.0,2026-10-19,2026-11-30,0.163
-PAT-D8E9706D0DB1,Maharashtra,Water Supply,Water,Dhule,District-level aggregate (synthetic),2,0,2,0.0,2026-10-27,2026-11-19,1.0
-PAT-DCACFFFBC255,Bihar,Municipal Corporation,Drainage,Rohtas,District-level aggregate (synthetic),2,0,0,0.0,2026-10-17,2026-11-17,0.21
-PAT-DF0EA9DA7468,Rajasthan,Municipal Corporation,Drainage,Alwar,District-level aggregate (synthetic),2,0,1,0.0,2026-10-06,2026-10-20,1.0
-PAT-DFAFCE107C98,Uttar Pradesh,Water Supply,Water,Etawah,District-level aggregate (synthetic),2,0,0,0.0,2026-10-05,2026-10-21,0.159
-PAT-E09CDD7B0125,Assam,Municipal Corporation,Drainage,Dima Hasao,District-level aggregate (synthetic),2,0,0,0.0,2026-10-10,2026-11-19,0.265
-PAT-E1680A129CAB,Assam,Electricity,Electricity,Karbi Anglong West,District-level aggregate (synthetic),2,0,0,0.0,2026-10-15,2026-10-23,1.0
-PAT-E1AD387139F6,Gujarat,Municipal Corporation,Drainage,Ahmadabad,District-level aggregate (synthetic),2,1,0,50.0,2026-09-13,2026-11-19,0.324
-PAT-E2F852F5221F,Chandigarh,Municipal Corporation,Drainage,Chandigarh,District-level aggregate (synthetic),2,1,0,50.0,2026-09-21,2026-11-21,0.324
-PAT-E34ACA630967,Tamil Nadu,Electricity,Electricity,Thiruvarur,District-level aggregate (synthetic),2,1,0,50.0,2026-09-09,2026-10-12,0.143
-PAT-E5940F7CE9EC,Arunachal Pradesh,Electricity,Electricity,Tirap,District-level aggregate (synthetic),2,1,0,50.0,2026-09-06,2026-10-09,0.139
-PAT-E5D946F93E2A,Haryana,Municipal Corporation,Streetlight,Palwal,District-level aggregate (synthetic),2,1,1,50.0,2026-09-07,2026-10-23,0.128
-PAT-E81CB83DD111,Meghalaya,Water Supply,Water,South Garo Hills,District-level aggregate (synthetic),2,1,0,50.0,2026-09-12,2026-09-23,0.167
-PAT-E85276D2BC2B,Madhya Pradesh,Electricity,Electricity,Guna,District-level aggregate (synthetic),2,0,0,0.0,2026-10-21,2026-11-24,1.0
-PAT-E887BCEFA0B6,Punjab,Water Supply,Water,Amritsar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-18,2026-09-22,0.197
-PAT-E89AEB6EABE9,Maharashtra,Municipal Corporation,Streetlight,Chandrapur,District-level aggregate (synthetic),2,0,1,0.0,2026-10-31,2026-11-18,0.131
-PAT-E8DD001DADBF,Madhya Pradesh,Public Works,Road,Dindori,District-level aggregate (synthetic),2,0,0,0.0,2026-09-20,2026-10-20,0.163
-PAT-E95DDB1D3DA9,Arunachal Pradesh,Water Supply,Water,Leparada,District-level aggregate (synthetic),2,1,0,50.0,2026-10-28,2026-10-29,0.25
-PAT-E98BF1B391C7,Uttar Pradesh,Electricity,Electricity,Kannauj,District-level aggregate (synthetic),2,0,0,0.0,2026-09-06,2026-09-17,0.181
-PAT-E9F97D49FB9E,Punjab,Electricity,Electricity,Rupnagar,District-level aggregate (synthetic),2,0,0,0.0,2026-09-22,2026-11-21,0.237
-PAT-EC4685E462D7,Madhya Pradesh,Water Supply,Water,Rajgarh,District-level aggregate (synthetic),2,0,0,0.0,2026-09-02,2026-10-22,0.266
-PAT-EC81D2D97AB4,Assam,Public Works,Road,Majuli,District-level aggregate (synthetic),2,1,1,50.0,2026-09-14,2026-10-31,1.0
-PAT-ECBEE8C562C9,Kerala,Public Works,Road,Malappuram,District-level aggregate (synthetic),2,1,0,50.0,2026-09-10,2026-11-20,0.145
-PAT-ECF11A6FC58A,Odisha,Municipal Corporation,Streetlight,Debagarh,District-level aggregate (synthetic),2,1,1,50.0,2026-10-21,2026-10-31,0.131
-PAT-EE59AEA8C8A6,Uttar Pradesh,Public Works,Road,Mahamaya Nagar,District-level aggregate (synthetic),2,0,1,0.0,2026-09-10,2026-10-19,0.246
-PAT-EE763A4EDD5B,Punjab,Water Supply,Water,Shahid Bhagat Singh Nagar,District-level aggregate (synthetic),2,0,1,0.0,2026-11-06,2026-11-09,0.14
-PAT-EED1DE1F3397,Kerala,Municipal Corporation,Drainage,Alappuzha,District-level aggregate (synthetic),2,0,1,0.0,2026-10-01,2026-11-28,0.339
-PAT-EF603B7EE2AD,Karnataka,Municipal Corporation,Drainage,Chitradurga,District-level aggregate (synthetic),2,2,0,100.0,2026-09-10,2026-12-01,1.0
-PAT-EF86238D8F1F,Maharashtra,Public Works,Road,Gadchiroli,District-level aggregate (synthetic),2,1,1,50.0,2026-09-05,2026-11-30,0.227
-PAT-F0547D002E65,Gujarat,Municipal Corporation,Drainage,Narmada,District-level aggregate (synthetic),2,1,1,50.0,2026-09-10,2026-10-03,1.0
-PAT-F0C25097970B,Uttar Pradesh,Public Works,Road,Bareilly,District-level aggregate (synthetic),2,1,1,50.0,2026-09-14,2026-11-05,0.227
-PAT-F1BD063C1BF2,Manipur,Municipal Corporation,Drainage,Thoubal,District-level aggregate (synthetic),2,0,0,0.0,2026-09-04,2026-09-08,0.265
-PAT-F3348D40C0BC,Delhi,Public Works,Road,Shahdara,District-level aggregate (synthetic),2,0,0,0.0,2026-09-16,2026-10-10,1.0
-PAT-F3A82D4BDE75,Andhra Pradesh,Electricity,Electricity,Kadapa(YSR),District-level aggregate (synthetic),2,1,2,50.0,2026-10-09,2026-11-23,1.0
-PAT-F467185999C9,Telangana,Electricity,Electricity,Komaram Bheem,District-level aggregate (synthetic),2,1,2,50.0,2026-09-03,2026-11-03,0.152
-PAT-F4D5F5D16E8D,Tamil Nadu,Electricity,Electricity,Tiruppur,District-level aggregate (synthetic),2,0,0,0.0,2026-10-30,2026-11-09,0.334
-PAT-F648CCD23C94,Tamil Nadu,Electricity,Electricity,Coimbatore,District-level aggregate (synthetic),2,1,0,50.0,2026-09-24,2026-11-07,0.143
-PAT-F7001FB25F56,Tamil Nadu,Municipal Corporation,Streetlight,Kanniyakumari,District-level aggregate (synthetic),2,0,0,0.0,2026-09-25,2026-11-22,1.0
-PAT-F74A8E808B42,Tamil Nadu,Water Supply,Water,Tirunelveli,District-level aggregate (synthetic),2,1,1,50.0,2026-09-20,2026-09-23,0.124
-PAT-F7626417473F,Andhra Pradesh,Water Supply,Water,Prakasam,District-level aggregate (synthetic),2,0,0,0.0,2026-09-23,2026-11-03,0.175
-PAT-F9F97A4832E3,Andaman & Nicobar,Water Supply,Water,Nicobars,District-level aggregate (synthetic),2,0,0,0.0,2026-09-25,2026-10-27,0.26
-PAT-FA1590894AD4,Odisha,Water Supply,Water,Dhenkanal,District-level aggregate (synthetic),2,1,2,50.0,2026-09-04,2026-11-12,0.167
-PAT-FD7356356085,Bihar,Water Supply,Water,Siwan,District-level aggregate (synthetic),2,0,0,0.0,2026-09-04,2026-09-26,1.0
-PAT-FE577FC32A29,Maharashtra,Public Works,Road,Washim,District-level aggregate (synthetic),2,0,1,0.0,2026-10-24,2026-11-01,1.0
-PAT-FFB914C56C9A,Telangana,Municipal Corporation,Drainage,Mahabubabad,District-level aggregate (synthetic),2,1,0,50.0,2026-10-14,2026-11-04,1.0
+PAT-9463F415AC23,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Benniganahalli,36,0,21,0.0,2026-08-19,2026-08-21,0.516
+PAT-51EA6C0B68F9,Karnataka,Revenue Department,"Khata Services (Registration, Transfer, Bifurcation and Amalgamation)",Bangalore,Hagadooru,32,0,1,0.0,2026-08-21,2026-08-21,0.602
+PAT-E24A584E3014,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Vishwanathnagenahalli,20,0,4,0.0,2026-08-19,2026-08-21,0.654
+PAT-FDDF6BCE003A,Lakshadweep,Electricity,Electricity,Lakshadweep,Lakshadweep (Synthetic aggregate),20,4,7,20.0,2026-05-25,2026-08-05,0.189
+PAT-67B41E2E7971,Karnataka,Road Maintenance(Engg),Road,Bangalore,Horamavu,17,0,15,0.0,2026-08-20,2026-08-21,0.461
+PAT-D97098390008,Lakshadweep,Water Supply,Water,Lakshadweep,Lakshadweep (Synthetic aggregate),16,5,8,31.25,2026-06-07,2026-08-20,0.222
+PAT-84F795E9F4A0,Chandigarh,Water Supply,Water,Chandigarh,Chandigarh (Synthetic aggregate),15,4,4,26.67,2026-05-24,2026-08-13,0.238
+PAT-76E0E1489878,Karnataka,Solid Waste (Garbage) Related,Sweeping not done,Bangalore,Cottonpet,14,0,14,0.0,2026-08-20,2026-08-20,1.0
+PAT-9303EA9996ED,Lakshadweep,Public Works,Road,Lakshadweep,Lakshadweep (Synthetic aggregate),12,3,3,25.0,2026-05-25,2026-08-14,0.228
+PAT-93B791A0B61D,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Benniganahalli,12,0,1,0.0,2026-08-19,2026-08-21,0.72
+PAT-843EB9250B5C,Karnataka,Electrical,Street Light Not Working,Bangalore,Rajarajeshwari Nagara,11,0,11,0.0,2026-08-19,2026-08-21,0.844
+PAT-EFFE3448552A,Chandigarh,Public Works,Road,Chandigarh,Chandigarh (Synthetic aggregate),11,2,6,18.18,2026-06-04,2026-08-21,0.242
+PAT-26A366D61F7E,Lakshadweep,Municipal Corporation,Drainage,Lakshadweep,Lakshadweep (Synthetic aggregate),10,5,2,50.0,2026-06-02,2026-08-17,0.265
+PAT-26A588076121,Ladakh,Public Works,Road,Kargil,Kargil (Synthetic aggregate),10,0,4,0.0,2026-06-02,2026-08-14,0.217
+PAT-2FC7FB7D9284,Goa,Municipal Corporation,Drainage,South Goa,South Goa (Synthetic aggregate),10,1,5,10.0,2026-06-08,2026-08-21,0.23
+PAT-431854750EAD,Ladakh,Municipal Corporation,Drainage,Kargil,Kargil (Synthetic aggregate),10,1,2,10.0,2026-05-31,2026-08-21,0.23
+PAT-449B73C58B6D,Chandigarh,Electricity,Electricity,Chandigarh,Chandigarh (Synthetic aggregate),10,1,6,10.0,2026-05-30,2026-08-07,0.219
+PAT-4D08D4BCC512,Nagaland,Municipal Corporation,Drainage,Longleng,Longleng (Synthetic aggregate),10,3,7,30.0,2026-05-30,2026-08-17,0.268
+PAT-4F143EEFF8BA,Karnataka,Electrical,Street Light Not Working,Bangalore,Thanisandra,10,0,6,0.0,2026-08-19,2026-08-21,0.5
+PAT-666440B631CC,Nagaland,Electricity,Electricity,Mokokchung,Mokokchung (Synthetic aggregate),10,3,6,30.0,2026-06-11,2026-08-14,0.147
+PAT-6E1B1E8304A7,Ladakh,Municipal Corporation,Streetlight,Kargil,Kargil (Synthetic aggregate),10,1,2,10.0,2026-06-01,2026-08-21,0.218
+PAT-6FD3278B8F96,Goa,Water Supply,Water,North Goa,North Goa (Synthetic aggregate),10,3,2,30.0,2026-05-26,2026-08-20,0.189
+PAT-756B4D782319,Nagaland,Water Supply,Water,Wokha,Wokha (Synthetic aggregate),10,3,6,30.0,2026-05-25,2026-08-17,0.202
+PAT-83B10405E469,Nagaland,Public Works,Road,Tuensang,Tuensang (Synthetic aggregate),10,0,7,0.0,2026-06-03,2026-08-11,0.217
+PAT-873845051F61,Chandigarh,Municipal Corporation,Streetlight,Chandigarh,Chandigarh (Synthetic aggregate),10,2,3,20.0,2026-05-27,2026-08-20,0.247
+PAT-9DA39F301646,Goa,Electricity,Electricity,South Goa,South Goa (Synthetic aggregate),10,2,2,20.0,2026-05-27,2026-08-14,0.2
+PAT-9F3F3D91A770,Goa,Public Works,Road,South Goa,South Goa (Synthetic aggregate),10,2,4,20.0,2026-06-13,2026-08-19,0.217
+PAT-B42304C6A282,Chandigarh,Municipal Corporation,Drainage,Chandigarh,Chandigarh (Synthetic aggregate),10,1,2,10.0,2026-05-24,2026-08-06,0.311
+PAT-BE766F46A6A3,Goa,Electricity,Electricity,North Goa,North Goa (Synthetic aggregate),10,0,3,0.0,2026-06-09,2026-08-20,0.147
+PAT-C6E4CBA438F9,Lakshadweep,Municipal Corporation,Streetlight,Lakshadweep,Lakshadweep (Synthetic aggregate),10,1,4,10.0,2026-06-11,2026-08-16,0.244
+PAT-C94BDB64FBB9,Goa,Water Supply,Water,South Goa,South Goa (Synthetic aggregate),10,3,5,30.0,2026-06-02,2026-08-16,0.202
+PAT-D5B73F7A855F,Ladakh,Electricity,Electricity,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),10,1,4,10.0,2026-05-30,2026-08-10,0.147
+PAT-D820B4D7DB42,Karnataka,Road Maintenance(Engg),Road,Bangalore,Varthur,10,0,10,0.0,2026-08-20,2026-08-21,0.827
+PAT-DBF585260EFB,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Varthur,10,0,5,0.0,2026-08-19,2026-08-21,0.651
+PAT-E50E7B309694,Ladakh,Water Supply,Water,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),10,1,6,10.0,2026-05-25,2026-08-16,0.189
+PAT-E53AAA5699E6,Ladakh,Water Supply,Water,Kargil,Kargil (Synthetic aggregate),10,1,4,10.0,2026-05-29,2026-08-15,0.202
+PAT-E7FD08E0BA2B,Nagaland,Municipal Corporation,Streetlight,Peren,Peren (Synthetic aggregate),10,1,4,10.0,2026-06-02,2026-08-17,0.199
+PAT-F53E6846511A,Goa,Municipal Corporation,Streetlight,South Goa,South Goa (Synthetic aggregate),10,0,3,0.0,2026-05-23,2026-06-26,0.254
+PAT-F9453FFDA529,Nagaland,Water Supply,Water,Mon,Mon (Synthetic aggregate),10,4,2,40.0,2026-05-24,2026-08-20,0.189
+PAT-FA5A5859111E,Nagaland,Electricity,Electricity,Kiphire,Kiphire (Synthetic aggregate),10,1,5,10.0,2026-06-08,2026-08-19,0.21
+PAT-FD45341AC917,Ladakh,Electricity,Electricity,Kargil,Kargil (Synthetic aggregate),10,1,4,10.0,2026-05-24,2026-08-18,0.21
+PAT-0BC48DE73CE8,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,R.T Nagar,9,0,2,0.0,2026-08-19,2026-08-21,0.705
+PAT-885D196FCC5E,Karnataka,Electrical,Street Light Not Working,Bangalore,Anjanapura,9,0,9,0.0,2026-08-20,2026-08-21,0.835
+PAT-BE6B7D30D1D0,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Manorayanapalya,9,0,2,0.0,2026-08-19,2026-08-21,0.615
+PAT-067C326C3662,Karnataka,Electrical,Street Light Not Working,Bangalore,Mallathahalli,8,0,8,0.0,2026-08-19,2026-08-21,0.795
+PAT-63B6369C3B5A,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Gottigere,8,0,8,0.0,2026-08-20,2026-08-21,0.637
+PAT-68788C71606B,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Munnenkolalu,8,0,6,0.0,2026-08-19,2026-08-21,0.704
+PAT-72F3BE9A29BC,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Begur,8,0,8,0.0,2026-08-19,2026-08-21,0.813
+PAT-795AE10B8443,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Bellandur,8,0,4,0.0,2026-08-19,2026-08-21,0.583
+PAT-9C5D2E932492,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Kogilu,8,0,8,0.0,2026-08-19,2026-08-21,0.701
+PAT-B2F45B85464D,Karnataka,Electrical,Street Light Not Working,Bangalore,Bagalagunte,8,0,8,0.0,2026-08-19,2026-08-21,0.835
+PAT-B8E1F0D07B32,Karnataka,Electrical,Street Light Not Working,Bangalore,Jnana Bharathi Ward,8,0,8,0.0,2026-08-19,2026-08-21,0.857
+PAT-E9220FF02DAF,Karnataka,Electrical,Street Light Not Working,Bangalore,Jnanabharathi Ward,8,0,8,0.0,2026-08-19,2026-08-21,0.818
+PAT-0A5F08A58844,Puducherry,Water Supply,Water,Mahe,Mahe (Synthetic aggregate),7,2,3,28.57,2026-06-13,2026-08-08,0.221
+PAT-0F07008D7CF6,Andaman & Nicobar,Electricity,Electricity,South Andaman,South Andaman (Synthetic aggregate),7,2,6,28.57,2026-06-10,2026-08-13,0.182
+PAT-137F6983E13D,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Jeevanbhima Nagar,7,0,7,0.0,2026-08-20,2026-08-21,1.0
+PAT-19F57F0666C6,Puducherry,Electricity,Electricity,Puducherry,Puducherry (Synthetic aggregate),7,4,4,57.14,2026-06-03,2026-08-16,0.195
+PAT-20B26018E0EB,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Basavanapura,7,0,7,0.0,2026-08-20,2026-08-21,0.608
+PAT-23F91E9D464E,Andaman & Nicobar,Water Supply,Water,North  & Middle Andaman,North  & Middle Andaman (Synthetic aggregate),7,0,3,0.0,2026-05-27,2026-08-20,0.19
+PAT-5BD12961DE00,Goa,Public Works,Road,North Goa,North Goa (Synthetic aggregate),7,2,1,28.57,2026-05-24,2026-07-17,0.167
+PAT-5E3E887AF085,Karnataka,Electrical,Street Light Not Working,Bangalore,Rajarajeshwari Nagar,7,0,7,0.0,2026-08-19,2026-08-21,0.57
+PAT-75C0C33AFC9F,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Pattabhiram Nagar,7,0,7,0.0,2026-08-20,2026-08-20,1.0
+PAT-A21D07F25F88,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Bellandur,7,0,5,0.0,2026-08-19,2026-08-21,0.744
+PAT-C494F72B8182,Andaman & Nicobar,Water Supply,Water,Nicobars,Nicobars (Synthetic aggregate),7,2,1,28.57,2026-06-08,2026-08-21,0.194
+PAT-C547DAE7E856,Dadra and Nagar Haveli and Daman and Diu,Water Supply,Water,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),7,4,1,57.14,2026-06-01,2026-08-07,0.209
+PAT-C6700F97E935,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Someshwara,7,1,1,14.29,2026-08-19,2026-08-20,0.799
+PAT-D5FBF56EEE2F,Dadra and Nagar Haveli and Daman and Diu,Water Supply,Water,Daman,Daman (Synthetic aggregate),7,2,2,28.57,2026-06-18,2026-08-14,0.194
+PAT-EE26BF060B39,Dadra and Nagar Haveli and Daman and Diu,Electricity,Electricity,Diu,Diu (Synthetic aggregate),7,2,4,28.57,2026-05-29,2026-08-10,0.196
+PAT-F4154ECB2131,Puducherry,Water Supply,Water,Karaikal,Karaikal (Synthetic aggregate),7,1,1,14.29,2026-06-03,2026-08-03,0.204
+PAT-F41DEC0740E8,Ladakh,Municipal Corporation,Streetlight,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),7,2,1,28.57,2026-05-25,2026-08-07,0.126
+PAT-05DA0EFD0B82,Andaman & Nicobar,Public Works,Road,North  & Middle Andaman,North  & Middle Andaman (Synthetic aggregate),6,1,1,16.67,2026-05-25,2026-08-06,0.212
+PAT-095854812977,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Vishwanathnagenahalli,6,0,3,0.0,2026-08-20,2026-08-21,0.629
+PAT-1311FE13BFB6,Goa,Municipal Corporation,Streetlight,North Goa,North Goa (Synthetic aggregate),6,0,2,0.0,2026-06-22,2026-08-18,0.131
+PAT-32B76DFA3397,Nagaland,Municipal Corporation,Drainage,Dimapur,Dimapur (Synthetic aggregate),6,0,1,0.0,2026-05-29,2026-08-17,0.226
+PAT-34FC26926000,Chandigarh,Municipal Corporation,Drainage,Chandigarh,Chandigarh (Synthetic aggregate),6,2,2,33.33,2026-05-26,2026-07-19,0.136
+PAT-3858A53DCEAE,Andaman & Nicobar,Water Supply,Water,South Andaman,South Andaman (Synthetic aggregate),6,0,2,0.0,2026-06-12,2026-07-23,0.208
+PAT-463AC019E9E3,Karnataka,Electrical,Street Light Not Working,Bangalore,Ullalu,6,0,6,0.0,2026-08-19,2026-08-21,0.801
+PAT-4C672F032F1C,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Mahadevapura,6,0,6,0.0,2026-08-20,2026-08-21,1.0
+PAT-5267AFA170A2,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Jakkur,6,0,6,0.0,2026-08-20,2026-08-21,0.724
+PAT-5394478E3170,Karnataka,Road Maintenance(Engg),Road,Bangalore,Bellandur,6,0,6,0.0,2026-08-20,2026-08-21,1.0
+PAT-641CC9F03362,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Vidyaranyapura,6,0,5,0.0,2026-08-19,2026-08-21,0.624
+PAT-65C83B6F9C99,Nagaland,Municipal Corporation,Streetlight,Kohima,Kohima (Synthetic aggregate),6,1,2,16.67,2026-06-10,2026-08-18,0.131
+PAT-74DC0D2290CB,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Shivaji Nagar,6,0,0,0.0,2026-08-20,2026-08-20,0.794
+PAT-7DB769786642,Karnataka,Electrical,Street Light Not Working,Bangalore,Bellandur,6,0,6,0.0,2026-08-19,2026-08-21,1.0
+PAT-8A9C1897EC48,Karnataka,Electrical,Street Light Not Working,Bangalore,Jayamahal,6,0,6,0.0,2026-08-19,2026-08-21,1.0
+PAT-A178A1B9284F,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Bilekahalli,6,0,6,0.0,2026-08-20,2026-08-21,0.567
+PAT-A61BFDBEE5A6,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kothanur,6,0,6,0.0,2026-08-19,2026-08-20,0.583
+PAT-AA8768E092CD,Karnataka,Electrical,Street Light Not Working,Bangalore,Herohalli,6,0,5,0.0,2026-08-19,2026-08-21,0.692
+PAT-B31B72FFC9B1,Lakshadweep,Public Works,Road,Lakshadweep,Lakshadweep (Synthetic aggregate),6,1,3,16.67,2026-06-03,2026-08-05,1.0
+PAT-B90D809691A2,Karnataka,Electrical,Street Light Not Working,Bangalore,Vasanth Nagar,6,0,6,0.0,2026-08-19,2026-08-21,0.843
+PAT-BDAD220F9324,Chandigarh,Public Works,Road,Chandigarh,Chandigarh (Synthetic aggregate),6,2,2,33.33,2026-05-27,2026-07-29,0.156
+PAT-C8A83A367BEA,Lakshadweep,Municipal Corporation,Drainage,Lakshadweep,Lakshadweep (Synthetic aggregate),6,2,1,33.33,2026-05-31,2026-08-18,0.213
+PAT-CDB203AF9C55,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,RBI Layout,6,0,6,0.0,2026-08-20,2026-08-21,1.0
+PAT-D738FC134B02,Andaman & Nicobar,Electricity,Electricity,North  & Middle Andaman,North  & Middle Andaman (Synthetic aggregate),6,1,1,16.67,2026-05-23,2026-08-08,0.163
+PAT-EE9E49C86F13,Karnataka,Electrical,Street Light Not Working,Bangalore,Byrathi,6,0,6,0.0,2026-08-19,2026-08-21,1.0
+PAT-02714129A6E0,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Vidyaranyapura,5,1,4,20.0,2026-08-20,2026-08-21,0.59
+PAT-068FE438A9C9,Sikkim,Water Supply,Water,South District,South District (Synthetic aggregate),5,0,3,0.0,2026-06-02,2026-08-13,0.216
+PAT-0AC3039368E1,Puducherry,Public Works,Road,Puducherry,Puducherry (Synthetic aggregate),5,1,2,20.0,2026-06-10,2026-07-17,0.22
+PAT-0F6D9A93E619,Jammu & Kashmir,Municipal Corporation,Streetlight,Pulwama,Pulwama (Synthetic aggregate),5,1,2,20.0,2026-05-31,2026-08-02,0.218
+PAT-1093A5A59F30,Jammu & Kashmir,Public Works,Road,Baramula,Baramula (Synthetic aggregate),5,0,1,0.0,2026-06-21,2026-08-02,0.209
+PAT-1170154AA1AA,Ladakh,Municipal Corporation,Drainage,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),5,0,1,0.0,2026-05-24,2026-08-09,0.226
+PAT-12C755D0AEBC,Karnataka,Road Maintenance(Engg),Road,Bangalore,Gunjur,5,0,4,0.0,2026-08-20,2026-08-21,0.551
+PAT-153C902AEB6D,Karnataka,Solid Waste (Garbage) Related,Dead animal(s),Bangalore,Kundalahalli,5,0,5,0.0,2026-08-20,2026-08-21,1.0
+PAT-1702ECAE07C5,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Doddanekkundi,5,1,4,20.0,2026-08-20,2026-08-21,0.54
+PAT-1C48BF396170,Jammu & Kashmir,Water Supply,Water,Kupwara,Kupwara (Synthetic aggregate),5,2,1,40.0,2026-06-15,2026-08-16,0.202
+PAT-222550733B01,Chandigarh,Electricity,Electricity,Chandigarh,Chandigarh (Synthetic aggregate),5,1,0,20.0,2026-06-15,2026-08-21,1.0
+PAT-24F896F22E1F,Sikkim,Electricity,Electricity,South District,South District (Synthetic aggregate),5,1,4,20.0,2026-06-06,2026-08-08,0.234
+PAT-267CDD123280,Sikkim,Electricity,Electricity,North District,North District (Synthetic aggregate),5,0,1,0.0,2026-05-24,2026-08-02,0.145
+PAT-270B3B54F3E3,Andaman & Nicobar,Public Works,Road,South Andaman,South Andaman (Synthetic aggregate),5,1,4,20.0,2026-06-12,2026-08-16,0.24
+PAT-27C65DEFD459,Sikkim,Municipal Corporation,Streetlight,East District,East District (Synthetic aggregate),5,3,3,60.0,2026-07-20,2026-08-19,0.199
+PAT-2ACAA4D10D6E,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Kathriguppe,5,0,5,0.0,2026-08-20,2026-08-21,1.0
+PAT-3225E89E2FA0,Karnataka,Electrical,Street Light Not Working,Bangalore,Talagattapura,5,0,4,0.0,2026-08-19,2026-08-21,0.724
+PAT-328B5D761307,Jammu & Kashmir,Water Supply,Water,Rajouri,Rajouri (Synthetic aggregate),5,2,0,40.0,2026-05-31,2026-08-19,0.227
+PAT-32D695ABC34D,Karnataka,Electrical,Street Light Not Working,Bangalore,Swamy Vivekananda Ward,5,0,5,0.0,2026-08-20,2026-08-21,0.856
+PAT-33AB9663569C,Dadra and Nagar Haveli and Daman and Diu,Water Supply,Water,Diu,Diu (Synthetic aggregate),5,0,2,0.0,2026-06-18,2026-08-18,0.244
+PAT-388D4E8BB9DF,Karnataka,Electrical,Street Light Not Working,Bangalore,Singapura,5,0,4,0.0,2026-08-19,2026-08-21,0.723
+PAT-58D19DD3D305,Jammu & Kashmir,Electricity,Electricity,Bandipore,Bandipore (Synthetic aggregate),5,0,1,0.0,2026-06-13,2026-08-07,0.165
+PAT-5963288584F9,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Vignana Nagar,5,0,5,0.0,2026-08-19,2026-08-20,1.0
+PAT-5C29EA8B34C9,Jammu & Kashmir,Municipal Corporation,Drainage,Kathua,Kathua (Synthetic aggregate),5,1,2,20.0,2026-05-24,2026-08-04,0.21
+PAT-5CB6AFBE7F28,Ladakh,Municipal Corporation,Drainage,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),5,1,0,20.0,2026-05-24,2026-08-19,0.151
+PAT-5FA47BDDFD8E,Chandigarh,Water Supply,Water,Chandigarh,Chandigarh (Synthetic aggregate),5,1,4,20.0,2026-06-28,2026-08-11,1.0
+PAT-679C3CE9CFA0,Jammu & Kashmir,Electricity,Electricity,Kulgam,Kulgam (Synthetic aggregate),5,0,3,0.0,2026-05-26,2026-08-07,0.136
+PAT-683503E31BA0,Karnataka,Electrical,Street Light Not Working,Bangalore,Anjanapur,5,0,3,0.0,2026-08-19,2026-08-21,0.641
+PAT-6E17312FB4A6,Karnataka,Road Maintenance(Engg),Debris Removal / Construction Material,Bangalore,Gali Anjaneya Swamy Temple Ward,5,0,5,0.0,2026-08-21,2026-08-21,1.0
+PAT-6ECA42AFBC08,Karnataka,Electrical,Street Light Not Working,Bangalore,Vinayaka Layout,5,0,5,0.0,2026-08-19,2026-08-21,0.843
+PAT-7177CBDD18AE,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Chandranagara,5,0,5,0.0,2026-08-20,2026-08-20,1.0
+PAT-7731DA11E0F7,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Bagalagunte,5,0,4,0.0,2026-08-19,2026-08-21,0.655
+PAT-8392DD8EAE95,Sikkim,Municipal Corporation,Drainage,South District,South District (Synthetic aggregate),5,0,3,0.0,2026-05-25,2026-07-30,0.247
+PAT-86CCF3A0CB40,Karnataka,Electrical,Street Light Not Working,Bangalore,J.P Nagar,5,0,2,0.0,2026-08-20,2026-08-21,0.666
+PAT-880FF5CA5B04,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Priyadarshini Ward,5,0,0,0.0,2026-08-20,2026-08-20,0.867
+PAT-8FB18D8690D3,Sikkim,Public Works,Road,South District,South District (Synthetic aggregate),5,0,3,0.0,2026-05-25,2026-08-13,0.249
+PAT-950CAC9D81BC,Sikkim,Water Supply,Water,West District,West District (Synthetic aggregate),5,3,1,60.0,2026-06-02,2026-08-11,0.22
+PAT-9CA9E027DD89,Jammu & Kashmir,Public Works,Road,Ganderbal,Ganderbal (Synthetic aggregate),5,3,2,60.0,2026-06-11,2026-08-08,0.217
+PAT-9D0EF0DCCC52,Puducherry,Public Works,Road,Karaikal,Karaikal (Synthetic aggregate),5,1,0,20.0,2026-05-30,2026-08-14,0.148
+PAT-A02F89002943,Chandigarh,Municipal Corporation,Streetlight,Chandigarh,Chandigarh (Synthetic aggregate),5,0,0,0.0,2026-05-25,2026-08-09,1.0
+PAT-A27225EF856F,Jammu & Kashmir,Water Supply,Water,Anantnag,Anantnag (Synthetic aggregate),5,1,2,20.0,2026-06-10,2026-07-24,0.14
+PAT-A469E13F08BB,Karnataka,Health Dept,Dengue positive,Bangalore,Panathur,5,0,5,0.0,2026-08-19,2026-08-21,1.0
+PAT-AF918D12C3C6,Jammu & Kashmir,Municipal Corporation,Drainage,Badgam,Badgam (Synthetic aggregate),5,1,2,20.0,2026-06-27,2026-08-09,0.232
+PAT-B1254BE482F7,Sikkim,Public Works,Road,East District,East District (Synthetic aggregate),5,2,2,40.0,2026-06-22,2026-08-18,0.25
+PAT-BA375ECFB4FE,Karnataka,Electrical,Street Light Not Working,Bangalore,Jakkur,5,0,3,0.0,2026-08-19,2026-08-21,0.546
+PAT-BA94C168F083,Goa,Municipal Corporation,Drainage,North Goa,North Goa (Synthetic aggregate),5,2,1,40.0,2026-05-29,2026-08-19,0.226
+PAT-BB58929B8C0D,Jammu & Kashmir,Electricity,Electricity,Srinagar,Srinagar (Synthetic aggregate),5,1,1,20.0,2026-05-28,2026-08-14,0.165
+PAT-C330C600E1E0,Karnataka,Road Maintenance(Engg),Road side drains,Bangalore,Horamavu,5,0,4,0.0,2026-08-20,2026-08-21,0.477
+PAT-CAC038596911,Jammu & Kashmir,Municipal Corporation,Streetlight,Kishtwar,Kishtwar (Synthetic aggregate),5,0,3,0.0,2026-05-27,2026-08-03,0.199
+PAT-CDBC3C550032,Sikkim,Public Works,Road,West District,West District (Synthetic aggregate),5,1,3,20.0,2026-06-20,2026-08-17,0.163
+PAT-CE5E3B9F101C,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Bharathi Nagar,5,0,0,0.0,2026-08-20,2026-08-20,0.569
+PAT-D436618F1073,Sikkim,Water Supply,Water,East District,East District (Synthetic aggregate),5,1,1,20.0,2026-06-13,2026-08-02,0.202
+PAT-D96E169A7177,Ladakh,Public Works,Road,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),5,1,0,20.0,2026-05-28,2026-07-24,1.0
+PAT-DD08F606DF1B,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Yelachenahalli,5,0,5,0.0,2026-08-19,2026-08-20,0.646
+PAT-DD89F67A42E5,Karnataka,Electrical,Street Light Not Working,Bangalore,Malleshwaram,5,0,3,0.0,2026-08-19,2026-08-21,0.735
+PAT-E0E6352D09E6,Sikkim,Electricity,Electricity,East District,East District (Synthetic aggregate),5,2,1,40.0,2026-06-20,2026-08-21,0.204
+PAT-E95E6B883F87,Goa,Municipal Corporation,Drainage,North Goa,North Goa (Synthetic aggregate),5,1,3,20.0,2026-06-24,2026-07-26,0.151
+PAT-E9628E0E29E5,Jammu & Kashmir,Municipal Corporation,Drainage,Shupiyan,Shupiyan (Synthetic aggregate),5,0,3,0.0,2026-05-24,2026-08-16,0.255
+PAT-F76D553D570A,Sikkim,Municipal Corporation,Drainage,East District,East District (Synthetic aggregate),5,0,2,0.0,2026-06-03,2026-08-02,0.324
+PAT-0005A9FE6704,Karnataka,Road Maintenance(Engg),Road,Bangalore,Kottigepalya,4,0,4,0.0,2026-08-20,2026-08-20,1.0
+PAT-00CAEC17890F,Karnataka,Electrical,Street Light Not Working,Bangalore,Byadarahalli,4,0,4,0.0,2026-08-20,2026-08-21,0.836
+PAT-03A9A9FF8BB7,Karnataka,Electrical,Street Light Not Working,Bangalore,D.V Gundappa Ward,4,0,4,0.0,2026-08-20,2026-08-20,1.0
+PAT-0524B6FA3AE8,Karnataka,veterinary,Anti Rabies Vaccination of stray dogs,Bangalore,Bangarappa Nagara,4,0,4,0.0,2026-08-20,2026-08-21,1.0
+PAT-092CDD2C9D02,Karnataka,Electrical,Street Light Not Working,Bangalore,HSR Layout,4,0,3,0.0,2026-08-20,2026-08-20,0.636
+PAT-10404505E894,Karnataka,Electrical,Street Light Not Working,Bangalore,Uttarahalli,4,0,3,0.0,2026-08-19,2026-08-21,0.568
+PAT-16E42CFDB69D,Karnataka,Electrical,Street Light Not Working,Bangalore,Ullal,4,0,4,0.0,2026-08-19,2026-08-21,0.794
+PAT-18CD03D5C11E,Sikkim,Municipal Corporation,Drainage,North District,North District (Synthetic aggregate),4,2,2,50.0,2026-05-25,2026-08-06,0.221
+PAT-19D45AD7449E,Jammu & Kashmir,Water Supply,Water,Ramban,Ramban (Synthetic aggregate),4,0,0,0.0,2026-06-12,2026-08-20,0.128
+PAT-1D23F1B3D94E,Odisha,Electricity,Electricity,Jagatsinghapur,Jagatsinghapur (Synthetic aggregate),4,1,2,25.0,2026-06-29,2026-08-02,0.204
+PAT-1F76B6C966C3,Nagaland,Municipal Corporation,Drainage,Dimapur,Dimapur (Synthetic aggregate),4,1,3,25.0,2026-06-07,2026-08-11,0.151
+PAT-1FB095DC157A,Karnataka,Electrical,Street Light Not Working,Bangalore,Pattabhirama Nagara,4,0,3,0.0,2026-08-19,2026-08-21,0.736
+PAT-216A18F09CDD,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,HSR Layout,4,0,4,0.0,2026-08-20,2026-08-21,0.582
+PAT-21F70F01E213,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Streetlight,Daman,Daman (Synthetic aggregate),4,0,3,0.0,2026-05-29,2026-06-19,0.328
+PAT-24543D25B0EE,Karnataka,Electrical,Street Light Not Working,Bangalore,Sunkenahalli,4,0,4,0.0,2026-08-19,2026-08-21,0.702
+PAT-2C7635B82FC8,Odisha,Water Supply,Water,Subarnapur,Subarnapur (Synthetic aggregate),4,2,1,50.0,2026-06-07,2026-08-17,0.22
+PAT-2C945B7A5E59,Karnataka,Electrical,Street Light Not Working,Bangalore,Ashokanagar,4,0,4,0.0,2026-08-19,2026-08-20,0.855
+PAT-3368303B4A84,Lakshadweep,Municipal Corporation,Drainage,Lakshadweep,Lakshadweep (Synthetic aggregate),4,1,1,25.0,2026-06-01,2026-06-30,0.134
+PAT-33FCFC112EDB,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Sudduguntepalya,4,0,2,0.0,2026-08-19,2026-08-21,0.445
+PAT-40C81E70AAA9,Karnataka,Electrical,Street Light Not Working,Bangalore,Byatarayanapura,4,0,3,0.0,2026-08-19,2026-08-20,0.627
+PAT-442E755109BF,Odisha,Water Supply,Water,Nabarangapur,Nabarangapur (Synthetic aggregate),4,0,1,0.0,2026-05-31,2026-07-29,0.258
+PAT-464BD09C9F63,Dadra and Nagar Haveli and Daman and Diu,Electricity,Electricity,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),4,4,1,100.0,2026-05-29,2026-07-05,0.143
+PAT-46EC3E527CA1,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Dodda Bidarkallu,4,0,3,0.0,2026-08-20,2026-08-21,0.745
+PAT-4A6DC275E304,Arunachal Pradesh,Water Supply,Water,Lohit,Lohit (Synthetic aggregate),4,0,1,0.0,2026-05-31,2026-08-08,0.193
+PAT-4E803C685E88,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Drainage,Daman,Daman (Synthetic aggregate),4,1,0,25.0,2026-06-13,2026-08-13,0.253
+PAT-4EFE12EB7AE2,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Byrasandra,4,0,0,0.0,2026-08-20,2026-08-21,0.656
+PAT-4FB83CBF77D0,Sikkim,Municipal Corporation,Streetlight,South District,South District (Synthetic aggregate),4,1,1,25.0,2026-05-28,2026-06-14,0.269
+PAT-525DD983BCA5,Goa,Municipal Corporation,Streetlight,North Goa,North Goa (Synthetic aggregate),4,0,3,0.0,2026-06-08,2026-07-16,0.123
+PAT-59054FE814C3,Lakshadweep,Municipal Corporation,Streetlight,Lakshadweep,Lakshadweep (Synthetic aggregate),4,0,2,0.0,2026-05-28,2026-07-02,1.0
+PAT-6852F8A61EEA,Andaman & Nicobar,Municipal Corporation,Drainage,North  & Middle Andaman,North  & Middle Andaman (Synthetic aggregate),4,0,2,0.0,2026-05-24,2026-08-15,0.259
+PAT-6B21D4EBA42E,Arunachal Pradesh,Water Supply,Water,Lower Subansiri,Lower Subansiri (Synthetic aggregate),4,1,2,25.0,2026-06-23,2026-08-18,0.171
+PAT-709E72E2D26E,Karnataka,Electrical,Street Light Not Working,Bangalore,Bangarappa Nagara,4,0,4,0.0,2026-08-19,2026-08-20,0.844
+PAT-70CB18788866,Karnataka,Electrical,Street Light Not Working,Bangalore,Indiranagar,4,0,4,0.0,2026-08-19,2026-08-21,0.818
+PAT-76C6ED42BE02,Karnataka,Electrical,Street Light Not Working,Bangalore,Puttenahalli,4,0,4,0.0,2026-08-20,2026-08-20,0.802
+PAT-79165F8A8EE9,Odisha,Electricity,Electricity,Anugul,Anugul (Synthetic aggregate),4,1,1,25.0,2026-06-27,2026-07-27,0.152
+PAT-7BF30E28CD07,Karnataka,Electrical,Street Light Not Working,Bangalore,Chamarajpet,4,0,4,0.0,2026-08-19,2026-08-21,0.836
+PAT-7C728F3DCD19,Karnataka,Electrical,Street Light Not Working,Bangalore,Sadashiva Nagara,4,0,4,0.0,2026-08-20,2026-08-21,0.843
+PAT-7D57696B5B8B,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Kothanur,4,0,4,0.0,2026-08-20,2026-08-21,0.585
+PAT-807E8F865894,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kumaraswamy Layout,4,0,4,0.0,2026-08-20,2026-08-21,0.561
+PAT-83C8C129BE69,Karnataka,Others,Others,Bangalore,Devasandra,4,0,4,0.0,2026-08-20,2026-08-20,1.0
+PAT-84E2F28B3048,Sikkim,Electricity,Electricity,West District,West District (Synthetic aggregate),4,1,1,25.0,2026-06-07,2026-08-13,1.0
+PAT-86B3A09DCFB5,Karnataka,Electrical,Street Light Not Working,Bangalore,Kottigepalya,4,0,4,0.0,2026-08-19,2026-08-21,0.801
+PAT-8B5E9FA69E62,Lakshadweep,Water Supply,Water,Lakshadweep,Lakshadweep (Synthetic aggregate),4,1,1,25.0,2026-06-19,2026-08-19,1.0
+PAT-8D090A561A1C,Nagaland,Municipal Corporation,Streetlight,Kohima,Kohima (Synthetic aggregate),4,2,4,50.0,2026-06-02,2026-08-06,0.123
+PAT-8F58D7289974,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Byatarayanapura,4,0,4,0.0,2026-08-20,2026-08-21,1.0
+PAT-8FA13579B480,Odisha,Municipal Corporation,Drainage,Debagarh,Debagarh (Synthetic aggregate),4,0,1,0.0,2026-07-05,2026-08-20,0.247
+PAT-930041CEE2CD,Nagaland,Public Works,Road,Zunheboto,Zunheboto (Synthetic aggregate),4,1,2,25.0,2026-06-25,2026-08-11,0.17
+PAT-9387EA93F73C,Karnataka,Electrical,Street Light Not Working,Bangalore,Horamavu,4,0,4,0.0,2026-08-19,2026-08-21,1.0
+PAT-94CF1C765553,Jammu & Kashmir,Public Works,Road,Samba,Samba (Synthetic aggregate),4,1,0,25.0,2026-07-11,2026-08-13,0.168
+PAT-9526BAFA988A,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Streetlight,Diu,Diu (Synthetic aggregate),4,1,0,25.0,2026-05-31,2026-08-13,0.122
+PAT-99A85AF14367,Dadra and Nagar Haveli and Daman and Diu,Public Works,Road,Daman,Daman (Synthetic aggregate),4,1,1,25.0,2026-06-18,2026-08-02,0.235
+PAT-9A711407FCF8,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kogilu,4,0,4,0.0,2026-08-19,2026-08-21,0.583
+PAT-9BD9957BAAAE,Dadra and Nagar Haveli and Daman and Diu,Public Works,Road,Diu,Diu (Synthetic aggregate),4,0,0,0.0,2026-06-04,2026-07-30,0.231
+PAT-9EC46DFBF37F,Odisha,Municipal Corporation,Streetlight,Khordha,Khordha (Synthetic aggregate),4,1,3,25.0,2026-06-03,2026-07-18,0.218
+PAT-A314A43BC063,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Gottigere,4,0,4,0.0,2026-08-20,2026-08-20,0.621
+PAT-A3BA46B3BAD7,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Seshadripuram,4,0,4,0.0,2026-08-21,2026-08-21,0.836
+PAT-A64208BE7890,Andaman & Nicobar,Municipal Corporation,Streetlight,North  & Middle Andaman,North  & Middle Andaman (Synthetic aggregate),4,0,2,0.0,2026-06-30,2026-08-15,0.281
+PAT-ACF4FC8ECDC6,Karnataka,Health Dept,Dengue positive,Bangalore,Indiranagar,4,0,3,0.0,2026-08-19,2026-08-21,0.616
+PAT-B4E237AA0BBF,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Thanisandra,4,0,3,0.0,2026-08-20,2026-08-20,0.712
+PAT-B8452D122A52,Arunachal Pradesh,Water Supply,Water,Pakke Kessang,Pakke Kessang (Synthetic aggregate),4,1,2,25.0,2026-07-09,2026-08-10,0.215
+PAT-BAD7F45422A6,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Kacharakanahalli,4,0,0,0.0,2026-08-21,2026-08-21,0.666
+PAT-C32E20E0D92D,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kasavanahalli,4,0,4,0.0,2026-08-20,2026-08-21,0.618
+PAT-C3BE943CC00C,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Thanisandra,4,0,3,0.0,2026-08-19,2026-08-20,0.567
+PAT-C4517179D031,Odisha,Public Works,Road,Puri,Puri (Synthetic aggregate),4,0,1,0.0,2026-06-12,2026-07-20,0.209
+PAT-C514B755191A,Karnataka,Health Dept,Dengue positive,Bangalore,Jagadish Nagar,4,0,4,0.0,2026-08-19,2026-08-20,1.0
+PAT-C833B492A862,Karnataka,Health Dept,Dengue positive,Bangalore,Kempapura,4,0,4,0.0,2026-08-20,2026-08-20,1.0
+PAT-C85535BC8251,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kasturi Nagar,4,0,4,0.0,2026-08-21,2026-08-21,0.769
+PAT-C92234FE3419,Arunachal Pradesh,Electricity,Electricity,Upper Subansiri,Upper Subansiri (Synthetic aggregate),4,1,2,25.0,2026-05-25,2026-07-04,0.215
+PAT-CE24442F8DFE,Nagaland,Public Works,Road,Zunheboto,Zunheboto (Synthetic aggregate),4,0,1,0.0,2026-06-16,2026-07-23,1.0
+PAT-CF02306AB025,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Munnenkolalu,4,0,4,0.0,2026-08-20,2026-08-21,1.0
+PAT-D62E6DE2E0CD,Karnataka,Electrical,Street Light Not Working,Bangalore,Hoysala Nagara Central,4,0,4,0.0,2026-08-19,2026-08-21,1.0
+PAT-D82A6B763AF5,Karnataka,Electrical,Street Light Not Working,Bangalore,Subramanyanagara,4,0,4,0.0,2026-08-21,2026-08-21,1.0
+PAT-D90BDA84B64D,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Vasanthapura,4,0,4,0.0,2026-08-20,2026-08-20,0.584
+PAT-E11273BC00A0,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Jakkur,4,0,4,0.0,2026-08-20,2026-08-20,0.52
+PAT-E2208DB3866E,Karnataka,Road Maintenance(Engg),Road,Bangalore,Chikkalasandra,4,0,4,0.0,2026-08-20,2026-08-21,0.519
+PAT-E6B419F53FEF,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Talagattapura,4,0,4,0.0,2026-08-20,2026-08-20,0.571
+PAT-F0D3077D574A,Karnataka,Electrical,Street Light Not Working,Bangalore,Sampangirama Nagar,4,0,4,0.0,2026-08-19,2026-08-21,0.784
+PAT-F13CAF60D3FC,Karnataka,Solid Waste (Garbage) Related,Garbage dumping in vacant sites,Bangalore,Varthur,4,0,4,0.0,2026-08-20,2026-08-21,1.0
+PAT-F1458EC881DE,Puducherry,Municipal Corporation,Streetlight,Karaikal,Karaikal (Synthetic aggregate),4,0,2,0.0,2026-05-28,2026-08-11,0.216
+PAT-F7C4E445D2CF,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Attiguppe,4,0,3,0.0,2026-08-20,2026-08-21,0.711
+PAT-F92C7288EF2F,Puducherry,Municipal Corporation,Drainage,Karaikal,Karaikal (Synthetic aggregate),4,1,2,25.0,2026-05-27,2026-08-19,1.0
+PAT-FF5567EEA403,Chandigarh,Municipal Corporation,Drainage,Chandigarh,Chandigarh (Synthetic aggregate),4,0,0,0.0,2026-06-13,2026-08-10,0.221
+PAT-04CB9074960C,Tripura,Municipal Corporation,Drainage,Dhalai,Dhalai (Synthetic aggregate),3,0,1,0.0,2026-06-21,2026-08-13,0.265
+PAT-04DC2A179697,Karnataka,Road Maintenance(Engg),Road,Bangalore,Kottegepalya,3,0,3,0.0,2026-08-21,2026-08-21,0.827
+PAT-0628B9B0EE5F,Jammu & Kashmir,Municipal Corporation,Drainage,Doda,Doda (Synthetic aggregate),3,1,1,33.33,2026-07-07,2026-08-01,1.0
+PAT-08575CCCBB0B,Karnataka,Electrical,Street Light Not Working,Bangalore,Gowdanapalya,3,0,3,0.0,2026-08-19,2026-08-21,0.835
+PAT-0A534B616A22,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Shankaramata,3,0,0,0.0,2026-08-19,2026-08-20,0.952
+PAT-0DC4C4E40259,Karnataka,Road Maintenance(Engg),Road,Bangalore,Begur,3,0,3,0.0,2026-08-19,2026-08-20,1.0
+PAT-12FA7667C145,Tripura,Electricity,Electricity,Sipahijula,Sipahijula (Synthetic aggregate),3,0,1,0.0,2026-07-01,2026-08-13,0.165
+PAT-1462D8A820C0,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Hampi Nagar,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-17CF61DDFB5F,Tripura,Public Works,Road,Dhalai,Dhalai (Synthetic aggregate),3,2,2,66.67,2026-07-04,2026-07-20,0.288
+PAT-1A9F07F0922F,Puducherry,Water Supply,Water,Puducherry,Puducherry (Synthetic aggregate),3,0,2,0.0,2026-05-29,2026-07-14,0.267
+PAT-1B1423D67BA1,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Mallathahalli,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-1B14C6AC05EB,Tripura,Electricity,Electricity,West Tripura,West Tripura (Synthetic aggregate),3,0,0,0.0,2026-06-04,2026-07-25,0.152
+PAT-1C58020C58DE,Puducherry,Municipal Corporation,Drainage,Mahe,Mahe (Synthetic aggregate),3,0,2,0.0,2026-05-28,2026-08-16,0.354
+PAT-218AFCAE0270,Jammu & Kashmir,Municipal Corporation,Streetlight,Reasi,Reasi (Synthetic aggregate),3,0,1,0.0,2026-05-24,2026-08-12,0.132
+PAT-21BF62990EDD,Dadra and Nagar Haveli and Daman and Diu,Public Works,Road,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),3,1,1,33.33,2026-06-19,2026-07-29,0.237
+PAT-260456453F36,Tripura,Water Supply,Water,West Tripura,West Tripura (Synthetic aggregate),3,1,1,33.33,2026-06-10,2026-08-03,0.126
+PAT-288B2B31C291,Karnataka,Electrical,Street Light Not Working,Bangalore,Austin Town,3,0,3,0.0,2026-08-20,2026-08-21,1.0
+PAT-291A16D34E17,Karnataka,Electrical,Street Light Not Working,Bangalore,Maruthi Seva Nagara,3,0,0,0.0,2026-08-19,2026-08-19,0.808
+PAT-2B91DF3D1DB4,Tripura,Electricity,Electricity,South Tripura,South Tripura (Synthetic aggregate),3,0,0,0.0,2026-06-04,2026-07-15,0.237
+PAT-2BEB6D9045D2,Odisha,Municipal Corporation,Drainage,Jajapur,Jajapur (Synthetic aggregate),3,2,0,66.67,2026-07-23,2026-08-18,0.21
+PAT-2C55F38B8673,Karnataka,veterinary,Anti Rabies Vaccination of stray dogs,Bangalore,Sampangirama Nagar,3,0,3,0.0,2026-08-19,2026-08-19,0.761
+PAT-2DD20F3DDA89,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Uttarahalli,3,0,0,0.0,2026-08-20,2026-08-20,0.664
+PAT-31796C73B537,Puducherry,Public Works,Road,Mahe,Mahe (Synthetic aggregate),3,0,2,0.0,2026-07-01,2026-08-18,0.265
+PAT-358A2D84E99F,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Pattabhirama Nagara,3,0,3,0.0,2026-08-20,2026-08-20,0.843
+PAT-3854392DA424,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Rajarajeshwari Nagara,3,0,3,0.0,2026-08-20,2026-08-21,0.634
+PAT-39624DF3329A,Karnataka,Health Dept,Unhygienic premises in Hotel etc,Bangalore,Gurappanapalya,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-3AC0FDC9C0AB,Karnataka,Electrical,Street Light Not Working,Bangalore,Singasandra,3,0,3,0.0,2026-08-20,2026-08-21,1.0
+PAT-3BC6DE8E1E37,Arunachal Pradesh,Public Works,Road,Kamle,Kamle (Synthetic aggregate),3,0,1,0.0,2026-05-24,2026-08-05,0.212
+PAT-3D35BCD83006,Andaman & Nicobar,Municipal Corporation,Drainage,Nicobars,Nicobars (Synthetic aggregate),3,0,1,0.0,2026-06-03,2026-08-16,0.135
+PAT-3FA30CFE34B0,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,K.R Market,3,0,3,0.0,2026-08-20,2026-08-21,0.609
+PAT-40DBB9EDD7FC,Andaman & Nicobar,Public Works,Road,Nicobars,Nicobars (Synthetic aggregate),3,0,2,0.0,2026-06-07,2026-08-20,1.0
+PAT-4180AC6D9B40,Dadra and Nagar Haveli and Daman and Diu,Electricity,Electricity,Daman,Daman (Synthetic aggregate),3,0,1,0.0,2026-05-26,2026-08-16,0.196
+PAT-4180ADA7313E,Dadra and Nagar Haveli and Daman and Diu,Electricity,Electricity,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),3,0,2,0.0,2026-07-05,2026-08-07,0.196
+PAT-431D5707A0F7,Tripura,Municipal Corporation,Streetlight,Sipahijula,Sipahijula (Synthetic aggregate),3,2,1,66.67,2026-06-27,2026-08-19,0.168
+PAT-448CCBCFAEAE,Tripura,Water Supply,Water,South Tripura,South Tripura (Synthetic aggregate),3,0,0,0.0,2026-07-08,2026-08-09,0.188
+PAT-453583040AAD,Karnataka,Electrical,Street Light Not Working,Bangalore,Bommanahalli,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-476452B3FA83,Karnataka,veterinary,Anti Rabies Vaccination of stray dogs,Bangalore,Anjanapura,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-497C316F8B1A,Odisha,Electricity,Electricity,Kendujhar,Kendujhar (Synthetic aggregate),3,1,1,33.33,2026-06-22,2026-08-04,0.152
+PAT-4A231B27A387,Karnataka,Road Maintenance(Engg),Debris Removal / Construction Material,Bangalore,Kavalbyrasandra,3,0,3,0.0,2026-08-19,2026-08-21,0.771
+PAT-4BDF07141595,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,A.Narayanapura,3,0,0,0.0,2026-08-19,2026-08-20,1.0
+PAT-4D25A0C6F3AB,Ladakh,Municipal Corporation,Streetlight,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),3,1,1,33.33,2026-07-05,2026-08-16,1.0
+PAT-4E02E27C7B74,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Shampura,3,0,3,0.0,2026-08-20,2026-08-21,0.835
+PAT-4FA084FB2F8F,Tripura,Water Supply,Water,North Tripura,North Tripura (Synthetic aggregate),3,1,1,33.33,2026-06-05,2026-08-17,0.188
+PAT-5218F63F8902,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Bellandur,3,0,3,0.0,2026-08-20,2026-08-21,1.0
+PAT-52936372ADB7,Odisha,Municipal Corporation,Drainage,Ganjam,Ganjam (Synthetic aggregate),3,0,0,0.0,2026-06-30,2026-07-18,0.268
+PAT-543C9EE1475E,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Agara,3,0,3,0.0,2026-08-21,2026-08-21,1.0
+PAT-549287FFC079,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,HBR Layout,3,0,2,0.0,2026-08-20,2026-08-21,0.652
+PAT-585603011B6F,Andaman & Nicobar,Municipal Corporation,Drainage,South Andaman,South Andaman (Synthetic aggregate),3,1,1,33.33,2026-06-24,2026-07-21,0.287
+PAT-589AFE18ABA9,Karnataka,Electrical,Street Light Not Working,Bangalore,Kengeri,3,0,3,0.0,2026-08-19,2026-08-21,1.0
+PAT-58A26C8E947D,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Streetlight,Diu,Diu (Synthetic aggregate),3,1,1,33.33,2026-06-03,2026-08-11,0.319
+PAT-5BF21F7403C0,Chandigarh,Electricity,Electricity,Chandigarh,Chandigarh (Synthetic aggregate),3,0,0,0.0,2026-06-05,2026-07-31,1.0
+PAT-5D9C773102E6,Dadra and Nagar Haveli and Daman and Diu,Public Works,Road,Daman,Daman (Synthetic aggregate),3,1,2,33.33,2026-05-23,2026-08-17,1.0
+PAT-5E88265B826F,Karnataka,Electrical,Street Light Not Working,Bangalore,Kengeri Kote ward,3,0,3,0.0,2026-08-19,2026-08-21,0.856
+PAT-5E8D7F2A0A9B,Tripura,Municipal Corporation,Streetlight,Unokoti,Unokoti (Synthetic aggregate),3,0,0,0.0,2026-06-17,2026-06-25,0.128
+PAT-667A19196459,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Hoodi,3,0,0,0.0,2026-08-19,2026-08-21,0.681
+PAT-66CD658A2316,Andaman & Nicobar,Municipal Corporation,Streetlight,Nicobars,Nicobars (Synthetic aggregate),3,1,0,33.33,2026-06-03,2026-07-13,0.239
+PAT-68224D1A7845,Karnataka,Electrical,Street Light Not Working,Bangalore,Kogilu,3,0,3,0.0,2026-08-20,2026-08-21,0.835
+PAT-6B0518F8ED17,Karnataka,Electrical,Street Light Not Working,Bangalore,Kammagondanahalli,3,0,3,0.0,2026-08-19,2026-08-21,0.87
+PAT-6B32C8CE705D,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Ramaswamy Palya,3,0,2,0.0,2026-08-20,2026-08-21,0.7
+PAT-6B88EC0B1DCC,Odisha,Water Supply,Water,Dhenkanal,Dhenkanal (Synthetic aggregate),3,2,1,66.67,2026-05-31,2026-06-30,0.167
+PAT-6BCD74B56490,Karnataka,Electrical,Street Light Not Working,Bangalore,Vannarpet,3,0,3,0.0,2026-08-21,2026-08-21,0.855
+PAT-6C3A9A4AA086,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Kogilu,3,0,3,0.0,2026-08-20,2026-08-21,1.0
+PAT-6C8B6EB18E52,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Krishnadevaraya ward,3,0,3,0.0,2026-08-20,2026-08-21,1.0
+PAT-703B7EA39B68,Odisha,Water Supply,Water,Mayurbhanj,Mayurbhanj (Synthetic aggregate),3,0,0,0.0,2026-06-29,2026-08-13,1.0
+PAT-71D3B7A21DB4,Odisha,Public Works,Road,Malkangiri,Malkangiri (Synthetic aggregate),3,1,2,33.33,2026-07-06,2026-08-02,0.246
+PAT-75AF904550B7,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Swamy Vivekananda Ward,3,0,2,0.0,2026-08-19,2026-08-21,0.618
+PAT-7610DCCEC304,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Drainage,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),3,1,1,33.33,2026-06-07,2026-08-01,0.357
+PAT-784B88A71174,Karnataka,Electrical,Street Light Not Working,Bangalore,Kengal Hanumanthaiah West,3,0,3,0.0,2026-08-19,2026-08-21,0.82
+PAT-78A5A98206C4,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Ganesh Mandira Ward,3,0,2,0.0,2026-08-20,2026-08-21,0.802
+PAT-7A485EF0F5B3,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Singasandra,3,0,3,0.0,2026-08-20,2026-08-20,0.807
+PAT-7BA82B58FD90,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Vinayaka Layout,3,0,3,0.0,2026-08-20,2026-08-21,1.0
+PAT-80927E025CDF,Jammu & Kashmir,Municipal Corporation,Streetlight,Punch,Punch (Synthetic aggregate),3,0,1,0.0,2026-07-12,2026-08-10,0.131
+PAT-81186DF89634,Sikkim,Municipal Corporation,Drainage,West District,West District (Synthetic aggregate),3,1,2,33.33,2026-08-16,2026-08-16,1.0
+PAT-833B5683725C,Karnataka,Electrical,Street Light Not Working,Bangalore,Kottegepalya,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-83B4A92D68EE,Karnataka,Electrical,Street Light Not Working,Bangalore,Seshadripuram,3,0,3,0.0,2026-08-21,2026-08-21,0.835
+PAT-84B095045818,Odisha,Electricity,Electricity,Cuttack,Cuttack (Synthetic aggregate),3,0,1,0.0,2026-06-03,2026-07-02,0.193
+PAT-8548FAC092BF,Puducherry,Public Works,Road,Mahe,Mahe (Synthetic aggregate),3,0,2,0.0,2026-06-14,2026-08-01,0.152
+PAT-869C1D407FF2,Karnataka,Health Dept,Increase in mosquito density,Bangalore,Gurappanapalya,3,0,3,0.0,2026-08-21,2026-08-21,1.0
+PAT-8746499EBAAD,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Banaswadi,3,0,0,0.0,2026-08-20,2026-08-21,0.615
+PAT-877968344A4A,Karnataka,veterinary,Anti Rabies Vaccination of stray dogs,Bangalore,Kasavanahalli,3,0,3,0.0,2026-08-21,2026-08-21,1.0
+PAT-87D945D75238,Goa,Public Works,Road,North Goa,North Goa (Synthetic aggregate),3,0,3,0.0,2026-05-30,2026-07-19,1.0
+PAT-8ACC1156D567,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Bapuji Nagar,3,0,2,0.0,2026-08-19,2026-08-20,0.629
+PAT-8D49CA095226,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Drainage,Diu,Diu (Synthetic aggregate),3,0,2,0.0,2026-07-13,2026-08-02,0.282
+PAT-8DE1D02117E1,Karnataka,Electrical,Street Light Not Working,Bangalore,Chowdeshwari Nagar,3,0,3,0.0,2026-08-19,2026-08-21,0.843
+PAT-8F1A66C3629D,Sikkim,Municipal Corporation,Streetlight,North District,North District (Synthetic aggregate),3,0,1,0.0,2026-05-28,2026-08-14,1.0
+PAT-91BA2028FFA1,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kengeri,3,0,3,0.0,2026-08-20,2026-08-20,0.602
+PAT-91D925420EEB,Sikkim,Water Supply,Water,North District,North District (Synthetic aggregate),3,1,1,33.33,2026-07-26,2026-08-14,1.0
+PAT-92655FDB9E73,Karnataka,Road Maintenance(Engg),water stagnation,Bangalore,Gandhi Nagar,3,0,0,0.0,2026-08-20,2026-08-20,1.0
+PAT-92758EEC273F,Puducherry,Municipal Corporation,Streetlight,Puducherry,Puducherry (Synthetic aggregate),3,1,3,33.33,2026-06-24,2026-07-19,0.125
+PAT-9590AB41BEAE,Karnataka,Electrical,Street Light Not Working,Bangalore,Dodda Bidarkallu,3,0,3,0.0,2026-08-20,2026-08-21,0.812
+PAT-95D874666C8C,Karnataka,Road Maintenance(Engg),Road,Bangalore,Talagattapura,3,0,3,0.0,2026-08-20,2026-08-21,0.757
+PAT-96839CE356E3,Puducherry,Municipal Corporation,Drainage,Puducherry,Puducherry (Synthetic aggregate),3,0,1,0.0,2026-05-27,2026-06-27,0.271
+PAT-9771B8105CB6,Karnataka,Electrical,Street Lights Switched On During Day Time,Bangalore,Kuvempu Nagar,3,0,0,0.0,2026-08-19,2026-08-19,0.833
+PAT-98870B8EF14C,Sikkim,Municipal Corporation,Streetlight,West District,West District (Synthetic aggregate),3,1,1,33.33,2026-07-19,2026-08-19,0.126
+PAT-9A6A670A3A94,Karnataka,Electrical,Street Light Not Working,Bangalore,Begur,3,0,3,0.0,2026-08-19,2026-08-21,0.812
+PAT-9D7A976C6E51,Odisha,Water Supply,Water,Bhadrak,Bhadrak (Synthetic aggregate),3,0,2,0.0,2026-06-11,2026-07-26,0.258
+PAT-9D9CE105F17D,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Jnanabharathi Ward,3,0,3,0.0,2026-08-20,2026-08-20,0.617
+PAT-9F3531B02BE4,Odisha,Municipal Corporation,Streetlight,Kalahandi,Kalahandi (Synthetic aggregate),3,0,1,0.0,2026-07-31,2026-08-07,0.218
+PAT-A1173EC990DC,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Panathur,3,0,3,0.0,2026-08-20,2026-08-20,0.583
+PAT-A559A10183CA,Andaman & Nicobar,Electricity,Electricity,Nicobars,Nicobars (Synthetic aggregate),3,1,0,33.33,2026-05-31,2026-07-30,0.258
+PAT-A83C7A74F4FB,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Bommanahalli,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-A86CA1129688,Karnataka,Electrical,Street Light Not Working,Bangalore,Attigupe,3,0,3,0.0,2026-08-19,2026-08-21,0.835
+PAT-AA0773DB05F7,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Begur,3,0,3,0.0,2026-08-21,2026-08-21,1.0
+PAT-AAD7FDA5FD6D,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Hampi Nagar,3,0,3,0.0,2026-08-20,2026-08-20,0.734
+PAT-AB4CF9C3DB6B,Odisha,Public Works,Road,Kendrapara,Kendrapara (Synthetic aggregate),3,0,1,0.0,2026-06-07,2026-07-14,0.227
+PAT-AC03AAD86252,Puducherry,Electricity,Electricity,Karaikal,Karaikal (Synthetic aggregate),3,0,1,0.0,2026-06-14,2026-06-29,0.179
+PAT-AD6909F88132,Tripura,Municipal Corporation,Streetlight,Dhalai,Dhalai (Synthetic aggregate),3,0,1,0.0,2026-05-24,2026-07-30,0.292
+PAT-B182A1C9546F,Karnataka,Electrical,Street Light Not Working,Bangalore,Kalkere,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-B1B3D0B33193,Ladakh,Public Works,Road,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),3,1,2,33.33,2026-08-06,2026-08-19,1.0
+PAT-B4FDE8E0FD56,Andaman & Nicobar,Public Works,Road,Nicobars,Nicobars (Synthetic aggregate),3,2,2,66.67,2026-05-29,2026-07-10,0.233
+PAT-B5F97189D467,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Hoodi,3,0,3,0.0,2026-08-20,2026-08-21,0.565
+PAT-B6FB93032C86,Chandigarh,Municipal Corporation,Streetlight,Chandigarh,Chandigarh (Synthetic aggregate),3,0,1,0.0,2026-06-13,2026-07-31,1.0
+PAT-B71827AEF1B8,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,R.T Nagar,3,0,0,0.0,2026-08-20,2026-08-21,1.0
+PAT-BB0EAB3E47D6,Puducherry,Municipal Corporation,Streetlight,Mahe,Mahe (Synthetic aggregate),3,0,0,0.0,2026-06-24,2026-08-06,0.281
+PAT-BC351ED1A30D,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Jnana Bharathi Ward,3,0,3,0.0,2026-08-19,2026-08-20,0.598
+PAT-BD4C8486EC3A,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Streetlight,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),3,0,1,0.0,2026-07-09,2026-08-04,0.318
+PAT-C0B9541BA1C0,Odisha,Electricity,Electricity,Jharsuguda,Jharsuguda (Synthetic aggregate),3,1,1,33.33,2026-05-24,2026-07-06,0.181
+PAT-C311F3E4D37A,Andaman & Nicobar,Municipal Corporation,Drainage,Nicobars,Nicobars (Synthetic aggregate),3,1,1,33.33,2026-05-24,2026-08-11,0.303
+PAT-C53E3DB2DAB1,Andaman & Nicobar,Municipal Corporation,Streetlight,South Andaman,South Andaman (Synthetic aggregate),3,0,1,0.0,2026-06-08,2026-08-14,0.128
+PAT-C54D026D7E64,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Banaswadi,3,0,1,0.0,2026-08-20,2026-08-21,0.732
+PAT-C5DB89186DDC,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kengal Hanumanthaiah West,3,0,3,0.0,2026-08-20,2026-08-21,0.588
+PAT-C799C8C9DB56,Odisha,Municipal Corporation,Streetlight,Balangir,Balangir (Synthetic aggregate),3,1,2,33.33,2026-07-18,2026-08-20,0.254
+PAT-C98100EE28D2,Karnataka,Road Maintenance(Engg),Road,Bangalore,Whitefield,3,0,3,0.0,2026-08-21,2026-08-21,1.0
+PAT-CA2E75F63987,Odisha,Electricity,Electricity,Baleshwar,Baleshwar (Synthetic aggregate),3,0,2,0.0,2026-05-27,2026-07-13,0.145
+PAT-CCE3DB9D32EC,Karnataka,Health Dept,Dengue positive,Bangalore,Bellanduru,3,0,3,0.0,2026-08-19,2026-08-21,1.0
+PAT-CD684134EC0A,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Nagarbhavi,3,0,3,0.0,2026-08-21,2026-08-21,0.791
+PAT-CE5E24E8FBDE,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Nayanda Halli,3,0,3,0.0,2026-08-20,2026-08-20,1.0
+PAT-CF5751BC5F8D,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Drainage,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),3,1,2,33.33,2026-06-09,2026-08-09,0.215
+PAT-D01B4C0AF0AB,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Jogupalya,3,0,2,0.0,2026-08-20,2026-08-21,0.597
+PAT-D093637EB293,Chandigarh,Public Works,Road,Chandigarh,Chandigarh (Synthetic aggregate),3,0,2,0.0,2026-06-06,2026-08-03,1.0
+PAT-D22AD56B9973,Karnataka,Road Maintenance(Engg),Road,Bangalore,Hoodi,3,0,3,0.0,2026-08-20,2026-08-21,0.723
+PAT-D3D34E5E55C0,Karnataka,Electrical,Street Light Not Working,Bangalore,Subramanyapura,3,0,3,0.0,2026-08-21,2026-08-21,1.0
+PAT-D60F2EE5EA97,Dadra and Nagar Haveli and Daman and Diu,Electricity,Electricity,Daman,Daman (Synthetic aggregate),3,1,0,33.33,2026-05-28,2026-07-18,0.143
+PAT-D69BAA8551F5,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Doddanekkundi,3,0,0,0.0,2026-08-19,2026-08-19,1.0
+PAT-D97D21B59D22,Puducherry,Water Supply,Water,Puducherry,Puducherry (Synthetic aggregate),3,1,2,33.33,2026-07-19,2026-08-09,0.124
+PAT-DA3519AAA268,Odisha,Municipal Corporation,Drainage,Sambalpur,Sambalpur (Synthetic aggregate),3,1,0,33.33,2026-06-18,2026-07-20,0.247
+PAT-DA5FC14AD5EA,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Byrathi,3,0,1,0.0,2026-08-20,2026-08-20,0.671
+PAT-DFFBEE19E0D0,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Basavanapura,3,0,3,0.0,2026-08-20,2026-08-20,0.689
+PAT-E2155830FC4B,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Dharmarayaswamy Temple Ward,3,0,3,0.0,2026-08-20,2026-08-21,0.835
+PAT-E2B7BAADCB60,Karnataka,Electrical,Street Light Not Working,Bangalore,Vasanthapura,3,0,2,0.0,2026-08-19,2026-08-21,0.72
+PAT-E6A61C5AC094,Karnataka,Solid Waste (Garbage) Related,Dead animal(s),Bangalore,Horamavu,3,0,3,0.0,2026-08-20,2026-08-20,0.86
+PAT-E90EF7547F51,Karnataka,Electrical,Street Light Not Working,Bangalore,Basavanapura,3,0,1,0.0,2026-08-19,2026-08-19,0.64
+PAT-E9BC53278EDF,Puducherry,Municipal Corporation,Drainage,Mahe,Mahe (Synthetic aggregate),3,0,1,0.0,2026-06-01,2026-08-17,0.216
+PAT-EAFEBBFC2CC7,Odisha,Public Works,Road,Nuapada,Nuapada (Synthetic aggregate),3,0,2,0.0,2026-05-30,2026-08-06,1.0
+PAT-EB2F5911ADDF,Sikkim,Public Works,Road,North District,North District (Synthetic aggregate),3,0,3,0.0,2026-06-17,2026-07-22,1.0
+PAT-F0351A789283,Karnataka,Electrical,Street Light Not Working,Bangalore,Nalwadi Krishnaraja Wadiyar Ward,3,0,3,0.0,2026-08-20,2026-08-20,0.862
+PAT-F12730DEC42F,Tripura,Municipal Corporation,Drainage,North Tripura,North Tripura (Synthetic aggregate),3,0,1,0.0,2026-05-28,2026-07-02,0.261
+PAT-F3B1C90DE3F9,Tripura,Public Works,Road,Sipahijula,Sipahijula (Synthetic aggregate),3,1,1,33.33,2026-05-30,2026-07-31,0.288
+PAT-F7A83799D824,Karnataka,Electrical,Street Light Not Working,Bangalore,Varthur,3,0,3,0.0,2026-08-19,2026-08-21,0.835
+PAT-F7FD26ED0157,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Maruthi Mandira Ward,3,0,3,0.0,2026-08-19,2026-08-20,0.697
+PAT-F895C7337F15,Karnataka,Health Dept,Dengue positive,Bangalore,New Thippasandra,3,0,0,0.0,2026-08-19,2026-08-20,0.88
+PAT-F9FE63FE00CA,Puducherry,Electricity,Electricity,Mahe,Mahe (Synthetic aggregate),3,0,1,0.0,2026-07-12,2026-08-10,0.215
+PAT-00175D966C0D,Himachal Pradesh,Municipal Corporation,Streetlight,Una,Una (Synthetic aggregate),2,1,1,50.0,2026-05-26,2026-07-31,0.128
+PAT-00B8415CB258,Karnataka,Electrical,Street Light Not Working,Bangalore,K Kamaraj Ward,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-00E2AD1F2A50,Kerala,Electricity,Electricity,Kozhikode,Kozhikode (Synthetic aggregate),2,0,1,0.0,2026-05-29,2026-06-29,1.0
+PAT-01407612DAE6,Uttar Pradesh,Electricity,Electricity,Shahjahanpur,Shahjahanpur (Synthetic aggregate),2,0,0,0.0,2026-07-19,2026-08-12,0.143
+PAT-028563C42C4B,Kerala,Water Supply,Water,Thiruvananthapuram,Thiruvananthapuram (Synthetic aggregate),2,0,0,0.0,2026-06-21,2026-06-22,1.0
+PAT-02CC0F972225,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,C.V.Raman Nagar,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-03B8D472A90C,Karnataka,Forest,Removal of dead/fallen trees,Bangalore,Rajarajeshwari Nagar,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-0417EAECBA6D,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Hagadooru,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-042982FF5200,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Vidyaranyapura,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-04AF5AAF4AE5,Himachal Pradesh,Electricity,Electricity,Chamba,Chamba (Synthetic aggregate),2,0,0,0.0,2026-06-21,2026-07-20,1.0
+PAT-04CE21A2EBAF,Kerala,Public Works,Road,Kozhikode,Kozhikode (Synthetic aggregate),2,0,0,0.0,2026-06-08,2026-06-28,0.227
+PAT-04F2295F93F3,Arunachal Pradesh,Water Supply,Water,Dibang Valley,Dibang Valley (Synthetic aggregate),2,0,2,0.0,2026-07-06,2026-08-11,1.0
+PAT-054C1C97C07E,Karnataka,Health Dept,Air/Noise pollution,Bangalore,Basaveshwara Nagara,2,0,2,0.0,2026-08-20,2026-08-21,0.783
+PAT-057C58ED2FB5,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Jayamahal,2,1,1,50.0,2026-08-19,2026-08-20,0.496
+PAT-05B578DA398B,Karnataka,veterinary,Stray dog related complaints,Bangalore,Yelahanka old Satellite Town,2,1,1,50.0,2026-08-20,2026-08-20,0.608
+PAT-063581757952,Himachal Pradesh,Municipal Corporation,Streetlight,Lahul & Spiti,Lahul & Spiti (Synthetic aggregate),2,0,0,0.0,2026-05-27,2026-05-28,0.257
+PAT-0646221CB99D,Karnataka,Electrical,Street Light Not Working,Bangalore,Gottigere,2,0,2,0.0,2026-08-20,2026-08-21,0.701
+PAT-0753150E29DD,Lakshadweep,Municipal Corporation,Streetlight,Lakshadweep,Lakshadweep (Synthetic aggregate),2,0,1,0.0,2026-06-18,2026-08-15,1.0
+PAT-077408A8D837,Himachal Pradesh,Water Supply,Water,Mandi,Mandi (Synthetic aggregate),2,0,0,0.0,2026-06-13,2026-06-14,1.0
+PAT-081257E5ACE3,Kerala,Municipal Corporation,Streetlight,Thrissur,Thrissur (Synthetic aggregate),2,0,2,0.0,2026-07-02,2026-07-08,1.0
+PAT-0A918817E5F5,Andhra Pradesh,Municipal Corporation,Drainage,Vizianagaram,Vizianagaram (Synthetic aggregate),2,0,2,0.0,2026-05-25,2026-08-08,0.261
+PAT-0C40328E7555,Karnataka,Electrical,Street Light Not Working,Bangalore,Jalahalli,2,0,2,0.0,2026-08-21,2026-08-21,0.835
+PAT-0C788C37A6EB,Tripura,Water Supply,Water,Sipahijula,Sipahijula (Synthetic aggregate),2,1,1,50.0,2026-06-22,2026-08-03,0.253
+PAT-0CCA075F2517,Himachal Pradesh,Municipal Corporation,Drainage,Lahul & Spiti,Lahul & Spiti (Synthetic aggregate),2,1,2,50.0,2026-06-04,2026-08-20,1.0
+PAT-0D056269B147,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Singapura,2,0,1,0.0,2026-08-20,2026-08-21,0.745
+PAT-0E2B5B9A6B94,Karnataka,Electrical,Street Light Not Working,Bangalore,Thindlu,2,0,2,0.0,2026-08-19,2026-08-21,0.835
+PAT-0F1FC10C2700,Himachal Pradesh,Municipal Corporation,Drainage,Solan,Solan (Synthetic aggregate),2,0,1,0.0,2026-06-26,2026-07-13,1.0
+PAT-0F3582F1CE97,Andaman & Nicobar,Public Works,Road,South Andaman,South Andaman (Synthetic aggregate),2,0,0,0.0,2026-06-14,2026-07-25,0.154
+PAT-0F6ACB2902C8,Puducherry,Public Works,Road,Karaikal,Karaikal (Synthetic aggregate),2,1,0,50.0,2026-07-10,2026-07-26,0.169
+PAT-1007F6E3DA31,Karnataka,Solid Waste (Garbage) Related,Garbage dumping in vacant sites,Bangalore,Panathur,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-11CFEA01DAB4,Karnataka,Advertisement,Unsafe Hoardings,Bangalore,Pulikeshi Nagar,2,0,0,0.0,2026-08-20,2026-08-20,0.881
+PAT-12C814CA3B02,Karnataka,Electrical,Street Light Not Working,Bangalore,Azad Nagar,2,0,2,0.0,2026-08-21,2026-08-21,0.881
+PAT-12D5FEF84D3A,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Hoysala Nagar,2,0,2,0.0,2026-08-21,2026-08-21,0.686
+PAT-13266DE198BE,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Doddanekkundi,2,0,2,0.0,2026-08-21,2026-08-21,0.803
+PAT-136E0D79D30D,Uttarakhand,Water Supply,Water,Pithoragarh,Pithoragarh (Synthetic aggregate),2,2,0,100.0,2026-05-31,2026-06-25,0.122
+PAT-1416112A39F2,Mizoram,Water Supply,Water,Lunglei,Lunglei (Synthetic aggregate),2,1,2,50.0,2026-05-31,2026-06-06,0.14
+PAT-147B724D43D6,Kerala,Municipal Corporation,Drainage,Wayanad,Wayanad (Synthetic aggregate),2,1,2,50.0,2026-06-10,2026-06-14,0.339
+PAT-14A089549D20,Himachal Pradesh,Water Supply,Water,Kinnaur,Kinnaur (Synthetic aggregate),2,1,2,50.0,2026-06-03,2026-06-20,0.216
+PAT-14F2D0751EE5,Karnataka,Electrical,Street Light Not Working,Bangalore,Koramangala,2,0,1,0.0,2026-08-19,2026-08-21,0.719
+PAT-14F90B333CC6,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Srinivasa Nagara,2,0,2,0.0,2026-08-19,2026-08-21,0.571
+PAT-154AA861C72D,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Hombegowda Nagar,2,0,1,0.0,2026-08-20,2026-08-21,0.613
+PAT-16EF9F5DD9B0,Delhi,Water Supply,Water,Shahdara,Shahdara (Synthetic aggregate),2,1,2,50.0,2026-08-15,2026-08-15,0.122
+PAT-171B0367BAF1,Himachal Pradesh,Municipal Corporation,Streetlight,Sirmaur,Sirmaur (Synthetic aggregate),2,0,0,0.0,2026-06-01,2026-07-31,0.128
+PAT-19B6BB6D90AC,Karnataka,Electrical,Street Light Not Working,Bangalore,Manjunatha Nagar,2,0,2,0.0,2026-08-20,2026-08-21,0.843
+PAT-1A4477FF399B,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Shanthi Nagar,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-1A50BA2B555A,Karnataka,Electrical,Street Light Not Working,Bangalore,Chandra Layout,2,0,2,0.0,2026-08-20,2026-08-21,0.842
+PAT-1A7231C3E48E,Karnataka,Electrical,Street Light Not Working,Bangalore,Chickpete,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-1AC1FBCE2F2F,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kotthur,2,0,1,0.0,2026-08-19,2026-08-20,0.601
+PAT-1AF101E8A997,Karnataka,Health Dept,Dengue positive,Bangalore,Bhattarahalli,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-1C051C77F816,Arunachal Pradesh,Public Works,Road,East Kameng,East Kameng (Synthetic aggregate),2,0,0,0.0,2026-08-05,2026-08-11,1.0
+PAT-1CC02318FC91,Andhra Pradesh,Public Works,Road,Krishna,Krishna (Synthetic aggregate),2,0,1,0.0,2026-06-30,2026-08-11,0.288
+PAT-1CC0A9ADA909,Karnataka,Electrical,Street Light Not Working,Bangalore,HRBR Layout,2,0,2,0.0,2026-08-20,2026-08-21,0.804
+PAT-1D18997008EC,Karnataka,Electrical,Street Light Not Working,Bangalore,Dinnur,2,0,1,0.0,2026-08-19,2026-08-21,0.718
+PAT-1DC0FBD8B788,Tripura,Municipal Corporation,Streetlight,South Tripura,South Tripura (Synthetic aggregate),2,1,1,50.0,2026-07-31,2026-08-15,0.285
+PAT-1E55CF770346,Mizoram,Water Supply,Water,Saiha,Saiha (Synthetic aggregate),2,0,1,0.0,2026-05-25,2026-07-10,0.14
+PAT-1E5A152E1AA6,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Jayanagar East,2,0,1,0.0,2026-08-20,2026-08-21,0.774
+PAT-1F46A297EFA0,Lakshadweep,Public Works,Road,Lakshadweep,Lakshadweep (Synthetic aggregate),2,2,0,100.0,2026-06-10,2026-08-03,1.0
+PAT-1FC30CD90701,Karnataka,Electrical,Street Light Not Working,Bangalore,J.P.Park,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-20120C5E596C,Tripura,Municipal Corporation,Drainage,Khowai,Khowai (Synthetic aggregate),2,0,1,0.0,2026-05-28,2026-08-15,0.15
+PAT-2072122F2235,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Konanakunte,2,0,2,0.0,2026-08-20,2026-08-21,0.689
+PAT-213119858298,Karnataka,Electrical,Street Light Not Working,Bangalore,Amruthahalli,2,0,2,0.0,2026-08-20,2026-08-21,0.836
+PAT-21E58F1D492E,Jammu & Kashmir,Electricity,Electricity,Udhampur,Udhampur (Synthetic aggregate),2,0,0,0.0,2026-06-04,2026-07-16,1.0
+PAT-22ADE637982D,Tripura,Public Works,Road,North Tripura,North Tripura (Synthetic aggregate),2,1,0,50.0,2026-08-01,2026-08-09,0.191
+PAT-23A66EF3C10D,Kerala,Municipal Corporation,Drainage,Kottayam,Kottayam (Synthetic aggregate),2,0,1,0.0,2026-05-24,2026-07-10,0.149
+PAT-245515E4565F,Tripura,Electricity,Electricity,Dhalai,Dhalai (Synthetic aggregate),2,0,1,0.0,2026-06-18,2026-08-06,0.293
+PAT-24CFC021BB7A,Karnataka,Storm  Water Drain(SWD),Maintenance of SWD,Bangalore,Varthur,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-25DFCDA38CA2,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Byrasandra,2,0,2,0.0,2026-08-20,2026-08-21,0.827
+PAT-25E0DAFB8C86,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Pulikeshi Nagar,2,0,0,0.0,2026-08-20,2026-08-20,1.0
+PAT-27A4F5F8EC8B,Puducherry,Municipal Corporation,Drainage,Puducherry,Puducherry (Synthetic aggregate),2,0,1,0.0,2026-06-07,2026-07-09,0.206
+PAT-27CBC919F88D,Karnataka,veterinary,Stray/Rabid dog bite,Bangalore,Anjanapur,2,0,0,0.0,2026-08-20,2026-08-20,1.0
+PAT-28330E0A8F32,Himachal Pradesh,Electricity,Electricity,Solan,Solan (Synthetic aggregate),2,1,1,50.0,2026-06-05,2026-07-14,0.334
+PAT-28D38AF1252F,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Vinayaka Layout,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-293962AD8951,Karnataka,Electrical,Street Light Not Working,Bangalore,Ramamurthy Nagar,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-299734653A6B,Karnataka,Town Planning,UnAuthorised Building Constructions,Bangalore,Basavanagudi,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-2AE708F044A5,Tripura,Public Works,Road,Khowai,Khowai (Synthetic aggregate),2,0,0,0.0,2026-07-20,2026-07-20,1.0
+PAT-2B10FE132934,Andhra Pradesh,Electricity,Electricity,Visakhapatnam,Visakhapatnam (Synthetic aggregate),2,1,2,50.0,2026-06-26,2026-08-18,0.237
+PAT-2B904752D84F,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Devasandra,2,0,2,0.0,2026-08-19,2026-08-19,1.0
+PAT-2BE1C7481450,Himachal Pradesh,Water Supply,Water,Hamirpur,Hamirpur (Synthetic aggregate),2,2,1,100.0,2026-06-03,2026-08-05,1.0
+PAT-2C2A3902A0FE,Odisha,Municipal Corporation,Drainage,Kandhamal,Kandhamal (Synthetic aggregate),2,0,1,0.0,2026-07-01,2026-07-03,1.0
+PAT-2CFD6EAEDDB3,Karnataka,Health Dept,Dengue positive,Bangalore,Whitefield,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-2D6DB15DE94D,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Bharathi Nagar,2,0,0,0.0,2026-08-20,2026-08-20,0.735
+PAT-2E3D08DC2005,Karnataka,Storm  Water Drain(SWD),Maintenance of SWD,Bangalore,Kuvempu Nagar,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-2F20B7CFA5C9,Uttarakhand,Public Works,Road,Dehradun,Dehradun (Synthetic aggregate),2,0,1,0.0,2026-07-05,2026-08-06,0.145
+PAT-2F72FABAD748,Himachal Pradesh,Municipal Corporation,Drainage,Kangra,Kangra (Synthetic aggregate),2,0,0,0.0,2026-06-04,2026-08-13,1.0
+PAT-30AD21CAE275,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Pattabhiram Nagar,2,0,2,0.0,2026-08-20,2026-08-20,0.582
+PAT-30BE29113886,Kerala,Municipal Corporation,Streetlight,Kollam,Kollam (Synthetic aggregate),2,0,2,0.0,2026-08-06,2026-08-19,0.128
+PAT-311E2C0C3E60,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Basavanagudi,2,0,1,0.0,2026-08-19,2026-08-20,0.736
+PAT-315E15072762,Meghalaya,Water Supply,Water,East Khasi Hills,East Khasi Hills (Synthetic aggregate),2,1,2,50.0,2026-06-07,2026-07-31,0.14
+PAT-317B938D4728,Karnataka,Road Maintenance(Engg),Debris Removal / Construction Material,Bangalore,Arakere,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-31A092992445,Jammu & Kashmir,Municipal Corporation,Streetlight,Punch,Punch (Synthetic aggregate),2,1,1,50.0,2026-06-16,2026-07-06,0.123
+PAT-31B369CA9596,Jammu & Kashmir,Public Works,Road,Jammu,Jammu (Synthetic aggregate),2,1,2,50.0,2026-07-05,2026-07-15,1.0
+PAT-31C7750B8751,Karnataka,Electrical,Street Light Not Working,Bangalore,Shettyhalli,2,0,2,0.0,2026-08-20,2026-08-21,0.686
+PAT-31D53BDE6ED5,Karnataka,Forest,Removal of dead/fallen trees,Bangalore,Singapura,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-3206BA2E6C43,Karnataka,Road Maintenance(Engg),Road,Bangalore,Thanisandra,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-322E8451FEF2,Karnataka,Electrical,Street Light Not Working,Bangalore,Hegganahalli,2,0,2,0.0,2026-08-20,2026-08-21,0.836
+PAT-324243B4488E,Karnataka,Road Maintenance(Engg),Debris Removal / Construction Material,Bangalore,Varthur,2,0,2,0.0,2026-08-20,2026-08-20,0.714
+PAT-3256DFD47810,Karnataka,Solid Waste (Garbage) Related,Burning of Garbage in Open Space,Bangalore,Chikkalasandra,2,0,2,0.0,2026-08-20,2026-08-21,0.732
+PAT-328C690D61FA,Himachal Pradesh,Municipal Corporation,Drainage,Kullu,Kullu (Synthetic aggregate),2,0,2,0.0,2026-08-07,2026-08-16,0.149
+PAT-32BB18AF74B6,Karnataka,Health Dept,Dengue positive,Bangalore,Belathur,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-32D128F86D33,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Dharmarayaswamy Temple Ward,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-336F8023F679,Himachal Pradesh,Electricity,Electricity,Mandi,Mandi (Synthetic aggregate),2,0,2,0.0,2026-06-03,2026-06-25,0.152
+PAT-35F16B05390F,Karnataka,Electrical,Street Light Not Working,Bangalore,Babusab Palya,2,0,2,0.0,2026-08-21,2026-08-21,0.855
+PAT-36680C663D66,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Nagasandra,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-3689885043D7,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Bangarappa Nagara,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-38201C8D77C3,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Yelahanka Satellite Town,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-3824FFE955E8,Karnataka,veterinary,Animal birth control/neutering of stray dogs,Bangalore,Sampigehalli,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-39C373D0291C,Karnataka,Electrical,Street Light Not Working,Bangalore,Ashoka Pillar,2,0,2,0.0,2026-08-20,2026-08-20,0.565
+PAT-39D739B1C3B3,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Ganesh Mandira Ward,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-39EFE997818B,Karnataka,Road Maintenance(Engg),water stagnation,Bangalore,Kodihalli,2,0,1,0.0,2026-08-19,2026-08-20,0.66
+PAT-3A4154AAD86B,Arunachal Pradesh,Water Supply,Water,Papum Pare,Papum Pare (Synthetic aggregate),2,0,0,0.0,2026-05-27,2026-07-23,0.224
+PAT-3AC708F95EE9,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Katriguppe,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-3B8B3532C4B7,Karnataka,Electrical,Street Light Not Working,Bangalore,Rama Mandira,2,1,2,50.0,2026-08-19,2026-08-20,0.684
+PAT-3BD0B85CD5A2,Karnataka,Road Maintenance(Engg),Road,Bangalore,Abbigere,2,0,0,0.0,2026-08-19,2026-08-20,0.379
+PAT-3CD5D92C769F,Meghalaya,Public Works,Road,North Garo Hills,North Garo Hills (Synthetic aggregate),2,0,0,0.0,2026-08-06,2026-08-07,0.145
+PAT-3CD64A042EF6,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Hebbal,2,0,1,0.0,2026-08-20,2026-08-21,0.773
+PAT-3D48B443E7BC,Tripura,Electricity,Electricity,Khowai,Khowai (Synthetic aggregate),2,0,0,0.0,2026-06-20,2026-08-05,0.152
+PAT-3D8E901F021C,Karnataka,Electrical,Street Light Not Working,Bangalore,Banaswadi,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-3DC504E5C89E,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Padmanabha Nagar,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-3E39ACE340DF,Karnataka,Electrical,Street Light Not Working,Bangalore,Nagasandra,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-3E6CFAE4010B,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Dharmarayaswamy Temple Ward,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-3EFD68FEAEA0,Karnataka,Electrical,Street Light Not Working,Bangalore,Mahalakshmipuram,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-3F03495E0144,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kundalahalli,2,0,1,0.0,2026-08-20,2026-08-20,0.82
+PAT-400552978978,Karnataka,Electrical,Street Light Not Working,Bangalore,Giri Nagar,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-400C3E584DD1,Karnataka,Forest,Removal of dead/fallen trees,Bangalore,Vannarpet,2,0,2,0.0,2026-08-19,2026-08-19,1.0
+PAT-4033EDD287C1,Karnataka,Electrical,Street Light Not Working,Bangalore,Sarakki,2,0,2,0.0,2026-08-20,2026-08-21,0.835
+PAT-42FC0C045D51,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Puttenahalli,2,0,1,0.0,2026-08-20,2026-08-20,0.55
+PAT-43D600D0D514,Himachal Pradesh,Municipal Corporation,Drainage,Hamirpur,Hamirpur (Synthetic aggregate),2,0,0,0.0,2026-07-08,2026-07-26,1.0
+PAT-441A92CCE081,Andhra Pradesh,Water Supply,Water,Srikakulam,Srikakulam (Synthetic aggregate),2,1,1,50.0,2026-05-27,2026-07-13,0.26
+PAT-458F87CD21E4,Karnataka,Solid Waste (Garbage) Related,Garbage dumping in vacant sites,Bangalore,Marenahalli,2,0,2,0.0,2026-08-20,2026-08-20,0.606
+PAT-46255B22A7CE,Karnataka,veterinary,Fatally injured - Needs immediate attention,Bangalore,Nehru Nagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-4635B05FAFBD,Uttarakhand,Water Supply,Water,Rudraprayag,Rudraprayag (Synthetic aggregate),2,0,0,0.0,2026-06-23,2026-08-04,0.266
+PAT-495F8288B993,Tripura,Water Supply,Water,Dhalai,Dhalai (Synthetic aggregate),2,2,0,100.0,2026-06-26,2026-08-20,0.216
+PAT-49E4822A213D,Karnataka,Road Maintenance(Engg),Road,Bangalore,Vijaya Bank Layout,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-4B9EF44D08BF,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Streetlight,Daman,Daman (Synthetic aggregate),2,1,0,50.0,2026-07-05,2026-07-18,0.121
+PAT-4BFC6FB14D48,Karnataka,Electrical,Requirement For New Street Lights,Bangalore,Begur,2,0,2,0.0,2026-08-19,2026-08-19,1.0
+PAT-4C6EA0D44904,Andaman & Nicobar,Municipal Corporation,Drainage,North  & Middle Andaman,North  & Middle Andaman (Synthetic aggregate),2,0,0,0.0,2026-06-11,2026-07-07,0.133
+PAT-4CAC0A04B390,Tripura,Municipal Corporation,Drainage,West Tripura,West Tripura (Synthetic aggregate),2,1,0,50.0,2026-06-27,2026-08-13,0.15
+PAT-4CDFFD8DC579,Odisha,Municipal Corporation,Streetlight,Sundargarh,Sundargarh (Synthetic aggregate),2,1,2,50.0,2026-05-25,2026-07-30,0.124
+PAT-4DEA3126FF41,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Vishwanathnagenahalli,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-4EB53556E98F,Karnataka,Revenue Department,Discrepancy In Khata Certificate and Khata Extract,Bangalore,Jakkur,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-4EDE7D6C8047,Tripura,Water Supply,Water,Khowai,Khowai (Synthetic aggregate),2,0,0,0.0,2026-08-11,2026-08-11,0.128
+PAT-4F179B1B96DF,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Chamarajpet,2,0,2,0.0,2026-08-20,2026-08-20,0.584
+PAT-503BDD58AD05,Karnataka,Health Dept,Dengue positive,Bangalore,Chickpete,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-50F5311BA985,Lakshadweep,Municipal Corporation,Streetlight,Lakshadweep,Lakshadweep (Synthetic aggregate),2,1,2,50.0,2026-07-08,2026-07-28,1.0
+PAT-5164ADA213F4,Andhra Pradesh,Electricity,Electricity,Kurnool,Kurnool (Synthetic aggregate),2,1,1,50.0,2026-07-03,2026-07-15,1.0
+PAT-51C42FF3BFE8,Sikkim,Water Supply,Water,North District,North District (Synthetic aggregate),2,0,0,0.0,2026-05-28,2026-06-26,1.0
+PAT-5251C25B0EA3,Karnataka,E khata / Khata services,ekhata approval pending with ARO,Bangalore,Bilekahalli,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-540978F5E13B,Kerala,Electricity,Electricity,Malappuram,Malappuram (Synthetic aggregate),2,1,1,50.0,2026-05-30,2026-06-03,0.152
+PAT-54CFB95F9911,Karnataka,Electrical,Street Light Not Working,Bangalore,Tilak Nagara,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-54E3ACC300E1,Uttarakhand,Public Works,Road,Tehri Garhwal,Tehri Garhwal (Synthetic aggregate),2,2,1,100.0,2026-08-06,2026-08-15,0.145
+PAT-551BC25569BC,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Chandranagara,2,0,2,0.0,2026-08-21,2026-08-21,0.554
+PAT-558BB9317E02,Puducherry,Electricity,Electricity,Mahe,Mahe (Synthetic aggregate),2,1,0,50.0,2026-06-06,2026-08-18,1.0
+PAT-55E5A92A9C54,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Munnenkolalu,2,0,2,0.0,2026-08-19,2026-08-19,1.0
+PAT-5679B7D5B9D2,Karnataka,Electrical,Street Light Not Working,Bangalore,Deepanjali Nagar,2,0,1,0.0,2026-08-19,2026-08-21,0.546
+PAT-569403D60A20,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Jeevanbhima Nagar,2,0,2,0.0,2026-08-19,2026-08-20,0.746
+PAT-572D8182B756,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Gunjur,2,0,1,0.0,2026-08-19,2026-08-21,0.773
+PAT-5976B155AC18,Arunachal Pradesh,Municipal Corporation,Drainage,East Siang,East Siang (Synthetic aggregate),2,0,0,0.0,2026-07-12,2026-08-04,1.0
+PAT-5AD1C8BD5A51,Karnataka,Electrical,Street Light Not Working,Bangalore,Sampangiram Nagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-5BF7BF2DB5D0,Andhra Pradesh,Water Supply,Water,Krishna,Krishna (Synthetic aggregate),2,0,0,0.0,2026-07-04,2026-08-15,0.216
+PAT-5BFFA74ED125,Karnataka,Forest,Issues related Snakes/Birds/Monkeys,Bangalore,Kodihalli,2,0,2,0.0,2026-08-20,2026-08-20,0.861
+PAT-5CDE05C1DCBF,Himachal Pradesh,Municipal Corporation,Streetlight,Bilaspur,Bilaspur (Synthetic aggregate),2,2,0,100.0,2026-05-24,2026-05-25,1.0
+PAT-5D0B449E2F7A,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Hoysala Nagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-5EAC9E5BFFFD,Karnataka,Electrical,Street Light Not Working,Bangalore,Vidyaranyapura,2,0,2,0.0,2026-08-21,2026-08-21,0.836
+PAT-5ED9700A3FC1,Puducherry,Municipal Corporation,Streetlight,Puducherry,Puducherry (Synthetic aggregate),2,0,1,0.0,2026-07-03,2026-07-31,1.0
+PAT-5F6CAB819E27,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,V.V Puram,2,0,2,0.0,2026-08-20,2026-08-20,0.8
+PAT-60AC4469961D,Andhra Pradesh,Municipal Corporation,Streetlight,Chittoor,Chittoor (Synthetic aggregate),2,0,0,0.0,2026-07-05,2026-07-08,0.168
+PAT-60E3794A540E,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Kempapura,2,0,2,0.0,2026-08-20,2026-08-21,0.772
+PAT-60F5FB00016F,Arunachal Pradesh,Public Works,Road,Tirap,Tirap (Synthetic aggregate),2,0,0,0.0,2026-05-29,2026-07-08,0.338
+PAT-629C837C8C77,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Shivapura,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-62B1B003C7A2,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Lingarajapuram,2,0,0,0.0,2026-08-19,2026-08-20,0.77
+PAT-62EEB202900E,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Vijaya Bank Layout,2,0,2,0.0,2026-08-19,2026-08-20,0.599
+PAT-6303A8D67F06,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Tilak Nagara,2,0,0,0.0,2026-08-21,2026-08-21,1.0
+PAT-63755A608D2C,Karnataka,Electrical,Street Light Not Working,Bangalore,Mahadevapura,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-63E13957D6AF,Karnataka,Electrical,Street Light Not Working,Bangalore,Shakambarinagara,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-64562D21B3ED,Arunachal Pradesh,Municipal Corporation,Streetlight,Kra Daadi,Kra Daadi (Synthetic aggregate),2,0,1,0.0,2026-07-06,2026-08-01,0.122
+PAT-6491A7728E6F,Karnataka,Health Dept,Dengue positive,Bangalore,Jai Maruthi Nagar,2,0,0,0.0,2026-08-19,2026-08-19,0.858
+PAT-6544F9D9E701,Karnataka,Electrical,Street Light Not Working,Bangalore,New Tavarekere,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-6559C2558B0B,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Varthur,2,0,2,0.0,2026-08-20,2026-08-21,0.835
+PAT-66322A184B74,Karnataka,Electrical,Street Light Not Working,Bangalore,K Chennasandra,2,0,2,0.0,2026-08-19,2026-08-20,0.861
+PAT-665585DA3FF8,Sikkim,Municipal Corporation,Drainage,West District,West District (Synthetic aggregate),2,1,0,50.0,2026-05-28,2026-06-09,0.221
+PAT-66BF12E8E184,Karnataka,Road Maintenance(Engg),Road,Bangalore,Lakshmidevi Nagar,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-686E8E60812F,Puducherry,Municipal Corporation,Drainage,Karaikal,Karaikal (Synthetic aggregate),2,1,1,50.0,2026-05-27,2026-07-16,0.225
+PAT-6978D101441E,Karnataka,Electrical,Street Light Not Working,Bangalore,Kundalahalli,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-6A0673F4C27A,Odisha,Municipal Corporation,Streetlight,Koraput,Koraput (Synthetic aggregate),2,0,0,0.0,2026-07-25,2026-08-09,0.131
+PAT-6A250F0BE767,Karnataka,Road Maintenance(Engg),UnAuthorised Constructions,Bangalore,Thanisandra,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-6A95263CEA63,Karnataka,Road Infrastructure,Road Infrastructure,Bangalore,C.V.Raman Nagar,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-6B60913DDF5F,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Pattabhiram Nagar,2,0,2,0.0,2026-08-20,2026-08-21,0.593
+PAT-6B933AE88274,Arunachal Pradesh,Public Works,Road,East Kameng,East Kameng (Synthetic aggregate),2,1,0,50.0,2026-07-19,2026-08-01,0.167
+PAT-6D18DBC219D0,Andaman & Nicobar,Municipal Corporation,Streetlight,North  & Middle Andaman,North  & Middle Andaman (Synthetic aggregate),2,2,2,100.0,2026-06-14,2026-07-12,0.121
+PAT-6FF72709E832,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Ejipura,2,0,0,0.0,2026-08-20,2026-08-20,0.791
+PAT-70B0C47E59F3,Tripura,Municipal Corporation,Drainage,Sipahijula,Sipahijula (Synthetic aggregate),2,0,0,0.0,2026-07-14,2026-07-16,1.0
+PAT-70E16D3C06CD,Karnataka,Health Dept,Dengue positive,Bangalore,Krishnaiahnapalya,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-71141BE7373B,Karnataka,Revenue Department,"Khata Services (Registration, Transfer, Bifurcation and Amalgamation)",Bangalore,Domlur,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-724182AA5EEA,Karnataka,Road Maintenance(Engg),Road side drains,Bangalore,Kogilu,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-72907638947B,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Jakkasandra,2,0,0,0.0,2026-08-20,2026-08-21,0.658
+PAT-72B50DC24BC0,Himachal Pradesh,Water Supply,Water,Una,Una (Synthetic aggregate),2,0,1,0.0,2026-06-25,2026-08-04,1.0
+PAT-72C8E4584DB1,Karnataka,Health Dept,Dengue positive,Bangalore,SilverJubilee Park Ward,2,0,0,0.0,2026-08-19,2026-08-19,0.536
+PAT-733B9DB9C587,Karnataka,veterinary,Animal birth control/neutering of stray dogs,Bangalore,Ullal,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-738DE7C1297D,Karnataka,Electrical,Street Light Not Working,Bangalore,Rajamahal,2,0,1,0.0,2026-08-19,2026-08-20,0.468
+PAT-73B421265FA8,Arunachal Pradesh,Municipal Corporation,Streetlight,Siang,Siang (Synthetic aggregate),2,1,0,50.0,2026-06-29,2026-08-14,0.121
+PAT-7442D463F1C1,Arunachal Pradesh,Municipal Corporation,Streetlight,Tawang,Tawang (Synthetic aggregate),2,2,0,100.0,2026-05-27,2026-08-05,0.309
+PAT-74AC82AF9403,Karnataka,Electrical,Street Light Not Working,Bangalore,Doddabettahalli,2,0,2,0.0,2026-08-19,2026-08-19,0.836
+PAT-74D22FB71A3E,Karnataka,Health Dept,Dengue positive,Bangalore,Kaggadasapura,2,0,1,0.0,2026-08-19,2026-08-20,0.743
+PAT-75123431C0B8,Manipur,Electricity,Electricity,Kangpokpi,Kangpokpi (Synthetic aggregate),2,0,0,0.0,2026-07-14,2026-08-03,0.143
+PAT-7530908298E8,Arunachal Pradesh,Electricity,Electricity,Shi Yomi,Shi Yomi (Synthetic aggregate),2,0,1,0.0,2026-06-28,2026-07-24,1.0
+PAT-7622F57252E1,Karnataka,Solid Waste (Garbage) Related,Garbage dumping in vacant sites,Bangalore,Doddanekkundi,2,0,1,0.0,2026-08-20,2026-08-20,0.625
+PAT-76498B8E5A0B,Karnataka,Electrical,Street Light Not Working,Bangalore,Lakkasandra,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-76537F66CA00,Karnataka,Solid Waste (Garbage) Related,Dead animal(s),Bangalore,Anjanapura,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-76714FC0491F,Kerala,Electricity,Electricity,Alappuzha,Alappuzha (Synthetic aggregate),2,1,2,50.0,2026-06-28,2026-08-16,0.152
+PAT-769013F90CB0,Karnataka,Storm  Water Drain(SWD),Maintenance of SWD,Bangalore,Bellandur,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-770BAB5E9E12,Jammu & Kashmir,Municipal Corporation,Streetlight,Reasi,Reasi (Synthetic aggregate),2,0,0,0.0,2026-06-07,2026-07-24,1.0
+PAT-77EFB94775AA,Kerala,Electricity,Electricity,Ernakulam,Ernakulam (Synthetic aggregate),2,1,1,50.0,2026-06-28,2026-07-01,0.237
+PAT-784EB40FA4FA,Karnataka,Electrical,Street Light Not Working,Bangalore,Someshwara Nagara,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-78925B5037B4,Kerala,Municipal Corporation,Streetlight,Pathanamthitta,Pathanamthitta (Synthetic aggregate),2,0,0,0.0,2026-06-18,2026-06-24,0.285
+PAT-79591242C1ED,Kerala,Water Supply,Water,Kasaragod,Kasaragod (Synthetic aggregate),2,0,0,0.0,2026-07-30,2026-07-31,1.0
+PAT-7B5DEBF8A711,Karnataka,Electrical,Street Light Not Working,Bangalore,Andrahalli,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-7BAED57F955C,Karnataka,Health Dept,Dengue positive,Bangalore,V.V Puram,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-7C32078FB0C5,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Begur,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-7C3CBE3CD945,Meghalaya,Water Supply,Water,East Jaintia Hills,East Jaintia Hills (Synthetic aggregate),2,0,1,0.0,2026-06-09,2026-06-30,0.14
+PAT-7C98024F801A,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,New Thippasandra,2,0,2,0.0,2026-08-21,2026-08-21,0.611
+PAT-7CA11CEAB312,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Viswamanava Kuvempu Ward,2,0,1,0.0,2026-08-19,2026-08-21,0.801
+PAT-7CFEC79D6A4C,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Chickpete,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-7D0823EF4B29,Himachal Pradesh,Public Works,Road,Bilaspur,Bilaspur (Synthetic aggregate),2,0,0,0.0,2026-06-30,2026-07-21,0.31
+PAT-7D8167B8AB1E,Chandigarh,Electricity,Electricity,Chandigarh,Chandigarh (Synthetic aggregate),2,0,1,0.0,2026-06-20,2026-08-12,1.0
+PAT-7D892D2A1F5F,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Benniganahalli,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-7DC6FBB4F341,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Drainage,Daman,Daman (Synthetic aggregate),2,0,0,0.0,2026-06-24,2026-07-01,1.0
+PAT-7DE881DF3EFD,Karnataka,Electrical,Street Light Not Working,Bangalore,Yelahanka Satellite Town,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-7F6B9A0F365F,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Nagashettyhalli,2,0,0,0.0,2026-08-20,2026-08-21,1.0
+PAT-8015F82D2181,Andaman & Nicobar,Municipal Corporation,Streetlight,South Andaman,South Andaman (Synthetic aggregate),2,1,1,50.0,2026-07-10,2026-08-21,1.0
+PAT-807404725140,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Indiranagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-808C07491E68,Kerala,Municipal Corporation,Drainage,Kannur,Kannur (Synthetic aggregate),2,0,1,0.0,2026-06-22,2026-06-29,0.21
+PAT-80D68405EDE2,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Bapuji Nagara,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-81F507E6B617,Himachal Pradesh,Public Works,Road,Lahul & Spiti,Lahul & Spiti (Synthetic aggregate),2,1,1,50.0,2026-07-22,2026-08-02,0.259
+PAT-81FF8915D638,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Banashankari Temple Ward,2,0,2,0.0,2026-08-20,2026-08-21,0.752
+PAT-8295B278FF4A,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,K Narayanapura,2,0,2,0.0,2026-08-20,2026-08-20,0.914
+PAT-82FB16C0557F,Karnataka,Electrical,Street Light Not Working,Bangalore,Bandepalya,2,0,2,0.0,2026-08-19,2026-08-21,0.835
+PAT-8450DA9F9BD9,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Maruthi Seva Nagara,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-84E9355071D5,Karnataka,Road Infrastructure,Road Infrastructure,Bangalore,Kavalbyrasandra,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-85264D0630A6,Arunachal Pradesh,Water Supply,Water,Papum Pare,Papum Pare (Synthetic aggregate),2,0,0,0.0,2026-06-05,2026-07-15,1.0
+PAT-85CE10E39E52,Andhra Pradesh,Water Supply,Water,Prakasam,Prakasam (Synthetic aggregate),2,0,0,0.0,2026-06-01,2026-08-07,1.0
+PAT-868E20201F4C,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Konena Agrahara,2,1,1,50.0,2026-08-20,2026-08-20,0.378
+PAT-868E7F9E8AFA,Arunachal Pradesh,Municipal Corporation,Streetlight,Siang,Siang (Synthetic aggregate),2,0,0,0.0,2026-06-19,2026-06-29,0.183
+PAT-882A209FEE62,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Kasturi Nagar,2,0,1,0.0,2026-08-20,2026-08-21,0.592
+PAT-883DE08E790C,Andhra Pradesh,Municipal Corporation,Drainage,Guntur,Guntur (Synthetic aggregate),2,0,0,0.0,2026-06-20,2026-06-22,0.149
+PAT-88B95CA9C0A7,Kerala,Public Works,Road,Thiruvananthapuram,Thiruvananthapuram (Synthetic aggregate),2,1,0,50.0,2026-06-05,2026-06-12,1.0
+PAT-88E87A4DC86C,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Pulakeshi Nagar,2,0,2,0.0,2026-08-20,2026-08-21,0.797
+PAT-897A330AC513,Andhra Pradesh,Water Supply,Water,Chittoor,Chittoor (Synthetic aggregate),2,0,1,0.0,2026-07-03,2026-08-20,0.167
+PAT-8B511D7BEF88,Himachal Pradesh,Public Works,Road,Hamirpur,Hamirpur (Synthetic aggregate),2,0,1,0.0,2026-06-08,2026-08-16,0.31
+PAT-8C8A7FD01FB0,Karnataka,Road Maintenance(Engg),Road side drains,Bangalore,HSR Layout,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-8E14CD1C0DA8,Kerala,Municipal Corporation,Drainage,Ernakulam,Ernakulam (Synthetic aggregate),2,0,2,0.0,2026-06-15,2026-06-24,0.286
+PAT-8E68B5B73494,Karnataka,Solid Waste (Garbage) Related,Garbage dumping in vacant sites,Bangalore,Agara,2,0,2,0.0,2026-08-19,2026-08-19,1.0
+PAT-8EA2F952CFD2,Andhra Pradesh,Municipal Corporation,Drainage,Prakasam,Prakasam (Synthetic aggregate),2,0,1,0.0,2026-07-17,2026-07-23,1.0
+PAT-8EB5B7193686,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kamakya Layout,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-8F4BCF926E39,Nagaland,Public Works,Road,Zunheboto,Zunheboto (Synthetic aggregate),2,0,0,0.0,2026-07-08,2026-07-18,1.0
+PAT-90114A783447,Kerala,Public Works,Road,Pathanamthitta,Pathanamthitta (Synthetic aggregate),2,1,0,50.0,2026-06-23,2026-08-02,0.288
+PAT-9041EA8AEAD9,Andhra Pradesh,Municipal Corporation,Streetlight,Vizianagaram,Vizianagaram (Synthetic aggregate),2,0,0,0.0,2026-06-06,2026-06-30,1.0
+PAT-9078C523A190,Kerala,Municipal Corporation,Drainage,Thrissur,Thrissur (Synthetic aggregate),2,1,0,50.0,2026-06-22,2026-07-06,0.286
+PAT-9078EDF321B0,Andhra Pradesh,Water Supply,Water,West Godavari,West Godavari (Synthetic aggregate),2,1,2,50.0,2026-05-31,2026-07-05,0.344
+PAT-9102F4FF53EA,Andhra Pradesh,Municipal Corporation,Drainage,Visakhapatnam,Visakhapatnam (Synthetic aggregate),2,1,1,50.0,2026-06-12,2026-08-01,0.324
+PAT-919EB42AD3D8,Mizoram,Water Supply,Water,Mamit,Mamit (Synthetic aggregate),2,0,0,0.0,2026-07-14,2026-07-21,0.159
+PAT-92EEE26C03CE,Arunachal Pradesh,Municipal Corporation,Streetlight,Kra Daadi,Kra Daadi (Synthetic aggregate),2,1,0,50.0,2026-07-30,2026-08-16,0.319
+PAT-931FE072178D,Kerala,Municipal Corporation,Streetlight,Kannur,Kannur (Synthetic aggregate),2,0,2,0.0,2026-07-16,2026-08-05,0.131
+PAT-932156E3F844,Kerala,Electricity,Electricity,Wayanad,Wayanad (Synthetic aggregate),2,1,1,50.0,2026-06-01,2026-08-12,1.0
+PAT-93F9C5566ECD,Karnataka,Solid Waste (Garbage) Related,Dead animal(s),Bangalore,Manorayanapalya,2,0,2,0.0,2026-08-21,2026-08-21,0.727
+PAT-9459C63240B3,Karnataka,Electrical,Street Light Not Working,Bangalore,BTM Layout,2,0,1,0.0,2026-08-20,2026-08-21,0.731
+PAT-966EFC3EC903,Dadra and Nagar Haveli and Daman and Diu,Public Works,Road,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),2,0,1,0.0,2026-05-25,2026-08-05,1.0
+PAT-968A2CFD3C44,Himachal Pradesh,Electricity,Electricity,Sirmaur,Sirmaur (Synthetic aggregate),2,0,0,0.0,2026-06-16,2026-06-28,0.152
+PAT-96D214605205,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Vidyapeetha,2,0,1,0.0,2026-08-20,2026-08-21,0.765
+PAT-9700BC63ECAB,Uttar Pradesh,Water Supply,Water,Hapur,Hapur (Synthetic aggregate),2,0,1,0.0,2026-05-31,2026-07-27,0.14
+PAT-972C76138F5B,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kavalbyrasandra,2,0,2,0.0,2026-08-20,2026-08-20,0.82
+PAT-974DB5269591,Himachal Pradesh,Public Works,Road,Una,Una (Synthetic aggregate),2,1,1,50.0,2026-06-23,2026-07-24,1.0
+PAT-985FB061D574,Tripura,Water Supply,Water,Gomati,Gomati (Synthetic aggregate),2,1,1,50.0,2026-06-15,2026-07-01,0.14
+PAT-987F2BE2F9D8,Arunachal Pradesh,Electricity,Electricity,Shi Yomi,Shi Yomi (Synthetic aggregate),2,0,0,0.0,2026-06-15,2026-07-09,1.0
+PAT-994EFCF72BD0,Karnataka,Advertisement,Flex and banners,Bangalore,Nayanda Halli,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-9A15D647C01A,Puducherry,Municipal Corporation,Streetlight,Karaikal,Karaikal (Synthetic aggregate),2,1,2,50.0,2026-07-18,2026-07-19,1.0
+PAT-9A2794845BFA,Arunachal Pradesh,Public Works,Road,Kurung Kumey,Kurung Kumey (Synthetic aggregate),2,0,1,0.0,2026-05-27,2026-06-21,1.0
+PAT-9A3D22C88461,Andhra Pradesh,Public Works,Road,East Godavari,East Godavari (Synthetic aggregate),2,1,1,50.0,2026-05-30,2026-06-18,1.0
+PAT-9A8AE8AD31DC,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Rajarajeshwari Nagara,2,0,2,0.0,2026-08-20,2026-08-20,0.756
+PAT-9AAFB1B42AA7,Karnataka,Electrical,Street Light Not Working,Bangalore,Gayathri Nagar,2,0,2,0.0,2026-08-19,2026-08-20,0.811
+PAT-9B0D4700564C,Chandigarh,Municipal Corporation,Streetlight,Chandigarh,Chandigarh (Synthetic aggregate),2,1,0,50.0,2026-07-29,2026-08-07,1.0
+PAT-9B6FB3419D4A,Puducherry,Electricity,Electricity,Karaikal,Karaikal (Synthetic aggregate),2,0,2,0.0,2026-06-13,2026-06-27,1.0
+PAT-9BC97B4DC11F,Tripura,Electricity,Electricity,North Tripura,North Tripura (Synthetic aggregate),2,2,1,100.0,2026-07-23,2026-07-30,0.293
+PAT-9C1F45A91379,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Tilak Nagara,2,0,0,0.0,2026-08-20,2026-08-20,0.752
+PAT-9C87EAFD52BC,Karnataka,Road Maintenance(Engg),water stagnation,Bangalore,Ejipura,2,0,0,0.0,2026-08-19,2026-08-20,1.0
+PAT-9CE3483AA0E4,Mizoram,Electricity,Electricity,Khawzawl,Khawzawl (Synthetic aggregate),2,0,0,0.0,2026-05-30,2026-07-27,0.143
+PAT-9DA9B82B2E62,Arunachal Pradesh,Electricity,Electricity,Namsai,Namsai (Synthetic aggregate),2,1,0,50.0,2026-06-11,2026-07-12,0.183
+PAT-9E34A16F4EEB,Himachal Pradesh,Municipal Corporation,Drainage,Kinnaur,Kinnaur (Synthetic aggregate),2,0,1,0.0,2026-06-27,2026-08-12,0.324
+PAT-9E380D02EC13,Puducherry,Municipal Corporation,Streetlight,Mahe,Mahe (Synthetic aggregate),2,0,0,0.0,2026-06-05,2026-08-18,1.0
+PAT-9E522F5A1990,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Uttarahalli,2,0,0,0.0,2026-08-20,2026-08-20,0.737
+PAT-9EF60DDDDA1B,Jammu & Kashmir,Electricity,Electricity,Udhampur,Udhampur (Synthetic aggregate),2,0,1,0.0,2026-05-26,2026-06-29,1.0
+PAT-A1213F7B6394,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kuvempu Nagar,2,0,2,0.0,2026-08-21,2026-08-21,0.834
+PAT-A157D166F48B,Karnataka,Electrical,Street Light Not Working,Bangalore,Konena Agrahara,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-A2E665C993F5,Karnataka,Road Maintenance(Engg),Debris Removal / Construction Material,Bangalore,N.S Palya,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-A30A974F82A3,Himachal Pradesh,Electricity,Electricity,Kinnaur,Kinnaur (Synthetic aggregate),2,0,0,0.0,2026-06-14,2026-06-25,1.0
+PAT-A34B05528EBF,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Hoysala Nagar,2,0,0,0.0,2026-08-21,2026-08-21,0.921
+PAT-A3EC76F40774,Karnataka,Electrical,Street Light Not Working,Bangalore,Channasandra,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-A42C1066428D,Andhra Pradesh,Municipal Corporation,Streetlight,Anantapur,Anantapur (Synthetic aggregate),2,0,1,0.0,2026-08-16,2026-08-18,1.0
+PAT-A4557EEA0BA7,Odisha,Municipal Corporation,Streetlight,Koraput,Koraput (Synthetic aggregate),2,0,1,0.0,2026-06-21,2026-07-21,0.123
+PAT-A6CED23973A8,Sikkim,Municipal Corporation,Streetlight,North District,North District (Synthetic aggregate),2,0,1,0.0,2026-06-12,2026-07-31,0.124
+PAT-A7BE0829717F,Arunachal Pradesh,Municipal Corporation,Streetlight,Longding,Longding (Synthetic aggregate),2,0,0,0.0,2026-07-17,2026-07-26,0.184
+PAT-A7C524911E3D,Kerala,Water Supply,Water,Idukki,Idukki (Synthetic aggregate),2,1,1,50.0,2026-06-20,2026-07-09,0.126
+PAT-A80CC5B8508D,Karnataka,Storm  Water Drain(SWD),Sewerage water left in SWD,Bangalore,Kempegowda Ward,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-A8A3D5F6D7ED,Karnataka,Electrical,Street Light Not Working,Bangalore,Belathur,2,0,2,0.0,2026-08-20,2026-08-21,0.805
+PAT-A8AA16DB16BB,Karnataka,Health Dept,Dengue positive,Bangalore,Mallathahalli,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-A8B3C58C4266,Karnataka,Solid Waste (Garbage) Related,Dead animal(s),Bangalore,Doddabommasandra,2,0,2,0.0,2026-08-20,2026-08-20,0.568
+PAT-A9B6C58A7807,Tripura,Water Supply,Water,Unokoti,Unokoti (Synthetic aggregate),2,0,2,0.0,2026-07-19,2026-07-22,0.14
+PAT-ABB083814179,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Sagayapuram,2,0,2,0.0,2026-08-20,2026-08-21,0.755
+PAT-AC5DC8055281,Arunachal Pradesh,Public Works,Road,West Siang,West Siang (Synthetic aggregate),2,0,1,0.0,2026-07-14,2026-07-24,0.34
+PAT-ACB4FC2CEC72,Karnataka,Solid Waste (Garbage) Related,Garbage dumping in vacant sites,Bangalore,Begur,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-ADABD5444813,Odisha,Municipal Corporation,Streetlight,Gajapati,Gajapati (Synthetic aggregate),2,1,0,50.0,2026-06-09,2026-07-25,1.0
+PAT-AE17FBE856AA,Karnataka,Electrical,Street Light Not Working,Bangalore,Kodigehalli,2,0,0,0.0,2026-08-20,2026-08-20,1.0
+PAT-AE2343C41608,Jammu & Kashmir,Public Works,Road,Jammu,Jammu (Synthetic aggregate),2,0,1,0.0,2026-07-15,2026-07-27,1.0
+PAT-AE57E3E96175,Himachal Pradesh,Water Supply,Water,Chamba,Chamba (Synthetic aggregate),2,1,1,50.0,2026-07-06,2026-07-29,0.197
+PAT-AF5162045154,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Dr. Vishnuvardhan Ward,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-B052FCE1C738,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Sadashiva Nagara,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-B0984EFC9268,Karnataka,Solid Waste (Garbage) Related,Dead animal(s),Bangalore,Garvebavi Palya,2,0,2,0.0,2026-08-21,2026-08-21,0.856
+PAT-B2904D0567BF,Karnataka,Town Planning,Noise during Building Construction,Bangalore,Yelachenahalli,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-B2D303E65AF5,Karnataka,Electrical,Street Light Not Working,Bangalore,Kaval Byrasandra,2,0,0,0.0,2026-08-19,2026-08-19,1.0
+PAT-B2FEB5DF5AB6,Odisha,Municipal Corporation,Drainage,Kandhamal,Kandhamal (Synthetic aggregate),2,1,1,50.0,2026-05-24,2026-07-12,1.0
+PAT-B34E4B613574,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Vishwanatha Nagenahalli,2,0,1,0.0,2026-08-20,2026-08-21,0.782
+PAT-B39A43D2ED73,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Sampigehalli,2,0,2,0.0,2026-08-21,2026-08-21,0.78
+PAT-B3D22BDE97CF,Kerala,Water Supply,Water,Palakkad,Palakkad (Synthetic aggregate),2,1,2,50.0,2026-08-02,2026-08-11,0.126
+PAT-B4138960D198,Andhra Pradesh,Public Works,Road,Kurnool,Kurnool (Synthetic aggregate),2,0,2,0.0,2026-06-20,2026-07-04,0.288
+PAT-B5DE4B10D969,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Vrushabhavati Nagar,2,0,0,0.0,2026-08-20,2026-08-21,1.0
+PAT-B5EECF4F77E4,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Vasanthapura,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-B6F3A30176F6,Arunachal Pradesh,Municipal Corporation,Streetlight,Tawang,Tawang (Synthetic aggregate),2,1,0,50.0,2026-06-18,2026-07-19,1.0
+PAT-B709F5AEC34D,Karnataka,Electrical,Street Light Not Working,Bangalore,Chokkasandra,2,0,2,0.0,2026-08-20,2026-08-21,0.836
+PAT-B77A8FBC200C,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Beguru,2,0,2,0.0,2026-08-20,2026-08-21,0.783
+PAT-B831FB338A3A,Himachal Pradesh,Water Supply,Water,Solan,Solan (Synthetic aggregate),2,0,0,0.0,2026-06-14,2026-08-16,1.0
+PAT-B85DEDFDA65C,Karnataka,Health Dept,Unhygienic premises in Hotel etc,Bangalore,Kacharakanahalli,2,0,2,0.0,2026-08-20,2026-08-20,0.794
+PAT-B85F4A638BE9,Ladakh,Public Works,Road,Leh(Ladakh),Leh(Ladakh) (Synthetic aggregate),2,0,1,0.0,2026-06-01,2026-08-15,1.0
+PAT-B8C6777E9F2F,Andaman & Nicobar,Electricity,Electricity,Nicobars,Nicobars (Synthetic aggregate),2,1,0,50.0,2026-06-24,2026-07-23,1.0
+PAT-B90DCA2A15BE,Odisha,Municipal Corporation,Drainage,Rayagada,Rayagada (Synthetic aggregate),2,1,1,50.0,2026-06-11,2026-07-16,1.0
+PAT-B98BA00D7E0F,Andaman & Nicobar,Municipal Corporation,Drainage,South Andaman,South Andaman (Synthetic aggregate),2,0,2,0.0,2026-06-15,2026-07-05,1.0
+PAT-BAF471131E2B,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Drainage,Diu,Diu (Synthetic aggregate),2,2,1,100.0,2026-05-27,2026-07-15,0.136
+PAT-BB0DC263503F,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Jayachamarajendra Nagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-BB186CCD7928,Tripura,Public Works,Road,West Tripura,West Tripura (Synthetic aggregate),2,1,1,50.0,2026-07-05,2026-07-21,1.0
+PAT-BBA1A96CB3EF,Tripura,Municipal Corporation,Streetlight,Gomati,Gomati (Synthetic aggregate),2,2,1,100.0,2026-06-21,2026-08-04,0.124
+PAT-BCB71A4D0B30,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Kalyan Nagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-BD69EB3B6E5F,Sikkim,Public Works,Road,North District,North District (Synthetic aggregate),2,0,0,0.0,2026-06-30,2026-07-26,1.0
+PAT-BD851B54CC58,Arunachal Pradesh,Municipal Corporation,Drainage,Lower Dibang Valley,Lower Dibang Valley (Synthetic aggregate),2,0,1,0.0,2026-07-02,2026-07-25,0.287
+PAT-BDAE5C978AA7,Tripura,Public Works,Road,South Tripura,South Tripura (Synthetic aggregate),2,0,1,0.0,2026-07-01,2026-07-10,0.191
+PAT-BE3B21590B0C,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Kottegepalya,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-BE47861505D5,Karnataka,Road Maintenance(Engg),Debris Removal / Construction Material,Bangalore,Dr Rajkumar Ward,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-BF16D4350DF2,Tripura,Municipal Corporation,Drainage,Gomati,Gomati (Synthetic aggregate),2,0,0,0.0,2026-05-26,2026-06-23,0.149
+PAT-C06767C9B836,Karnataka,Electrical,Street Light Not Working,Bangalore,Shakambari Nagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-C235568CB354,Karnataka,Solid Waste (Garbage) Related,Dead animal(s),Bangalore,Manjunath Nagara,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-C29D2BC8A575,Karnataka,veterinary,Animal birth control/neutering of stray dogs,Bangalore,Kasavanahalli,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-C2A40A46B47E,Karnataka,Solid Waste (Garbage) Related,Garbage dumping in vacant sites,Bangalore,Rajarajeshwari Nagar,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-C2F7C62E1082,Karnataka,Road Maintenance(Engg),water stagnation,Bangalore,Bangarappa Nagara,2,0,2,0.0,2026-08-20,2026-08-21,0.815
+PAT-C37BBE127B79,Karnataka,Electrical,Street Light Not Working,Bangalore,HBR Layout,2,0,2,0.0,2026-08-21,2026-08-21,0.8
+PAT-C534D6D7D1F0,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Venkat Reddy Nagara,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-C69163CA859E,Andhra Pradesh,Public Works,Road,West Godavari,West Godavari (Synthetic aggregate),2,0,2,0.0,2026-05-29,2026-07-14,0.259
+PAT-C6ED079A8D09,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Dharmaraya Swamy Temple Ward,2,0,2,0.0,2026-08-20,2026-08-20,0.821
+PAT-C7E4902A86B6,Tripura,Municipal Corporation,Drainage,South Tripura,South Tripura (Synthetic aggregate),2,0,0,0.0,2026-06-17,2026-07-21,0.261
+PAT-C80BFAB7359E,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Konena Agrahara,2,0,2,0.0,2026-08-21,2026-08-21,0.663
+PAT-C9C9EE4489F0,Himachal Pradesh,Municipal Corporation,Streetlight,Kinnaur,Kinnaur (Synthetic aggregate),2,0,1,0.0,2026-06-20,2026-06-22,0.168
+PAT-CC50882EDB98,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Sunkenahalli,2,0,0,0.0,2026-08-20,2026-08-20,0.785
+PAT-CCA53BBE503C,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Naganathapura,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-CD459A7A82EA,Karnataka,veterinary,Anti Rabies Vaccination of stray dogs,Bangalore,Viswamanava Kuvempu Ward,2,0,2,0.0,2026-08-19,2026-08-19,0.747
+PAT-CD864A1C7F4C,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Attigupe,2,0,1,0.0,2026-08-20,2026-08-20,0.821
+PAT-CF0A76EF26D0,Andhra Pradesh,Electricity,Electricity,Kadapa(YSR),Kadapa(YSR) (Synthetic aggregate),2,1,1,50.0,2026-06-21,2026-06-23,0.152
+PAT-CF99A47E4377,Arunachal Pradesh,Municipal Corporation,Drainage,Changlang,Changlang (Synthetic aggregate),2,0,0,0.0,2026-07-13,2026-07-15,0.279
+PAT-D0451EBAA3EA,Andhra Pradesh,Water Supply,Water,Anantapur,Anantapur (Synthetic aggregate),2,0,2,0.0,2026-06-03,2026-06-29,1.0
+PAT-D0BFA112701A,Odisha,Water Supply,Water,Baudh,Baudh (Synthetic aggregate),2,0,1,0.0,2026-08-11,2026-08-15,0.128
+PAT-D1255B675FED,Kerala,Water Supply,Water,Kannur,Kannur (Synthetic aggregate),2,2,0,100.0,2026-07-04,2026-07-23,0.14
+PAT-D1B7658A93A3,Karnataka,Forest,Removal of dead/fallen trees,Bangalore,Nagarbhavi,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-D2F96DD2DF81,Karnataka,Road Maintenance(Engg),Footpath,Bangalore,Kempapura,2,0,1,0.0,2026-08-21,2026-08-21,0.573
+PAT-D33D91BBA535,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Subedarpalya,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-D46CA45AE048,Karnataka,Electrical,Street Light Not Working,Bangalore,Doddakammanahalli,2,0,2,0.0,2026-08-21,2026-08-21,0.835
+PAT-D4BADDE97026,Karnataka,Electrical,Street Light Not Working,Bangalore,Aerocity,2,0,2,0.0,2026-08-20,2026-08-21,0.835
+PAT-D4D5F22375D1,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Talagattapura,2,0,2,0.0,2026-08-20,2026-08-21,0.775
+PAT-D4ED4E59AFB6,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Kumaraswamy Layout,2,0,2,0.0,2026-08-20,2026-08-20,0.802
+PAT-D55158DE8E3B,Mizoram,Water Supply,Water,Hnahthial,Hnahthial (Synthetic aggregate),2,0,1,0.0,2026-06-30,2026-07-23,0.124
+PAT-D5F0350803EB,Karnataka,Health Dept,Dengue positive,Bangalore,Gunjur,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-D6AEC400CF5D,Puducherry,Municipal Corporation,Streetlight,Puducherry,Puducherry (Synthetic aggregate),2,1,0,50.0,2026-07-24,2026-08-07,1.0
+PAT-D6FF4599542D,Andhra Pradesh,Electricity,Electricity,Yanam,Yanam (Synthetic aggregate),2,0,0,0.0,2026-07-03,2026-08-02,0.293
+PAT-D70178F842E2,Uttar Pradesh,Water Supply,Water,Balrampur,Balrampur (Synthetic aggregate),2,0,0,0.0,2026-06-11,2026-08-19,0.14
+PAT-D7549247BF4C,Karnataka,Revenue Department,"Khata Services (Registration, Transfer, Bifurcation and Amalgamation)",Bangalore,Horamavu,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-D75833C20622,Himachal Pradesh,Public Works,Road,Solan,Solan (Synthetic aggregate),2,0,0,0.0,2026-06-23,2026-08-16,0.246
+PAT-D7D2583A765E,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Vignana Nagar,2,0,2,0.0,2026-08-20,2026-08-21,0.584
+PAT-D89CE4A3C9D0,Karnataka,Road Infrastructure,Road Infrastructure,Bangalore,Jakkur,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-D9CB1CA8320A,Dadra and Nagar Haveli and Daman and Diu,Public Works,Road,Diu,Diu (Synthetic aggregate),2,2,0,100.0,2026-08-05,2026-08-16,1.0
+PAT-D9DDB6D3E545,Arunachal Pradesh,Municipal Corporation,Drainage,Leparada,Leparada (Synthetic aggregate),2,0,1,0.0,2026-06-15,2026-07-17,0.284
+PAT-DA3A612D68FE,Karnataka,Electrical,Street Light Not Working,Bangalore,Jayanagar East,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-DAACD4A24A71,Sikkim,Municipal Corporation,Streetlight,West District,West District (Synthetic aggregate),2,0,0,0.0,2026-07-15,2026-08-17,1.0
+PAT-DB50B537D8AE,Karnataka,Electrical,Street Light Not Working,Bangalore,HMT Ward,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-DB5782186BDB,Lakshadweep,Municipal Corporation,Streetlight,Lakshadweep,Lakshadweep (Synthetic aggregate),2,1,1,50.0,2026-07-25,2026-07-31,1.0
+PAT-DB9A05458552,Odisha,Public Works,Road,Bargarh,Bargarh (Synthetic aggregate),2,1,2,50.0,2026-06-08,2026-07-16,1.0
+PAT-DC317840FDEA,Karnataka,Electrical,Street Light Not Working,Bangalore,Nyayanga Badavane,2,0,2,0.0,2026-08-19,2026-08-21,1.0
+PAT-DC856AA3EF19,Karnataka,Electrical,Street Light Not Working,Bangalore,N.R Colony,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-DEAAB787E5E6,Andhra Pradesh,Municipal Corporation,Drainage,Yanam,Yanam (Synthetic aggregate),2,0,0,0.0,2026-06-24,2026-06-24,0.255
+PAT-E3F87753AF99,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Shanthinagar,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-E3FB7BD2634C,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Gunjur,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-E589DED87E89,Delhi,Water Supply,Water,South East,South East (Synthetic aggregate),2,0,2,0.0,2026-07-15,2026-07-19,0.122
+PAT-E61B1D37D30B,Manipur,Water Supply,Water,Thoubal,Thoubal (Synthetic aggregate),2,0,0,0.0,2026-06-02,2026-07-30,0.122
+PAT-E640A14A091E,Karnataka,Road Maintenance(Engg),Road side drains,Bangalore,Bhattarahalli,2,0,2,0.0,2026-08-19,2026-08-20,0.861
+PAT-E66583F30772,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Sarakki,2,0,1,0.0,2026-08-19,2026-08-20,0.704
+PAT-E6DBBEF4ECF2,Karnataka,Road Infrastructure,Road Infrastructure,Bangalore,H.M.T,2,0,2,0.0,2026-08-19,2026-08-20,1.0
+PAT-E6FDEE22BABF,Karnataka,Road Maintenance(Engg),Road cutting,Bangalore,Pulakeshi Nagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-E7A0D6433FF1,Karnataka,Health Dept,Increase in mosquito density,Bangalore,HSR Layout,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-E7A55EE01E05,Karnataka,Electrical,Street Light Not Working,Bangalore,Hoodi,2,0,2,0.0,2026-08-20,2026-08-20,0.801
+PAT-E85FA31149A1,Kerala,Water Supply,Water,Pathanamthitta,Pathanamthitta (Synthetic aggregate),2,0,1,0.0,2026-06-05,2026-07-13,0.253
+PAT-E94213B3DE61,Arunachal Pradesh,Municipal Corporation,Drainage,Anjaw,Anjaw (Synthetic aggregate),2,0,0,0.0,2026-05-30,2026-06-07,1.0
+PAT-E99D02E4F52A,Kerala,Municipal Corporation,Streetlight,Kasaragod,Kasaragod (Synthetic aggregate),2,0,1,0.0,2026-07-06,2026-08-06,1.0
+PAT-E9AE30929C00,Karnataka,Electrical,Street Light Not Working,Bangalore,Dr Rajkumar Ward,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-E9E8E37F604B,Arunachal Pradesh,Electricity,Electricity,Upper Siang,Upper Siang (Synthetic aggregate),2,0,1,0.0,2026-05-31,2026-06-09,0.323
+PAT-E9F96897BC17,Dadra and Nagar Haveli and Daman and Diu,Municipal Corporation,Streetlight,Dadra & Nagar Haveli,Dadra & Nagar Haveli (Synthetic aggregate),2,1,1,50.0,2026-07-05,2026-07-19,0.121
+PAT-EA36AD17F1CB,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,Horamavu,2,0,2,0.0,2026-08-19,2026-08-19,1.0
+PAT-EA90B95A5B14,Karnataka,veterinary,Stray dog related complaints,Bangalore,Giri Nagar,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-EAB5BCBFFD1F,Karnataka,Road Maintenance(Engg),Road,Bangalore,Garvebavi Palya,2,0,2,0.0,2026-08-20,2026-08-21,1.0
+PAT-EC758AA073C6,Karnataka,Health Dept,Dengue positive,Bangalore,Kundalahalli,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-EDA1C8EA6254,Karnataka,Electrical,Street Light Not Working,Bangalore,Abbigere,2,0,2,0.0,2026-08-19,2026-08-21,0.835
+PAT-EDCA59034751,Karnataka,Road Maintenance(Engg),water stagnation,Bangalore,Varthur,2,0,2,0.0,2026-08-20,2026-08-21,0.836
+PAT-EDD2FBC87512,Arunachal Pradesh,Electricity,Electricity,Upper Siang,Upper Siang (Synthetic aggregate),2,1,1,50.0,2026-06-23,2026-08-18,0.127
+PAT-EDE7A6257A1A,Tripura,Municipal Corporation,Streetlight,West Tripura,West Tripura (Synthetic aggregate),2,0,0,0.0,2026-06-07,2026-08-18,0.131
+PAT-F03999BF4E98,Karnataka,Road Maintenance(Engg),Road,Bangalore,Newthippasandra,2,2,2,100.0,2026-08-20,2026-08-20,0.739
+PAT-F12C601A93D9,Karnataka,Solid Waste (Garbage) Related,Garbage vehicle not arrived,Bangalore,G.M Palya,2,0,0,0.0,2026-08-20,2026-08-21,1.0
+PAT-F2A53838CC2E,Arunachal Pradesh,Electricity,Electricity,West Kameng,West Kameng (Synthetic aggregate),2,0,0,0.0,2026-07-03,2026-08-14,0.316
+PAT-F2D16ADD1B09,Arunachal Pradesh,Municipal Corporation,Streetlight,Lower Siang,Lower Siang (Synthetic aggregate),2,0,1,0.0,2026-06-03,2026-07-07,0.184
+PAT-F3442024FB86,Jammu & Kashmir,Municipal Corporation,Drainage,Doda,Doda (Synthetic aggregate),2,0,1,0.0,2026-06-05,2026-08-18,1.0
+PAT-F48FAEC70635,Himachal Pradesh,Electricity,Electricity,Bilaspur,Bilaspur (Synthetic aggregate),2,2,2,100.0,2026-06-15,2026-08-08,0.168
+PAT-F594C26D3D22,Karnataka,Road Maintenance(Engg),Debris Removal / Construction Material,Bangalore,Gunjur,2,0,2,0.0,2026-08-19,2026-08-20,0.585
+PAT-F7118CFF1330,Karnataka,Revenue Department,"Khata Services (Registration, Transfer, Bifurcation and Amalgamation)",Bangalore,Hoodi,2,0,2,0.0,2026-08-20,2026-08-20,1.0
+PAT-F76DD3932E1A,Karnataka,Road Maintenance(Engg),footpath encroachment,Bangalore,Aerocity,2,0,2,0.0,2026-08-19,2026-08-21,0.835
+PAT-F7B3B96A2E75,Karnataka,Electrical,Street Light Not Working,Bangalore,S.M Krishna Ward,2,0,1,0.0,2026-08-19,2026-08-21,0.659
+PAT-F829558056BB,Himachal Pradesh,Municipal Corporation,Streetlight,Chamba,Chamba (Synthetic aggregate),2,0,2,0.0,2026-05-30,2026-07-11,0.285
+PAT-F9219A7E2E78,Andaman & Nicobar,Municipal Corporation,Streetlight,Nicobars,Nicobars (Synthetic aggregate),2,0,1,0.0,2026-07-24,2026-08-12,1.0
+PAT-F98043674DBD,Karnataka,Forest,obstructions Branches / Trees.,Bangalore,Viswamanava Kuvempu Ward,2,0,2,0.0,2026-08-21,2026-08-21,1.0
+PAT-FB0B21B108EC,Karnataka,Solid Waste (Garbage) Related,Garbage dump,Bangalore,Bharath Aikya Ward,2,0,0,0.0,2026-08-20,2026-08-21,0.764
+PAT-FB613E8DEEAD,Karnataka,Electrical,Street Light Not Working,Bangalore,Kadugodi,2,0,1,0.0,2026-08-19,2026-08-21,0.719
+PAT-FC51C2E3D9A7,Karnataka,Road Maintenance(Engg),Road,Bangalore,Singasandra,2,0,2,0.0,2026-08-20,2026-08-20,0.771
+PAT-FD0CB5D7048A,Karnataka,Solid Waste (Garbage) Related,Complaint against SW collector/ SWM official for violation of SWM Rules,Bangalore,Bilekahalli,2,0,2,0.0,2026-08-20,2026-08-21,0.848
+PAT-FDCF0C6B6F37,Himachal Pradesh,Public Works,Road,Shimla,Shimla (Synthetic aggregate),2,0,1,0.0,2026-08-07,2026-08-09,1.0
+PAT-FFD79E274A2C,Andhra Pradesh,Electricity,Electricity,Guntur,Guntur (Synthetic aggregate),2,0,0,0.0,2026-05-26,2026-06-02,0.139
