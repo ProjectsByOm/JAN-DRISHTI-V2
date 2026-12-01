@@ -10,8 +10,8 @@ This directory includes district and state boundary data used by the JAN-DRISHTI
 - Administrative units: 735 district features in the downloaded simplified GeoJSON
 - The source includes one `DATA NOT AVAILABLE` placeholder for Ladakh; the demo complaint generator excludes that placeholder and covers the 734 named state/district entries.
 - License recorded in source metadata: Open Data Commons Open Database License 1.0 (ODbL 1.0)
-- Original simplified file: `india_districts.geojson`
-- Derived files: `india_districts_map.geojson`, `india_district_lookup.csv`
+- Original simplified file (not bundled in git to keep repository under 10 MB): `india_districts.geojson` (downloadable from geoBoundaries link above)
+- Derived files bundled in repo: `india_districts_map.geojson` (simplified for compact rendering), `india_district_lookup.csv`
 
 ## State boundaries
 
@@ -20,7 +20,7 @@ This directory includes district and state boundary data used by the JAN-DRISHTI
 - Boundary vintage: 2011; source data last updated 11 November 2024
 - Administrative units: 36 states and union territories
 - License recorded in source metadata: Creative Commons Attribution 2.5 India (CC BY 2.5 IN)
-- Original simplified file: `india_states.geojson`
+- Original simplified file (not bundled in git to keep repository under 10 MB): `india_states.geojson` (downloadable from geoBoundaries link above)
 
 ## Derived point method
 

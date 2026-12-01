@@ -1,8 +1,29 @@
 # JAN-DRISHTI V2
 
-JAN-DRISHTI is a hackathon prototype for identifying recurring public-service complaint signals and turning them into officer-reviewed preventive actions. The demo shows the workflow from complaint records, through pattern detection and map/trend review, to an intervention record and follow-up outcome.
+**Chosen Vertical:** **P1 — Grievance Root-Cause Intelligence and Repeat-Complaint Prevention** (Public Service Management Department, CM Helpline 181, and line departments).
 
-**The bundled complaints and labels are synthetic.** The demo generator covers all 36 states and union territories and all 734 named district entries in the local geography catalog, with two synthetic complaints per district. It excludes one `DATA NOT AVAILABLE` placeholder row from the 735-feature boundary source. These records demonstrate the interface and evaluation flow; they do not establish performance on real CM Helpline data. Patterns are investigative leads, AI causes are hypotheses, and the attention index is only a sorting aid.
+JAN-DRISHTI V2 is an AI-assisted grievance intelligence platform built to reduce **repeat complaints**, not merely speed up ticket routing. It moves from isolated complaint tickets to recurring root-cause clusters, resolution-quality signals, service-standard (SLA) flags, emerging hotspot alerts, and a closed-loop officer intervention tracker.
+
+## Approach and Logic
+
+1. **Normalization & Editable Taxonomy (`src/preprocessing.py`, `src/taxonomy.py`):** Standardizes complaint descriptions, timestamps, and open/reopened flags while mapping department/category/language aliases from `data/taxonomy_mapping.csv` (retaining original values in `*_source` columns).
+2. **Context-Bounded Clustering (`src/pattern_detector.py`):** Groups records by `(state, department, category, district, locality)`, bridges common Hindi service terms to English, computes combined word (`1–2` n-gram) and character (`1–4` n-gram) TF-IDF cosine similarity, and merges pairs above `0.12` via Union-Find into deterministic `PAT-*` clusters.
+3. **Priority & Service Standards (`src/dashboard_utils.py`, `src/service_standards.py`):** Ranks clusters using a transparent weighted attention index (`40%` volume, `30%` reopened rate, `20%` open share, `10%` recency) and compares cluster duration against configurable reference SLAs in `data/service_standards.csv`.
+4. **30-Day Emerging Trend Alerts (`src/trend_alerts.py`):** Compares the latest 30-day window against the prior 30-day baseline to flag new groups (`>= 2` recent complaints) or growing groups (`>= 1.5x` increase) along with detection span days.
+5. **Responsible Generative AI & Consented Voice Intake (`src/ai_engine.py`):** Screens emails, phone numbers, 8+ digit IDs, URLs, and exact locations before calling Google Gemini (`gemini-3.5-flash-lite`) for root-cause hypotheses or consented speech-to-text transcription. Every AI output is logged in a persistent SQLite audit trail (`ai_audit_log`).
+6. **Closed-Loop Accountability & Evaluation (`src/intervention_tracker.py`, `src/evaluation.py`):** Officers accept, edit, or reject AI hypotheses, assign owners/due dates, record closure status and follow-up repeat counts, and evaluate clustering F1 by language pair.
+
+## How the Solution Works
+
+- **Automated CSV Pipeline (`src/pipeline.py` or Sidebar Uploader):** Provide a raw complaint CSV (requiring a `description` column) via **Upload & automate CSV** in the dashboard sidebar or `python -m src.pipeline <csv> --launch`. Preprocessing, taxonomy mapping, pattern detection, and dashboard refresh execute end-to-end automatically.
+- **Data Bundled:** The active dataset combines **2,500 de-identified public civic complaints** from the BBMP Sahaaya 2.0 open dataset (Karnataka) with **3,500 synthetic records** (100 per state/UT across the remaining 35 states/UTs) so all 36 states/UTs are demonstrable on the India Complaint Map.
+
+## Assumptions Made
+
+- **De-identified Intake:** Citizen PII (names, phone numbers, exact house addresses) is excluded before CSV ingestion; regex screening and SQLite checks act as secondary safeguards, not formal legal anonymization.
+- **District-Level Geography:** Complaints are aggregated to approximate ADM2 district centroids (`data/india_district_lookup.csv`, `data/india_districts_map.geojson`); household coordinates are never invented.
+- **Decision Support Only:** Patterns are statistical leads, reference SLAs in `data/service_standards.csv` are configurable placeholders, and AI root-cause outputs are explicitly unverified hypotheses requiring officer review—no automated adverse action is taken against complainants or officers.
+- **Hybrid Demo Data & Persistence:** Bundled non-Karnataka records and synthetic `issue_group` labels are for demonstration only; real pilots require authorized departmental data and managed encrypted storage in place of local SQLite.
 
 ## What the project does
 
@@ -31,6 +52,7 @@ JAN-DRISHTI-V2/
 │   ├── trend_alerts.py             Recent-versus-baseline review signals
 │   ├── evaluation.py               Labeled-pair metrics and synthetic demo pairs
 │   ├── dashboard_utils.py          Filtering, aggregation, and attention index
+│   ├── service_standards.py        Configurable category/department reference SLAs
 │   ├── geography.py, map_view.py   District matching and map rendering
 │   ├── ai_engine.py                Optional Gemini analysis and screening
 │   ├── intervention_tracker.py     SQLite officer decision/follow-up records

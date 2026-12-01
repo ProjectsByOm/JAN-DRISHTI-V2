@@ -87,7 +87,7 @@ def _map_fill_color(value: int, maximum: int) -> str:
     return stops[-1][1]
 
 
-def _district_shapes(map_geojson: dict, map_values: pd.DataFrame, maximum: int, stride: int = 3) -> list[dict]:
+def _district_shapes(map_geojson: dict, map_values: pd.DataFrame, maximum: int, stride: int = 1) -> list[dict]:
     """Draw district geometry as cartesian SVG paths for consistent rendering."""
     values = map_values.set_index("district_key")["value"].to_dict()
     district_shapes = []

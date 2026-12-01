@@ -10,6 +10,7 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+from typing import Any, Iterator
 
 import pandas as pd
 
@@ -32,7 +33,8 @@ def normalize_admin_name(value: object) -> str:
     return re.sub(r"[^a-z0-9]+", " ", value).strip()
 
 
-def _iter_polygons(geometry: dict):
+def _iter_polygons(geometry: dict[str, Any]) -> Iterator[list[Any]]:
+    """Yield polygon coordinate rings from a Polygon or MultiPolygon GeoJSON geometry."""
     geometry_type = geometry.get("type")
     coordinates = geometry.get("coordinates", [])
     if geometry_type == "Polygon":
@@ -41,7 +43,8 @@ def _iter_polygons(geometry: dict):
         yield from coordinates
 
 
-def _ring_centroid(ring):
+def _ring_centroid(ring: list[list[float]]) -> tuple[float, tuple[float, float]]:
+    """Compute signed area and centroid for a closed coordinate ring."""
     twice_area = 0.0
     cx = 0.0
     cy = 0.0
@@ -61,7 +64,8 @@ def _ring_centroid(ring):
     return abs(twice_area) / 2, (cx / (3 * twice_area), cy / (3 * twice_area))
 
 
-def _polygon_centroid(polygon):
+def _polygon_centroid(polygon: list[list[list[float]]]) -> tuple[float, tuple[float, float]]:
+    """Compute net area and centroid for a polygon with optional interior holes."""
     if not polygon:
         return 0.0, (0.0, 0.0)
     outer_area, outer_center = _ring_centroid(polygon[0])
@@ -78,7 +82,8 @@ def _polygon_centroid(polygon):
     return area, (weighted_x / area, weighted_y / area)
 
 
-def _geometry_centroid(geometry: dict):
+def _geometry_centroid(geometry: dict[str, Any]) -> tuple[tuple[float, float], list[Any] | None]:
+    """Compute area-weighted centroid and return the largest component polygon."""
     total_area = 0.0
     weighted_lon = 0.0
     weighted_lat = 0.0
@@ -97,7 +102,8 @@ def _geometry_centroid(geometry: dict):
     return (0.0, 0.0), largest_polygon
 
 
-def _point_in_ring(point, ring) -> bool:
+def _point_in_ring(point: tuple[float, float], ring: list[list[float]]) -> bool:
+    """Return True if a point falls inside or on the boundary of a coordinate ring."""
     x, y = point
     inside = False
     if len(ring) < 3:
@@ -115,17 +121,20 @@ def _point_in_ring(point, ring) -> bool:
     return inside
 
 
-def _point_in_polygon(point, polygon) -> bool:
+def _point_in_polygon(point: tuple[float, float], polygon: list[list[list[float]]]) -> bool:
+    """Return True if a point is inside the outer ring and outside any holes."""
     if not polygon or not _point_in_ring(point, polygon[0]):
         return False
     return not any(_point_in_ring(point, hole) for hole in polygon[1:])
 
 
-def _point_in_geometry(point, geometry) -> bool:
+def _point_in_geometry(point: tuple[float, float], geometry: dict[str, Any]) -> bool:
+    """Return True if a point lies inside any polygon of the GeoJSON geometry."""
     return any(_point_in_polygon(point, polygon) for polygon in _iter_polygons(geometry))
 
 
-def _geometry_bounds(geometry):
+def _geometry_bounds(geometry: dict[str, Any]) -> tuple[float, float, float, float] | None:
+    """Return (min_lon, min_lat, max_lon, max_lat) bounding box for a geometry."""
     longitudes = []
     latitudes = []
     for polygon in _iter_polygons(geometry):
@@ -138,7 +147,12 @@ def _geometry_bounds(geometry):
     return min(longitudes), min(latitudes), max(longitudes), max(latitudes)
 
 
-def _representative_point(geometry, centroid, largest_polygon):
+def _representative_point(
+    geometry: dict[str, Any],
+    centroid: tuple[float, float],
+    largest_polygon: list[Any] | None,
+) -> tuple[float, float]:
+    """Return centroid if interior, else a deterministic interior scanline midpoint."""
     if any(_point_in_polygon(centroid, polygon) for polygon in _iter_polygons(geometry)):
         return centroid
     if not largest_polygon:
@@ -167,7 +181,8 @@ def _representative_point(geometry, centroid, largest_polygon):
     return ((west + east) / 2, (south + north) / 2)
 
 
-def _locate_state(point, states, district_name=""):
+def _locate_state(point: tuple[float, float], states: list[dict[str, Any]], district_name: str = "") -> str:
+    """Resolve the enclosing state name for a representative district coordinate."""
     x, y = point
     candidates = [
         state for state in states
@@ -184,7 +199,8 @@ def _locate_state(point, states, district_name=""):
     return same_name_states[0] if len(same_name_states) == 1 else ""
 
 
-def _rounded_coordinates(value):
+def _rounded_coordinates(value: Any) -> Any:
+    """Recursively round nested GeoJSON coordinate arrays to 4 decimal places."""
     if isinstance(value, (int, float)):
         return round(float(value), 4)
     return [_rounded_coordinates(item) for item in value]
@@ -251,6 +267,11 @@ def build_district_catalog(
 
 def save_district_geography() -> pd.DataFrame:
     """Build the local lookup and compact map geometry from bundled source data."""
+    if not DISTRICT_BOUNDARIES.exists() or not STATE_BOUNDARIES.exists():
+        raise FileNotFoundError(
+            "Source ADM1/ADM2 GeoJSON files are not bundled in the compact repository. "
+            "See data/INDIA_GEOGRAPHY_SOURCES.md to download them if rebuilding boundaries."
+        )
     catalog, map_geojson = build_district_catalog()
     catalog.to_csv(DISTRICT_LOOKUP, index=False, encoding="utf-8-sig")
     MAP_GEOJSON.write_text(

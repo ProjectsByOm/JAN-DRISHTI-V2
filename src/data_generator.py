@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.geography import save_district_geography
+from src.geography import load_district_geography
 
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
@@ -145,7 +145,7 @@ def generate_dataset(
     if total_complaints < 0:
         raise ValueError("total_complaints must be zero or greater")
     if catalog is None:
-        catalog = save_district_geography()
+        catalog, _ = load_district_geography()
     rng = random.Random(seed)
     locations = _demo_locations(catalog, rng)
     if not locations and total_complaints:
@@ -190,7 +190,7 @@ def generate_dataset(
 
 def main() -> None:
     """Regenerate all complaint and derived analysis files."""
-    catalog = save_district_geography()
+    catalog, _ = load_district_geography()
     locations = _demo_locations(catalog, random.Random(SEED))
     dataframe = generate_dataset(
         len(locations) * DEMO_COMPLAINTS_PER_DISTRICT,
