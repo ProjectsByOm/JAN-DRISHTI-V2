@@ -188,7 +188,7 @@ def generate_dataset(
     return dataframe
 
 
-def main():
+def main() -> None:
     """Regenerate all complaint and derived analysis files."""
     catalog = save_district_geography()
     locations = _demo_locations(catalog, random.Random(SEED))

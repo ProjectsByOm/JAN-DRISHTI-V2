@@ -202,21 +202,23 @@ def summarize_intervention_metrics(
             "cause_acceptance_rate": None,
             "accepted_decisions_count": 0,
             "decision_acceptance_rate": None,
+            "known_follow_up_count": 0,
+            "avg_follow_up_repeats": None,
         }
 
     frame = pd.DataFrame(rows)
-    today = (
-        pd.Timestamp(reference_date).date()
+    today_ts = (
+        pd.Timestamp(reference_date).normalize()
         if reference_date is not None
-        else pd.Timestamp.now().date()
+        else pd.Timestamp.now().normalize()
     )
     statuses = frame.get("status", pd.Series("Proposed", index=frame.index)).fillna("Proposed").astype(str)
     closed_mask = statuses.isin(["Completed", "Closed"])
     due = pd.to_datetime(
         frame.get("due_date", pd.Series(index=frame.index, dtype=object)),
         errors="coerce",
-    ).dt.date
-    overdue_count = int((~closed_mask & due.notna() & due.lt(today)).sum())
+    ).dt.normalize()
+    overdue_count = int((~closed_mask & due.notna() & due.lt(today_ts)).sum())
     tracked_count = len(frame)
     closed_count = int(closed_mask.sum())
 
@@ -227,6 +229,17 @@ def summarize_intervention_metrics(
 
     decisions = frame.get("decision", pd.Series("", index=frame.index)).fillna("").astype(str)
     accepted_decisions_count = int(decisions.isin(["Accepted", "Edited"]).sum())
+
+    follow_up_series = pd.to_numeric(
+        frame.get("follow_up_repeat_count", pd.Series(dtype=float)),
+        errors="coerce",
+    ).dropna()
+    known_follow_up_count = int(len(follow_up_series))
+    avg_follow_up_repeats = (
+        round(float(follow_up_series.mean()), 2)
+        if known_follow_up_count
+        else None
+    )
 
     return {
         "tracked_count": tracked_count,
@@ -242,6 +255,8 @@ def summarize_intervention_metrics(
         ),
         "accepted_decisions_count": accepted_decisions_count,
         "decision_acceptance_rate": round(accepted_decisions_count / tracked_count * 100, 1),
+        "known_follow_up_count": known_follow_up_count,
+        "avg_follow_up_repeats": avg_follow_up_repeats,
     }
 
 

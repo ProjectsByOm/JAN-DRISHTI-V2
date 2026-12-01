@@ -100,7 +100,29 @@ def _safe_metadata(value: object, limit: int = 100) -> str:
     return redact_sensitive_text(str(value).strip())[:limit]
 
 
+def _validate_ai_payload(
+    result: dict[str, object],
+    required_fields: set[str],
+    context_label: str,
+) -> dict[str, object]:
+    """Validate required JSON fields, screen text values, and normalize confidence."""
+    missing_fields = required_fields.difference(result)
+    if missing_fields:
+        raise ValueError(
+            f"Gemini {context_label} is missing fields: {sorted(missing_fields)}"
+        )
+    for field in required_fields - {"confidence"}:
+        result[field] = _safe_result_text(result[field])
+    confidence_text = _format_model_text(result["confidence"])
+    confidence_match = re.search(r"\b(low|medium|high)\b", confidence_text, re.IGNORECASE)
+    if not confidence_match:
+        raise ValueError("Gemini returned an invalid confidence level.")
+    result["confidence"] = confidence_match.group(1).title()
+    return result
+
+
 def analyze_complaint(complaint: Mapping[str, object]) -> dict[str, object]:
+    """Analyze a single de-identified complaint excerpt using Gemini."""
     raw_description = (
         complaint.get("description_clean")
         or complaint.get("description")
@@ -151,25 +173,14 @@ def analyze_complaint(complaint: Mapping[str, object]) -> dict[str, object]:
         "recommended_action",
         "confidence",
     }
-    missing_fields = required_fields.difference(result)
-    if missing_fields:
-        raise ValueError(
-            f"Gemini complaint analysis is missing fields: {sorted(missing_fields)}"
-        )
-    for field in required_fields - {"confidence"}:
-        result[field] = _safe_result_text(result[field])
-    confidence_text = _format_model_text(result["confidence"])
-    confidence_match = re.search(r"\b(low|medium|high)\b", confidence_text, re.IGNORECASE)
-    if not confidence_match:
-        raise ValueError("Gemini returned an invalid confidence level.")
-    result["confidence"] = confidence_match.group(1).title()
-    return result
+    return _validate_ai_payload(result, required_fields, "complaint analysis")
 
 
 def analyze_pattern(
     pattern: Mapping[str, object],
     examples: Sequence[str] = (),
 ) -> dict[str, object]:
+    """Analyze an aggregated recurring complaint pattern using screened excerpts."""
     redacted_examples = [
         _remove_exact_locations(
             redact_sensitive_text(example.strip()),
@@ -217,22 +228,7 @@ def analyze_pattern(
         "recommended_action",
         "confidence",
     }
-    missing_fields = required_fields.difference(result)
-    if missing_fields:
-        raise ValueError(
-            f"Gemini pattern analysis is missing fields: {sorted(missing_fields)}"
-        )
-
-    for field in required_fields - {"confidence"}:
-        result[field] = _safe_result_text(result[field])
-
-    confidence_text = _format_model_text(result["confidence"])
-    confidence_match = re.search(r"\b(low|medium|high)\b", confidence_text, re.IGNORECASE)
-    if not confidence_match:
-        raise ValueError("Gemini returned an invalid confidence level.")
-    result["confidence"] = confidence_match.group(1).title()
-
-    return result
+    return _validate_ai_payload(result, required_fields, "pattern analysis")
 
 
 def _format_model_text(value: object) -> str:
@@ -256,3 +252,31 @@ def _format_model_text(value: object) -> str:
             if (text := _format_model_text(item))
         )
     return str(value).strip()
+
+
+def transcribe_consented_audio(
+    audio_bytes: bytes,
+    mime_type: str = "audio/wav",
+    *,
+    consent_confirmed: bool = False,
+) -> str:
+    """Transcribe a Hindi/English grievance audio clip only after explicit consent."""
+    if not consent_confirmed:
+        raise ValueError("Explicit complainant consent is required before speech-to-text transcription.")
+    if not audio_bytes:
+        raise ValueError("Uploaded audio clip is empty.")
+    response = _get_client().models.generate_content(
+        model=MODEL,
+        contents=[
+            types.Part.from_bytes(data=audio_bytes, mime_type=mime_type),
+            (
+                "Transcribe this public-service grievance audio accurately in Hindi or English. "
+                "Do not invent facts. Replace any personal names, phone numbers, emails, or exact "
+                "house addresses with [redacted]."
+            ),
+        ],
+        config=types.GenerateContentConfig(temperature=0.1, max_output_tokens=600),
+    )
+    if not response.text:
+        raise ValueError("Gemini returned an empty transcript.")
+    return redact_sensitive_text(response.text.strip())[:1500]

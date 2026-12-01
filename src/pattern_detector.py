@@ -1,8 +1,13 @@
 
+"""Detect recurring complaint clusters using context grouping and TF-IDF similarity."""
+
+from __future__ import annotations
+
 import hashlib
 import json
 import re
 from pathlib import Path
+from typing import Any, Sequence
 
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -75,23 +80,28 @@ def _normalize_description(value: object) -> str:
 
 
 class _UnionFind:
-    def __init__(self, size):
+    """Disjoint-set structure for merging text pairs above the similarity threshold."""
+
+    def __init__(self, size: int) -> None:
         self.parents = list(range(size))
 
-    def find(self, value):
+    def find(self, value: int) -> int:
+        """Return the canonical root index with path halving."""
         while self.parents[value] != value:
             self.parents[value] = self.parents[self.parents[value]]
             value = self.parents[value]
         return value
 
-    def union(self, left, right):
+    def union(self, left: int, right: int) -> None:
+        """Merge the sets containing left and right indices."""
         left_root = self.find(left)
         right_root = self.find(right)
         if left_root != right_root:
             self.parents[right_root] = left_root
 
 
-def _text_features():
+def _text_features() -> FeatureUnion:
+    """Build combined word and character TF-IDF vectorizer."""
     return FeatureUnion(
         [
             (
@@ -113,7 +123,8 @@ def _text_features():
     )
 
 
-def _pattern_id(context_values, texts):
+def _pattern_id(context_values: Sequence[Any], texts: Sequence[str]) -> str:
+    """Compute a deterministic SHA-256 pattern ID from context and member texts."""
     identity = json.dumps(
         [list(context_values), sorted(texts)],
         ensure_ascii=False,
@@ -123,7 +134,8 @@ def _pattern_id(context_values, texts):
     return f"PAT-{digest.upper()}"
 
 
-def _find_text_clusters(group, threshold):
+def _find_text_clusters(group: pd.DataFrame, threshold: float) -> list[dict[str, Any]]:
+    """Cluster normalized complaint descriptions within one location/service group."""
     nonempty = group[
         group["_normalized_text"].str.contains(r"\w", regex=True, na=False)
     ]
@@ -134,7 +146,7 @@ def _find_text_clusters(group, threshold):
         return []
 
     union_find = _UnionFind(len(texts))
-    accepted_edges = []
+    accepted_edges: list[tuple[int, int, float]] = []
 
     if len(texts) > 1:
         features = normalize(_text_features().fit_transform(texts)).tocsr()
@@ -147,17 +159,17 @@ def _find_text_clusters(group, threshold):
                     union_find.union(left, right)
                     accepted_edges.append((left, right, float(score)))
 
-    components = {}
+    components: dict[int, list[str]] = {}
     for index, text in enumerate(texts):
         root = union_find.find(index)
         components.setdefault(root, []).append(text)
 
-    edge_scores = {}
-    for left, right, score in accepted_edges:
+    edge_scores: dict[int, list[float]] = {}
+    for left, _right, score in accepted_edges:
         root = union_find.find(left)
         edge_scores.setdefault(root, []).append(score)
 
-    clusters = []
+    clusters: list[dict[str, Any]] = []
     for root, cluster_texts in components.items():
         complaint_indexes = [
             index
@@ -179,7 +191,8 @@ def _find_text_clusters(group, threshold):
     return clusters
 
 
-def _as_bool(values):
+def _as_bool(values: pd.Series) -> pd.Series:
+    """Coerce common boolean string/numeric representations to bool."""
     return (
         values.fillna(False)
         .astype(str)
@@ -189,12 +202,51 @@ def _as_bool(values):
     )
 
 
+def _summarize_cluster(
+    context_values: tuple[Any, ...],
+    cluster: dict[str, Any],
+    df: pd.DataFrame,
+) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    """Build one pattern summary record and its complaint membership rows."""
+    member_rows = df.loc[cluster["complaint_indexes"]]
+    pattern_id = _pattern_id(context_values, cluster["texts"])
+    total_complaints = len(member_rows)
+    reopened_count = int(member_rows["_reopened"].sum())
+    open_count = int(member_rows["_open"].sum())
+
+    registered = (
+        pd.to_datetime(member_rows["registered_at"], errors="coerce").dropna()
+        if "registered_at" in member_rows.columns
+        else pd.Series(dtype="datetime64[ns]")
+    )
+    first_seen = registered.min().date().isoformat() if not registered.empty else ""
+    last_seen = registered.max().date().isoformat() if not registered.empty else ""
+
+    summary_row = {
+        "pattern_id": pattern_id,
+        **dict(zip(CONTEXT_COLUMNS, context_values)),
+        "total_complaints": total_complaints,
+        "reopened_count": reopened_count,
+        "open_count": open_count,
+        "reopened_rate": round(reopened_count / total_complaints * 100, 2),
+        "first_seen": first_seen,
+        "last_seen": last_seen,
+        "similarity_score": cluster["similarity_score"],
+    }
+    members = [
+        {"pattern_id": pattern_id, "complaint_id": complaint_id}
+        for complaint_id in member_rows["complaint_id"]
+    ]
+    return summary_row, members
+
+
 def detect_patterns(
-    input_file=INPUT_FILE,
-    output_file=OUTPUT_FILE,
-    membership_file=MEMBERSHIP_OUTPUT_FILE,
-    similarity_threshold=SIMILARITY_THRESHOLD,
-):
+    input_file: str | Path = INPUT_FILE,
+    output_file: str | Path = OUTPUT_FILE,
+    membership_file: str | Path = MEMBERSHIP_OUTPUT_FILE,
+    similarity_threshold: float = SIMILARITY_THRESHOLD,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Detect recurring complaint clusters and write pattern and membership CSVs."""
     df = pd.read_csv(input_file)
     if "state" not in df.columns:
         df["state"] = "Unknown"
@@ -233,43 +285,9 @@ def detect_patterns(
         sort=True,
     ):
         for cluster in _find_text_clusters(group, similarity_threshold):
-            member_rows = df.loc[cluster["complaint_indexes"]]
-            pattern_id = _pattern_id(context_values, cluster["texts"])
-            total_complaints = len(member_rows)
-            reopened_count = int(member_rows["_reopened"].sum())
-            open_count = int(member_rows["_open"].sum())
-
-            registered = (
-                pd.to_datetime(member_rows["registered_at"], errors="coerce").dropna()
-                if "registered_at" in member_rows.columns
-                else pd.Series(dtype="datetime64[ns]")
-            )
-            first_seen = registered.min().date().isoformat() if not registered.empty else ""
-            last_seen = registered.max().date().isoformat() if not registered.empty else ""
-
-            pattern_rows.append(
-                {
-                    "pattern_id": pattern_id,
-                    **dict(zip(CONTEXT_COLUMNS, context_values)),
-                    "total_complaints": total_complaints,
-                    "reopened_count": reopened_count,
-                    "open_count": open_count,
-                    "reopened_rate": round(
-                        reopened_count / total_complaints * 100,
-                        2,
-                    ),
-                    "first_seen": first_seen,
-                    "last_seen": last_seen,
-                    "similarity_score": cluster["similarity_score"],
-                }
-            )
-            membership_rows.extend(
-                {
-                    "pattern_id": pattern_id,
-                    "complaint_id": complaint_id,
-                }
-                for complaint_id in member_rows["complaint_id"]
-            )
+            summary_row, members = _summarize_cluster(context_values, cluster, df)
+            pattern_rows.append(summary_row)
+            membership_rows.extend(members)
 
     patterns = pd.DataFrame(pattern_rows, columns=PATTERN_COLUMNS)
     memberships = pd.DataFrame(membership_rows, columns=MEMBERSHIP_COLUMNS)

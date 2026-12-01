@@ -61,6 +61,21 @@ def _connect(db_path: Path) -> sqlite3.Connection:
     for column, definition in migrations.items():
         if column not in existing_columns:
             connection.execute(f"ALTER TABLE intervention_feedback ADD COLUMN {column} {definition}")
+    connection.execute(
+        """
+        CREATE TABLE IF NOT EXISTS ai_audit_log (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            logged_at TEXT NOT NULL,
+            target_type TEXT NOT NULL,
+            target_id TEXT NOT NULL,
+            model_name TEXT NOT NULL,
+            confidence TEXT NOT NULL,
+            redacted_excerpt TEXT NOT NULL,
+            output_summary TEXT NOT NULL,
+            consent_confirmed INTEGER NOT NULL DEFAULT 1
+        )
+        """
+    )
     return connection
 
 
@@ -85,22 +100,21 @@ def list_feedback(db_path: Path = DEFAULT_DB) -> list[dict[str, object]]:
     return [dict(row) for row in rows]
 
 
-def save_feedback(
+def _validate_and_normalize_feedback(
     pattern_id: str,
     decision: str,
     recommended_action: str,
-    officer_action: str = "",
-    rationale: str = "",
-    db_path: Path = DEFAULT_DB,
-    *,
-    owner: str = "",
-    due_date: str = "",
-    status: str = "Proposed",
-    outcome_notes: str = "",
-    follow_up_repeat_count: int | None = None,
-    cause_hypothesis: str = "",
-    cause_review: str = "Not reviewed",
+    officer_action: str,
+    rationale: str,
+    owner: str,
+    due_date: str,
+    status: str,
+    outcome_notes: str,
+    follow_up_repeat_count: int | None,
+    cause_hypothesis: str,
+    cause_review: str,
 ) -> dict[str, object]:
+    """Validate bounds, enums, date format, and PII exclusions for officer records."""
     if decision not in DECISIONS:
         raise ValueError(f"Decision must be one of: {', '.join(sorted(DECISIONS))}.")
 
@@ -114,6 +128,7 @@ def save_feedback(
     cause_hypothesis = str(cause_hypothesis).strip()
     cause_review = str(cause_review).strip()
     status = str(status).strip()
+
     if not pattern_id or len(pattern_id) > 128:
         raise ValueError("Pattern ID must contain between 1 and 128 characters.")
     if not recommended_action:
@@ -137,10 +152,10 @@ def save_feedback(
             due_date = datetime.fromisoformat(due_date).date().isoformat()
         except ValueError as error:
             raise ValueError("Due date must use YYYY-MM-DD format.") from error
-    if follow_up_repeat_count is not None and int(follow_up_repeat_count) < 0:
-        raise ValueError("Follow-up repeat count cannot be negative.")
     if follow_up_repeat_count is not None:
         follow_up_repeat_count = int(follow_up_repeat_count)
+        if follow_up_repeat_count < 0:
+            raise ValueError("Follow-up repeat count cannot be negative.")
     if decision != "Edited":
         officer_action = recommended_action if decision == "Accepted" else ""
 
@@ -156,8 +171,8 @@ def save_feedback(
                 f"{label} must not contain email addresses, phone numbers, or long identifiers."
             )
 
-    record = {
-        "pattern_id": str(pattern_id),
+    return {
+        "pattern_id": pattern_id,
         "decision": decision,
         "recommended_action": recommended_action,
         "officer_action": officer_action,
@@ -171,6 +186,39 @@ def save_feedback(
         "cause_hypothesis": cause_hypothesis,
         "cause_review": cause_review,
     }
+
+
+def save_feedback(
+    pattern_id: str,
+    decision: str,
+    recommended_action: str,
+    officer_action: str = "",
+    rationale: str = "",
+    db_path: Path = DEFAULT_DB,
+    *,
+    owner: str = "",
+    due_date: str = "",
+    status: str = "Proposed",
+    outcome_notes: str = "",
+    follow_up_repeat_count: int | None = None,
+    cause_hypothesis: str = "",
+    cause_review: str = "Not reviewed",
+) -> dict[str, object]:
+    """Validate and upsert an officer intervention decision into SQLite."""
+    record = _validate_and_normalize_feedback(
+        pattern_id,
+        decision,
+        recommended_action,
+        officer_action,
+        rationale,
+        owner,
+        due_date,
+        status,
+        outcome_notes,
+        follow_up_repeat_count,
+        cause_hypothesis,
+        cause_review,
+    )
     with closing(_connect(db_path)) as connection:
         with connection:
             connection.execute(
@@ -211,3 +259,67 @@ def save_feedback(
                 ),
             )
     return record
+
+
+def record_ai_audit(
+    *,
+    target_type: str,
+    target_id: str,
+    model_name: str,
+    confidence: str,
+    redacted_excerpt: str,
+    output_summary: str,
+    consent_confirmed: bool = True,
+    db_path: Path = DEFAULT_DB,
+) -> dict[str, object]:
+    """Persist an auditable record of an AI call without storing raw PII."""
+    if not consent_confirmed:
+        raise ValueError("Explicit authorization is required before logging an AI audit entry.")
+    clean_excerpt = str(redacted_excerpt).strip()[:500]
+    clean_summary = str(output_summary).strip()[:800]
+    for label, text in (("Redacted excerpt", clean_excerpt), ("Output summary", clean_summary)):
+        if any(pattern.search(text) for pattern in (_EMAIL_PATTERN, _PHONE_PATTERN, _LONG_ID_PATTERN)):
+            raise ValueError(f"{label} in AI audit log must be free of emails, phones, and long IDs.")
+
+    entry = {
+        "logged_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "target_type": str(target_type).strip()[:32] or "unknown",
+        "target_id": str(target_id).strip()[:128] or "unknown",
+        "model_name": str(model_name).strip()[:64] or "unknown",
+        "confidence": str(confidence).strip()[:32] or "Unknown",
+        "redacted_excerpt": clean_excerpt,
+        "output_summary": clean_summary,
+        "consent_confirmed": 1,
+    }
+    with closing(_connect(db_path)) as connection:
+        with connection:
+            cursor = connection.execute(
+                """
+                INSERT INTO ai_audit_log (
+                    logged_at, target_type, target_id, model_name,
+                    confidence, redacted_excerpt, output_summary, consent_confirmed
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    entry["logged_at"],
+                    entry["target_type"],
+                    entry["target_id"],
+                    entry["model_name"],
+                    entry["confidence"],
+                    entry["redacted_excerpt"],
+                    entry["output_summary"],
+                    entry["consent_confirmed"],
+                ),
+            )
+            entry["id"] = cursor.lastrowid
+    return entry
+
+
+def list_ai_audit(db_path: Path = DEFAULT_DB, limit: int = 100) -> list[dict[str, object]]:
+    """Return recent AI model output audit log entries."""
+    with closing(_connect(db_path)) as connection:
+        rows = connection.execute(
+            "SELECT * FROM ai_audit_log ORDER BY id DESC LIMIT ?",
+            (max(1, int(limit)),),
+        ).fetchall()
+    return [dict(row) for row in rows]

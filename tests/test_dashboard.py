@@ -2,6 +2,8 @@ import pandas as pd
 
 from app import add_priority_score
 from src.dashboard_utils import filter_records_by_location_and_query, summarize_intervention_metrics
+from src.ui.theme import format_percent
+from src.views.intelligence import recommendation_action
 
 
 def test_priority_score_is_bounded_and_uses_visible_components():
@@ -90,3 +92,10 @@ def test_filter_records_by_location_and_query():
         search_columns=("complaint_id", "category", "description_clean"),
     )
     assert bhopal_water["complaint_id"].tolist() == ["SYN-1"]
+
+
+def test_theme_and_action_helpers():
+    assert format_percent(1, 4) == "25.0%"
+    assert format_percent(0, 0) == "0.0%"
+    assert "lighting" in recommendation_action("Streetlight").lower() or "streetlight" in recommendation_action("Streetlight").lower()
+    assert recommendation_action("UnknownCategory") == recommendation_action("Other")

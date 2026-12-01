@@ -16,6 +16,7 @@ ALERT_COLUMNS = [
     "alert_reason",
     "window_start",
     "window_end",
+    "detection_span_days",
 ]
 
 
@@ -59,12 +60,22 @@ def build_trend_alerts(
     recent = data.loc[data["registered_at"].ge(recent_start) & data["registered_at"].lt(end)]
     baseline = data.loc[data["registered_at"].ge(baseline_start) & data["registered_at"].lt(recent_start)]
     keys = context
-    recent_counts = recent.groupby(keys, dropna=False)["complaint_id"].nunique().rename("recent_count")
+    recent_stats = recent.groupby(keys, dropna=False).agg(
+        recent_count=("complaint_id", "nunique"),
+        first_recent_at=("registered_at", "min"),
+        last_recent_at=("registered_at", "max"),
+    )
     baseline_counts = baseline.groupby(keys, dropna=False)["complaint_id"].nunique().rename("baseline_count")
-    counts = pd.concat([baseline_counts, recent_counts], axis=1).fillna(0).reset_index()
+    counts = pd.concat([baseline_counts, recent_stats], axis=1).reset_index()
     if counts.empty:
         return pd.DataFrame(columns=ALERT_COLUMNS)
-    counts[["baseline_count", "recent_count"]] = counts[["baseline_count", "recent_count"]].astype(int)
+    counts[["baseline_count", "recent_count"]] = counts[["baseline_count", "recent_count"]].fillna(0).astype(int)
+    counts["detection_span_days"] = (
+        ((counts["last_recent_at"] - counts["first_recent_at"]).dt.days + 1)
+        .fillna(0)
+        .clip(lower=0)
+        .astype(int)
+    )
     counts["change_percent"] = counts.apply(
         lambda row: round((row["recent_count"] / row["baseline_count"] - 1) * 100, 1)
         if row["baseline_count"] else None,

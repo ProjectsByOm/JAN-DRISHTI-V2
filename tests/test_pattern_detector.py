@@ -1,6 +1,6 @@
 import pandas as pd
 
-from src.pattern_detector import detect_patterns
+from src.pattern_detector import _normalize_description, detect_patterns
 
 
 def test_detect_patterns_uses_text_and_location_not_issue_group(tmp_path):
@@ -117,3 +117,10 @@ def test_detect_patterns_does_not_require_synthetic_label(tmp_path):
     )
 
     assert patterns.loc[0, "total_complaints"] == 2
+
+
+def test_normalize_description_bridges_common_hindi_terms():
+    normalized = _normalize_description("पानी आपूर्ति रुकावट की शिकायत")
+    assert "water" in normalized
+    assert "supply" in normalized
+    assert "interruption" in normalized

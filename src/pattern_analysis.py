@@ -43,6 +43,7 @@ def representative_examples(
     complaints: pd.DataFrame,
     limit: int = 3,
 ) -> list[str]:
+    """Return up to `limit` unique cleaned complaint excerpts belonging to a pattern."""
     required_membership_columns = {"pattern_id", "complaint_id"}
     missing_membership_columns = required_membership_columns.difference(
         memberships.columns
@@ -85,6 +86,7 @@ def enrich_patterns(
     memberships: pd.DataFrame,
     complaints: pd.DataFrame,
 ) -> pd.DataFrame:
+    """Attach Gemini pattern analyses to every row of a recurring-patterns DataFrame."""
     missing_columns = REQUIRED_COLUMNS.difference(patterns.columns)
     if missing_columns:
         raise ValueError(
@@ -118,6 +120,7 @@ def enrich_patterns(
 
 
 def main() -> None:
+    """Run batch Gemini enrichment when explicitly authorized via environment flag."""
     if os.getenv("JAN_DRISHTI_ALLOW_BATCH_AI", "").strip().lower() != "true":
         raise SystemExit(
             "Batch analysis sends complaint excerpts to Google Gemini. "

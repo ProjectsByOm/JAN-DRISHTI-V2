@@ -1,0 +1,10 @@
+category,department,sla_days,rule_reference
+Water,Water Supply,7,Public Service Guarantee - Drinking Water Supply Restoration
+Electricity,Electricity,3,Electricity Supply Code - Fault & Voltage Restoration
+Road,Public Works,15,Municipal Road Maintenance & Pothole Repair Standard
+Drainage,Municipal Corporation,7,Urban Sanitation - Drain Clearance & Overflow Standard
+Streetlight,Municipal Corporation,5,Public Lighting Maintenance Service Standard
+Solid Waste (Garbage) Related,Solid Waste (Garbage) Related,2,Municipal Solid Waste Collection SLA
+Electrical,Electrical,5,Municipal Electrical & Streetlight Maintenance Standard
+Road Maintenance(Engg),Road Maintenance(Engg),15,Urban Engineering Road Repair SLA
+Other,General,10,Default Departmental Grievance Redressal Standard

@@ -18,12 +18,13 @@ JAN-DRISHTI is a hackathon prototype for identifying recurring public-service co
 
 ```text
 JAN-DRISHTI-V2/
-├── app.py                         Streamlit dashboard
+├── app.py                         Streamlit dashboard entrypoint
 ├── requirements.txt               Pinned runtime dependencies
 ├── requirements-dev.txt           Runtime dependencies plus pytest
 ├── README.md                      Setup, data, demo, and deployment guide
 ├── .streamlit/config.toml         Local Streamlit configuration
-├── src/                           Application and analysis modules
+├── src/                           Application, pipeline, UI, and view modules
+│   ├── pipeline.py                 One-step CSV -> preprocess -> detect -> launch runner
 │   ├── preprocessing.py            Raw complaint normalization
 │   ├── pattern_detector.py         Lexical + small Hindi/English term normalization
 │   ├── taxonomy.py                 Editable service taxonomy alias mapping
@@ -33,7 +34,9 @@ JAN-DRISHTI-V2/
 │   ├── geography.py, map_view.py   District matching and map rendering
 │   ├── ai_engine.py                Optional Gemini analysis and screening
 │   ├── intervention_tracker.py     SQLite officer decision/follow-up records
-│   └── export_utils.py             Safer CSV exports
+│   ├── export_utils.py             Safer CSV exports
+│   ├── ui/theme.py                 Shared Civic Command theme, KPI cards, and chart helpers
+│   └── views/                      Modular dashboard views (analytics, intelligence, evaluation)
 ├── data/                            Complaint, analysis, and geography files
 └── tests/                           Automated offline tests
 ```

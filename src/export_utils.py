@@ -7,7 +7,7 @@ _FORMULA_PREFIXES = ("=", "+", "-", "@")
 _LEADING_CONTROLS = ("\t", "\r", "\n")
 
 
-def _safe_spreadsheet_cell(value):
+def _safe_spreadsheet_cell(value: object) -> object:
     """Neutralize formula-like strings while preserving actual numeric cells."""
     if not isinstance(value, str) or not value:
         return value
