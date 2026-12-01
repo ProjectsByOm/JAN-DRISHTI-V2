@@ -7,6 +7,7 @@ import streamlit as st
 
 from src.evaluation import build_synthetic_demo_pairs, evaluate_labeled_pairs
 from src.export_utils import to_safe_csv_bytes
+from src.intervention_tracker import list_ai_audit
 from src.pipeline import MAX_UPLOAD_BYTES, validate_uploaded_csv_size
 from src.ui.theme import section_header
 
@@ -50,7 +51,7 @@ def render_evaluation_lab(memberships: pd.DataFrame, complaints: pd.DataFrame) -
         language="csv",
     )
 
-    if st.button("Evaluate bundled synthetic demo labels", key="evaluate-synthetic-demo"):
+    if st.button("Evaluate bundled demo benchmark pairs", key="evaluate-synthetic-demo"):
         try:
             demo_pairs = build_synthetic_demo_pairs(complaints)
             summary, by_language = evaluate_labeled_pairs(
@@ -61,7 +62,10 @@ def render_evaluation_lab(memberships: pd.DataFrame, complaints: pd.DataFrame) -
         except ValueError as error:
             st.error(f"Could not evaluate bundled demo labels: {error}")
         else:
-            st.warning("These labels come from the demo generator's synthetic issue_group field. This is a workflow demonstration, not evidence of real-world accuracy.")
+            if demo_pairs.attrs.get("source_mode") == "synthetic_issue_group":
+                st.warning("These labels come from the demo generator's synthetic issue_group field. This is a workflow demonstration, not evidence of real-world accuracy.")
+            else:
+                st.info("Benchmark pairs are derived deterministically from shared (state, district, department, category, locality) context vs. cross-category district pairs in the bundled dataset. Upload reviewer-labeled pairs for real-world validation.")
             _show_evaluation_scores(summary, by_language)
 
     uploaded = st.file_uploader("Upload reviewer-labeled pairs", type=["csv"], key="evaluation-pairs-upload")
@@ -109,6 +113,27 @@ def render_about(complaints: pd.DataFrame, patterns: pd.DataFrame) -> None:
         "- **Speech-to-text & guardrails:** Consented voice-to-text intake requires explicit consent; no automated adverse action against complainants or officers; PII/location screening and persistent AI model output audit trail in SQLite."
     )
     st.markdown("### Current filtered scope")
-    st.write(f"{len(complaints):,} complaints · {len(patterns):,} recurring clusters")
+    states_count = int(complaints["state"].nunique()) if "state" in complaints.columns and not complaints.empty else 0
+    sla_exceeded = (
+        int(patterns["sla_flag"].eq("Exceeds reference SLA").sum())
+        if not patterns.empty and "sla_flag" in patterns.columns
+        else 0
+    )
+    audit_count = len(list_ai_audit(limit=500))
+    st.write(
+        f"{len(complaints):,} complaints across {states_count:,} states/UTs · "
+        f"{len(patterns):,} recurring clusters · {sla_exceeded:,} SLA exceedance flags · "
+        f"{audit_count:,} logged AI audit entries"
+    )
+    if "record_type" in complaints.columns and not complaints.empty:
+        provenance = (
+            complaints["record_type"]
+            .fillna("UNSPECIFIED")
+            .astype(str)
+            .value_counts()
+            .rename_axis("Source classification")
+            .reset_index(name="Records")
+        )
+        st.dataframe(provenance, width="stretch", hide_index=True)
     st.write("The India Complaint Map uses sourced district boundaries and approximate district centroids, never randomized complaint coordinates.")
     st.write("The review database is local to this app instance; hosted storage may not persist across restarts.")

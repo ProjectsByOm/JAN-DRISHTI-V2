@@ -124,3 +124,8 @@ def test_normalize_description_bridges_common_hindi_terms():
     assert "water" in normalized
     assert "supply" in normalized
     assert "interruption" in normalized
+
+    hinglish = _normalize_description("paani leakage aur kachra safai in ward")
+    assert "water" in hinglish
+    assert "garbage" in hinglish
+    assert "cleaning" in hinglish

@@ -36,11 +36,17 @@ PATTERN_COLUMNS = [
 ]
 MEMBERSHIP_COLUMNS = ["pattern_id", "complaint_id"]
 
-# Small, transparent domain lexicon for the bundled Hindi/English service
-# vocabulary. This helps bridge common terms in the demo; it is not translation.
+# Transparent civic domain lexicon bridging Hindi and transliterated Hinglish
+# service terms to English for deterministic first-pass clustering.
 HINDI_ENGLISH_TERMS = {
     "पानी": "water",
+    "पेयजल": "drinking water",
     "जल": "water",
+    "टैंकर": "tanker",
+    "पाइपलाइन": "pipeline",
+    "पाइप": "pipe",
+    "लीकेज": "leakage",
+    "रिसाव": "leakage",
     "आपूर्ति": "supply",
     "रुकावट": "interruption",
     "दबाव": "pressure",
@@ -48,22 +54,48 @@ HINDI_ENGLISH_TERMS = {
     "क्षतिग्रस्त": "damaged",
     "गड्ढों": "potholes",
     "गड्ढे": "potholes",
+    "फुटपाथ": "footpath",
+    "अतिक्रमण": "encroachment",
     "मरम्मत": "repair",
     "बिजली": "electricity",
+    "कटौती": "outage",
+    "ट्रांसफार्मर": "transformer",
+    "फीडर": "feeder",
     "वोल्टेज": "voltage",
+    "तार": "wire",
+    "खंभा": "pole",
     "नाली": "drain",
     "नालियों": "drain",
+    "सीवर": "sewer",
+    "जलभराव": "waterlogging",
+    "कचरा": "garbage",
+    "कूड़ा": "garbage",
+    "गंदगी": "garbage",
     "सफाई": "cleaning",
     "प्रकाश": "lighting",
+    "बत्ती": "light",
     "स्ट्रीट": "street",
     "लाइट": "light",
+    "खाता": "khata",
+    "राजस्व": "revenue",
     "क्षेत्र": "area",
     "जिले": "district",
+    "वार्ड": "ward",
     "अनुरोध": "request",
     "जांच": "inspection",
     "शिकायत": "complaint",
     "सेवा": "service",
     "आवेदन": "request",
+    "paani": "water",
+    "pani": "water",
+    "bijli": "electricity",
+    "sadak": "road",
+    "gaddhe": "potholes",
+    "gaddha": "potholes",
+    "kachra": "garbage",
+    "naali": "drain",
+    "nali": "drain",
+    "safai": "cleaning",
 }
 
 

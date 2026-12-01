@@ -7,10 +7,10 @@ JAN-DRISHTI V2 is an AI-assisted grievance intelligence platform built to reduce
 ## Approach and Logic
 
 1. **Normalization & Editable Taxonomy (`src/preprocessing.py`, `src/taxonomy.py`):** Standardizes complaint descriptions, timestamps, and open/reopened flags while mapping department/category/language aliases from `data/taxonomy_mapping.csv` (retaining original values in `*_source` columns).
-2. **Context-Bounded Clustering (`src/pattern_detector.py`):** Groups records by `(state, department, category, district, locality)`, bridges common Hindi service terms to English, computes combined word (`1–2` n-gram) and character (`1–4` n-gram) TF-IDF cosine similarity, and merges pairs above `0.12` via Union-Find into deterministic `PAT-*` clusters.
+2. **Context-Bounded Clustering (`src/pattern_detector.py`):** Groups records by `(state, department, category, district, locality)`, bridges common Hindi and Hinglish service terms to English, computes combined word (`1–2` n-gram) and character (`1–4` n-gram) TF-IDF cosine similarity, and merges pairs above `0.12` via Union-Find into deterministic `PAT-*` clusters.
 3. **Priority & Service Standards (`src/dashboard_utils.py`, `src/service_standards.py`):** Ranks clusters using a transparent weighted attention index (`40%` volume, `30%` reopened rate, `20%` open share, `10%` recency) and compares cluster duration against configurable reference SLAs in `data/service_standards.csv`.
 4. **30-Day Emerging Trend Alerts (`src/trend_alerts.py`):** Compares the latest 30-day window against the prior 30-day baseline to flag new groups (`>= 2` recent complaints) or growing groups (`>= 1.5x` increase) along with detection span days.
-5. **Responsible Generative AI & Consented Voice Intake (`src/ai_engine.py`):** Screens emails, phone numbers, 8+ digit IDs, URLs, and exact locations before calling Google Gemini (`gemini-3.5-flash-lite`) for root-cause hypotheses or consented speech-to-text transcription. Every AI output is logged in a persistent SQLite audit trail (`ai_audit_log`).
+5. **Responsible Generative AI & Consented Voice Intake (`src/ai_engine.py`):** Screens emails, phone numbers, 8+ digit IDs, URLs, and exact locations before calling Google Gemini (`gemini-3.5-flash-lite`) for individual/pattern root-cause hypotheses, cross-pattern systemic briefings, or consented speech-to-text transcription. Every AI output is logged in a persistent SQLite audit trail (`ai_audit_log`).
 6. **Closed-Loop Accountability & Evaluation (`src/intervention_tracker.py`, `src/evaluation.py`):** Officers accept, edit, or reject AI hypotheses, assign owners/due dates, record closure status and follow-up repeat counts, and evaluate clustering F1 by language pair.
 
 ## How the Solution Works
@@ -110,7 +110,7 @@ Open the local URL printed by Streamlit. The checked-in configuration binds to `
 
 The detector groups by service and location context before comparing text. The built-in bilingual lexicon only covers a small set of common water, road, electricity, drainage, and lighting terms. It cannot understand arbitrary paraphrases or reliably connect Hindi and English complaints. Add approved language data and evaluate it with reviewers before claiming multilingual accuracy. Add local service aliases to `data/taxonomy_mapping.csv` with columns `field,source_value,canonical_value`; supported fields are `department`, `category`, and `language`.
 
-**Do not run `python -m src.data_generator` after adding complaint records.** It overwrites `data/complaints.csv` with 1,468 synthetic demonstration records covering every named district in the local geography catalog. Run it only to deliberately restore/regenerate the demo data, then run preprocessing and pattern detection again.
+**Do not run `python -m src.data_generator` after adding complaint records.** It overwrites the active 6,001-record hybrid dataset in `data/complaints.csv` with 1,468 purely synthetic demonstration records covering every named district in the local geography catalog. Run it only to deliberately restore/regenerate the pure synthetic demo data, then run preprocessing and pattern detection again.
 
 ## Dashboard walkthrough
 

@@ -173,3 +173,32 @@ def test_missing_api_key_is_checked_only_when_analysis_is_requested(monkeypatch)
 
     with pytest.raises(ValueError, match="API key is missing"):
         ai_engine.analyze_pattern(_pattern_row())
+
+
+def test_synthesize_systemic_briefing_screens_locations_and_validates_payload(monkeypatch):
+    captured_prompts = []
+    monkeypatch.setattr(
+        ai_engine,
+        "_generate_json",
+        lambda prompt: captured_prompts.append(prompt)
+        or {
+            "executive_summary": "Recurring water and garbage clusters require preventive audits.",
+            "cross_pattern_bottlenecks": "Delayed field closure across ward contractors.",
+            "repeat_prevention_plan": "Deploy 7-day preventive inspections.",
+            "sla_escalation_priorities": "Escalate solid waste clusters past 2-day SLA.",
+            "verification_metric": "Track 30-day repeat complaint rate.",
+            "confidence": "High",
+        },
+    )
+
+    result = ai_engine.synthesize_systemic_briefing(
+        [{**_pattern_row(), "sla_days": 7, "sla_flag": "Exceeds reference SLA"}],
+        scope_label="Karnataka",
+    )
+    assert result["confidence"] == "High"
+    assert "Demo District" not in captured_prompts[0]
+    assert "Ward 4" not in captured_prompts[0]
+    assert "Exceeds reference SLA" in captured_prompts[0]
+
+    with pytest.raises(ValueError, match="At least one"):
+        ai_engine.synthesize_systemic_briefing([])

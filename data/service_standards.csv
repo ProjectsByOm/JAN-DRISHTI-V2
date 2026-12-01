@@ -4,7 +4,14 @@ Electricity,Electricity,3,Electricity Supply Code - Fault & Voltage Restoration
 Road,Public Works,15,Municipal Road Maintenance & Pothole Repair Standard
 Drainage,Municipal Corporation,7,Urban Sanitation - Drain Clearance & Overflow Standard
 Streetlight,Municipal Corporation,5,Public Lighting Maintenance Service Standard
+Street Light Not Working,Electrical,5,Municipal Electrical & Streetlight Maintenance Standard
 Solid Waste (Garbage) Related,Solid Waste (Garbage) Related,2,Municipal Solid Waste Collection SLA
+Garbage dump,Solid Waste (Garbage) Related,2,Municipal Solid Waste Clearance SLA
+Garbage vehicle not arrived,Solid Waste (Garbage) Related,2,Door-to-Door Waste Collection SLA
+Sweeping not done,Solid Waste (Garbage) Related,2,Urban Ward Street Sweeping SLA
 Electrical,Electrical,5,Municipal Electrical & Streetlight Maintenance Standard
 Road Maintenance(Engg),Road Maintenance(Engg),15,Urban Engineering Road Repair SLA
+Road Infrastructure,Road Infrastructure,15,Urban Engineering Road Infrastructure SLA
+footpath encroachment,Road Maintenance(Engg),10,Public Right-of-Way Encroachment Clearance Standard
+"Khata Services (Registration, Transfer, Bifurcation and Amalgamation)",Revenue Department,15,Citizen Charter - Municipal Khata & Revenue Disposal SLA
 Other,General,10,Default Departmental Grievance Redressal Standard

@@ -10,41 +10,72 @@ import pandas as pd
 PAIR_COLUMNS = {"complaint_id_a", "complaint_id_b", "is_related"}
 
 
+def _pair_record(left: dict[str, object], right: dict[str, object], is_related: bool) -> dict[str, object]:
+    """Format one complaint pair record with language-pair metadata."""
+    return {
+        "complaint_id_a": str(left["complaint_id"]),
+        "complaint_id_b": str(right["complaint_id"]),
+        "is_related": is_related,
+        "language": f"{left.get('language', 'Unknown')}–{right.get('language', 'Unknown')}",
+    }
+
+
 def build_synthetic_demo_pairs(complaints: pd.DataFrame, max_pairs_per_class: int = 500) -> pd.DataFrame:
-    """Create clearly synthetic pair labels from the demo generator's issue_group."""
-    required = {"complaint_id", "issue_group", "state", "district", "department", "category", "locality"}
+    """Create demo evaluation pairs from synthetic issue_group or context-taxonomy benchmarks."""
+    required = {"complaint_id", "state", "district", "department", "category", "locality"}
     missing = required.difference(complaints.columns)
     if missing:
-        raise ValueError(f"Synthetic demo data is missing columns: {sorted(missing)}")
+        raise ValueError(f"Demo data is missing columns: {sorted(missing)}")
     if max_pairs_per_class < 1:
         raise ValueError("max_pairs_per_class must be positive.")
+
+    has_issue_group = (
+        "issue_group" in complaints.columns
+        and complaints["issue_group"].dropna().astype(str).str.strip().ne("").any()
+    )
     context = ["state", "district", "department", "category", "locality"]
     positives: list[dict[str, object]] = []
     negatives: list[dict[str, object]] = []
-    for _, group in complaints.groupby(context, dropna=False, sort=True):
-        for issue_group, issue_records in group.groupby("issue_group", dropna=False, sort=True):
-            for left, right in combinations(issue_records.to_dict(orient="records"), 2):
-                positives.append({
-                    "complaint_id_a": str(left["complaint_id"]),
-                    "complaint_id_b": str(right["complaint_id"]),
-                    "is_related": True,
-                    "language": f"{left.get('language', 'Unknown')}–{right.get('language', 'Unknown')}",
-                })
-    for _, group in complaints.groupby(["state", "district", "locality"], dropna=False, sort=True):
-        records = group.to_dict(orient="records")
-        for left, right in combinations(records, 2):
-            if str(left.get("issue_group")) == str(right.get("issue_group")):
+
+    if has_issue_group:
+        source_mode = "synthetic_issue_group"
+        for _, group in complaints.groupby(context, dropna=False, sort=True):
+            for _, issue_records in group.groupby("issue_group", dropna=False, sort=True):
+                for left, right in combinations(issue_records.to_dict(orient="records"), 2):
+                    positives.append(_pair_record(left, right, True))
+        for _, group in complaints.groupby(["state", "district", "locality"], dropna=False, sort=True):
+            for left, right in combinations(group.to_dict(orient="records"), 2):
+                if str(left.get("issue_group")) != str(right.get("issue_group")):
+                    negatives.append(_pair_record(left, right, False))
+    else:
+        source_mode = "context_taxonomy_benchmark"
+        generic_categories = {"", "other", "others", "unknown", "nan"}
+        for _, group in complaints.groupby(context, dropna=False, sort=True):
+            if str(group["category"].iloc[0]).strip().casefold() in generic_categories:
                 continue
-            negatives.append({
-                "complaint_id_a": str(left["complaint_id"]),
-                "complaint_id_b": str(right["complaint_id"]),
-                "is_related": False,
-                "language": f"{left.get('language', 'Unknown')}–{right.get('language', 'Unknown')}",
-            })
+            for left, right in combinations(group.head(10).to_dict(orient="records"), 2):
+                positives.append(_pair_record(left, right, True))
+                if len(positives) >= max_pairs_per_class * 2:
+                    break
+            if len(positives) >= max_pairs_per_class * 2:
+                break
+
+        for _, group in complaints.groupby(["state", "district"], dropna=False, sort=True):
+            sample = group.groupby(["department", "category"], dropna=False, sort=True).head(2).to_dict(orient="records")
+            for left, right in combinations(sample, 2):
+                if (left.get("department"), left.get("category")) != (right.get("department"), right.get("category")):
+                    negatives.append(_pair_record(left, right, False))
+                if len(negatives) >= max_pairs_per_class * 2:
+                    break
+            if len(negatives) >= max_pairs_per_class * 2:
+                break
+
     pair_columns = ["complaint_id_a", "complaint_id_b", "is_related", "language"]
     positive_frame = pd.DataFrame(positives, columns=pair_columns).drop_duplicates(subset=["complaint_id_a", "complaint_id_b"]).head(max_pairs_per_class)
     negative_frame = pd.DataFrame(negatives, columns=pair_columns).drop_duplicates(subset=["complaint_id_a", "complaint_id_b"]).head(max_pairs_per_class)
-    return pd.concat([positive_frame, negative_frame], ignore_index=True)
+    result = pd.concat([positive_frame, negative_frame], ignore_index=True)
+    result.attrs["source_mode"] = source_mode
+    return result
 
 
 def _as_label(value: object) -> bool:

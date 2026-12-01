@@ -62,12 +62,24 @@ def render_overview(complaints: pd.DataFrame, patterns: pd.DataFrame) -> None:
         return
 
     alert_preview = build_trend_alerts(complaints)
+    sla_breaches = (
+        patterns.loc[patterns["sla_flag"].eq("Exceeds reference SLA")]
+        if not patterns.empty and "sla_flag" in patterns.columns
+        else patterns.iloc[0:0]
+    )
     if not alert_preview.empty:
         top = alert_preview.iloc[0]
         st.info(
             f"Trend review signal: {top['category']} · {top['department']} in "
             f"{top['district']}, {top['state']} has {top['recent_count']} complaints in the latest "
             f"30 days vs {top['baseline_count']} in the prior window. Open Emerging trend alerts to review all signals."
+        )
+    if not sla_breaches.empty:
+        top_sla = sla_breaches.sort_values(["priority_score", "open_count"], ascending=[False, False]).iloc[0]
+        st.warning(
+            f"Reference SLA watch: {len(sla_breaches):,} recurring pattern(s) exceed configured reference SLA windows "
+            f"(highest priority: {top_sla['category']} in {top_sla['district']}, {top_sla['state']} · "
+            f"{int(top_sla['cluster_span_days'])}d span vs {int(top_sla['sla_days'])}d reference)."
         )
 
     section_header("CURRENT SIGNALS", "Where attention is building", "Complaint distribution and status mix for the selected scope.")

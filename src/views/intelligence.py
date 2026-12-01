@@ -3,13 +3,20 @@
 from __future__ import annotations
 
 import json
-from typing import Any
+from typing import Any, Sequence
 
 import pandas as pd
 import streamlit as st
 from google.genai.errors import APIError
 
-from src.ai_engine import MODEL, analyze_complaint, analyze_pattern, redact_sensitive_text, transcribe_consented_audio
+from src.ai_engine import (
+    MODEL,
+    analyze_complaint,
+    analyze_pattern,
+    redact_sensitive_text,
+    synthesize_systemic_briefing,
+    transcribe_consented_audio,
+)
 from src.dashboard_utils import filter_records_by_location_and_query, summarize_intervention_metrics
 from src.export_utils import to_safe_csv_bytes
 from src.intervention_tracker import (
@@ -29,11 +36,23 @@ from src.ui.theme import empty_state, metric_card, section_header
 CATEGORY_ACTIONS: dict[str, str] = {
     "Water": "Schedule a locality-level supply and pressure inspection; record the inspection result and verify whether the same issue recurs.",
     "Electricity": "Review outage and voltage logs for the locality, then schedule a peak-hour feeder or transformer inspection if records support it.",
-    "Road": "Verify the reported road segment in the field and add a dated repair and post-repair inspection to the maintenance queue.",
+    "Road": "Verify the reported road segment or encroachment in the field and add a dated repair and post-repair inspection to the maintenance queue.",
     "Drainage": "Inspect the affected drain segment, document blockage or overflow evidence, and schedule follow-up cleaning based on observed conditions.",
     "Streetlight": "Check the reported streetlight locations after dark, record failed units, and schedule repairs with a follow-up night inspection.",
+    "Solid Waste": "Audit collection-vehicle route logs and black-spot clearance schedules for the ward, then verify daily sweeping and lifting for 7 days.",
+    "Revenue": "Review pending Khata or revenue application queues for bottleneck stages and issue a dated disposal verification checklist.",
     "Other": "Review the linked complaints as a group, identify the responsible service workflow, and assign a documented follow-up review.",
 }
+
+_CATEGORY_KEYWORD_MAP: tuple[tuple[tuple[str, ...], str], ...] = (
+    (("streetlight", "street light", "lighting", "lamp"), "Streetlight"),
+    (("garbage", "solid waste", "sweeping", "waste", "dump"), "Solid Waste"),
+    (("water", "drinking water", "pipeline", "tanker"), "Water"),
+    (("electric", "voltage", "feeder", "transformer", "power"), "Electricity"),
+    (("drain", "sewer", "waterlogging", "sanitation"), "Drainage"),
+    (("road", "pothole", "footpath", "encroachment", "engg"), "Road"),
+    (("khata", "revenue", "bifurcation", "amalgamation"), "Revenue"),
+)
 
 
 def _snapshot_key(version: object, object_id: str) -> str:
@@ -52,19 +71,32 @@ def _show_pattern_analysis(result: dict[str, Any]) -> None:
     st.caption(f"Confidence: {result.get('confidence', 'Low')} · Hypothesis only; validate before acting.")
 
 
-def _show_complaint_analysis(result: dict[str, Any]) -> None:
-    st.markdown("##### Individual complaint assessment")
-    fields = [
-        ("Suspected root cause", "root_cause"),
-        ("Supporting evidence", "evidence"),
-        ("Affected public service", "affected_service"),
-        ("Recurring issue possibility", "recurring_pattern"),
-        ("Recommended preventive action", "recommended_action"),
-    ]
+def _render_ai_fields(
+    heading: str,
+    fields: Sequence[tuple[str, str]],
+    result: dict[str, Any],
+    footer_note: str,
+) -> None:
+    st.markdown(f"##### {heading}")
     for label, key in fields:
         st.markdown(f"**{label}**")
         st.write(result.get(key, ""))
-    st.caption(f"Confidence: {result.get('confidence', 'Low')} · Hypothesis only; verify against records.")
+    st.caption(f"Confidence: {result.get('confidence', 'Low')} · {footer_note}")
+
+
+def _show_complaint_analysis(result: dict[str, Any]) -> None:
+    _render_ai_fields(
+        "Individual complaint assessment",
+        [
+            ("Suspected root cause", "root_cause"),
+            ("Supporting evidence", "evidence"),
+            ("Affected public service", "affected_service"),
+            ("Recurring issue possibility", "recurring_pattern"),
+            ("Recommended preventive action", "recommended_action"),
+        ],
+        result,
+        "Hypothesis only; verify against records.",
+    )
 
 
 def _show_gemini_error(error: Exception) -> None:
@@ -440,6 +472,78 @@ def _render_consented_voice_view() -> None:
             _show_complaint_analysis(cached["analysis"])
 
 
+def _show_systemic_briefing(result: dict[str, Any]) -> None:
+    _render_ai_fields(
+        "Cross-pattern systemic briefing · officer review required",
+        [
+            ("Executive summary", "executive_summary"),
+            ("Cross-pattern bottlenecks", "cross_pattern_bottlenecks"),
+            ("30-day repeat-prevention plan", "repeat_prevention_plan"),
+            ("SLA escalation priorities", "sla_escalation_priorities"),
+            ("Follow-up verification metric", "verification_metric"),
+        ],
+        result,
+        "Aggregate hypothesis only; validate with departmental owners.",
+    )
+
+
+def _render_systemic_briefing_view(patterns: pd.DataFrame, version: object) -> None:
+    """Render an on-demand cross-pattern systemic briefing for the active filter scope."""
+    if patterns.empty:
+        empty_state("No recurring patterns match the current filters for a systemic briefing.")
+        return
+
+    top_patterns = patterns.sort_values(["priority_score", "total_complaints"], ascending=[False, False]).head(8)
+    states = sorted({str(value) for value in top_patterns.get("state", pd.Series(dtype=str)).dropna() if str(value) != "Unknown"})
+    scope_label = ", ".join(states[:3]) if states else "Filtered India scope"
+    if len(states) > 3:
+        scope_label = f"{scope_label} (+{len(states) - 3} more)"
+
+    with st.container(border=True):
+        st.markdown("**Cross-Pattern Systemic Briefing (Top 8 Priority Clusters)**")
+        st.caption(
+            f"Aggregates {len(top_patterns)} highest-priority clusters across {scope_label} "
+            "without sending exact district/locality names or citizen complaint text."
+        )
+        preview_cols = [
+            col for col in ("department", "category", "total_complaints", "open_count", "reopened_rate", "sla_days", "sla_flag")
+            if col in top_patterns.columns
+        ]
+        st.dataframe(top_patterns[preview_cols], width="stretch", hide_index=True)
+
+        with st.expander("Audit redacted aggregate payload sent to Gemini", expanded=False):
+            st.caption("Only aggregate counts, department/category taxonomy, and reference SLA flags are transmitted.")
+            st.json(top_patterns[preview_cols].to_dict(orient="records"))
+
+        briefing_key = _snapshot_key(version, f"systemic:{scope_label}:{len(patterns)}")
+        ai_consent = st.checkbox(
+            "I confirm I’m authorized to send these anonymized aggregate cluster counts and SLA metrics to Google Gemini.",
+            key=f"ai-consent-{briefing_key}",
+        )
+        if st.button("Generate systemic briefing with Gemini", type="primary", disabled=not ai_consent, key=f"run-systemic-{briefing_key}"):
+            try:
+                with st.spinner("Synthesizing cross-pattern systemic briefing with Gemini…"):
+                    result = synthesize_systemic_briefing(top_patterns.to_dict(orient="records"), scope_label=scope_label)
+            except (APIError, ValueError, json.JSONDecodeError) as error:
+                _show_gemini_error(error)
+            else:
+                st.session_state.setdefault("systemic_briefings", {})[briefing_key] = result
+                record_ai_audit(
+                    target_type="systemic_briefing",
+                    target_id=f"TOP-{len(top_patterns)}:{scope_label}"[:64],
+                    model_name=MODEL,
+                    confidence=str(result.get("confidence", "Low")),
+                    redacted_excerpt=f"Aggregate briefing across {len(top_patterns)} top patterns in {scope_label}"[:300],
+                    output_summary=str(result.get("executive_summary", ""))[:400],
+                    consent_confirmed=True,
+                )
+
+        cached = st.session_state.get("systemic_briefings", {}).get(briefing_key)
+        if cached:
+            st.divider()
+            _show_systemic_briefing(cached)
+
+
 def render_root_cause(
     complaints: pd.DataFrame,
     patterns: pd.DataFrame,
@@ -454,7 +558,7 @@ def render_root_cause(
     )
     mode = st.radio(
         "Review mode",
-        ["Individual complaint", "Recurring pattern", "Consented voice intake"],
+        ["Individual complaint", "Recurring pattern", "Systemic briefing (AI)", "Consented voice intake"],
         horizontal=True,
         label_visibility="collapsed",
         key="root_cause_mode",
@@ -463,6 +567,8 @@ def render_root_cause(
         _render_individual_complaint_view(complaints, version)
     elif mode == "Recurring pattern":
         _render_recurring_pattern_view(complaints, patterns, memberships, version)
+    elif mode == "Systemic briefing (AI)":
+        _render_systemic_briefing_view(patterns, version)
     else:
         _render_consented_voice_view()
 
@@ -494,8 +600,15 @@ def render_root_cause(
 
 
 def recommendation_action(category: object) -> str:
-    """Return the category-based draft preventive action."""
-    return CATEGORY_ACTIONS.get(str(category), CATEGORY_ACTIONS["Other"])
+    """Return the category-based draft preventive action using exact or keyword match."""
+    raw = str(category or "").strip()
+    if raw in CATEGORY_ACTIONS:
+        return CATEGORY_ACTIONS[raw]
+    lowered = raw.casefold()
+    for keywords, action_key in _CATEGORY_KEYWORD_MAP:
+        if any(keyword in lowered for keyword in keywords):
+            return CATEGORY_ACTIONS[action_key]
+    return CATEGORY_ACTIONS["Other"]
 
 
 def _jump_to_root_cause(pattern_id: str) -> None:

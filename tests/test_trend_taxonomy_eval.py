@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from src.evaluation import evaluate_labeled_pairs
+from src.evaluation import build_synthetic_demo_pairs, evaluate_labeled_pairs
 from src.taxonomy import apply_taxonomy_mapping
 from src.trend_alerts import build_trend_alerts
 
@@ -71,3 +71,20 @@ def test_evaluate_labeled_pairs_computes_metrics_and_rejects_self_pairs():
     bad_pairs = pd.DataFrame([{"complaint_id_a": "C1", "complaint_id_b": "C1", "is_related": "true"}])
     with pytest.raises(ValueError, match="itself"):
         evaluate_labeled_pairs(memberships, bad_pairs)
+
+
+def test_build_synthetic_demo_pairs_supports_context_benchmark_without_issue_group():
+    complaints = pd.DataFrame(
+        [
+            {"complaint_id": "C1", "state": "Karnataka", "district": "Bangalore", "department": "Electrical", "category": "Street Light Not Working", "locality": "Ward 1", "language": "English"},
+            {"complaint_id": "C2", "state": "Karnataka", "district": "Bangalore", "department": "Electrical", "category": "Street Light Not Working", "locality": "Ward 1", "language": "English"},
+            {"complaint_id": "C3", "state": "Karnataka", "district": "Bangalore", "department": "Solid Waste", "category": "Garbage dump", "locality": "Ward 2", "language": "English"},
+        ]
+    )
+    pairs = build_synthetic_demo_pairs(complaints)
+    assert pairs.attrs["source_mode"] == "context_taxonomy_benchmark"
+    assert pairs["is_related"].any()
+    assert (~pairs["is_related"]).any()
+    memberships = pd.DataFrame([{"pattern_id": "PAT-1", "complaint_id": "C1"}, {"pattern_id": "PAT-1", "complaint_id": "C2"}])
+    summary, _ = evaluate_labeled_pairs(memberships, pairs, known_complaint_ids={"C1", "C2", "C3"})
+    assert summary["f1"] == 1.0

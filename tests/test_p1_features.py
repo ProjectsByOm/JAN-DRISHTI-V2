@@ -27,6 +27,13 @@ def test_attach_service_standards_flags_sla_exceedance():
                 "last_seen": "2026-08-03",
                 "open_count": 1,
             },
+            {
+                "pattern_id": "PAT-3",
+                "category": "Garbage dump",
+                "first_seen": "2026-08-01",
+                "last_seen": "2026-08-05",
+                "open_count": 3,
+            },
         ]
     )
 
@@ -36,6 +43,8 @@ def test_attach_service_standards_flags_sla_exceedance():
     assert enriched.loc[0, "sla_flag"] == "Exceeds reference SLA"
     assert enriched.loc[1, "sla_days"] == 15
     assert enriched.loc[1, "sla_flag"] == "Within reference window"
+    assert enriched.loc[2, "sla_days"] == 2
+    assert enriched.loc[2, "sla_flag"] == "Exceeds reference SLA"
 
 
 def test_ai_audit_log_persists_entries_and_blocks_pii(tmp_path):

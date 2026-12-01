@@ -98,4 +98,7 @@ def test_theme_and_action_helpers():
     assert format_percent(1, 4) == "25.0%"
     assert format_percent(0, 0) == "0.0%"
     assert "lighting" in recommendation_action("Streetlight").lower() or "streetlight" in recommendation_action("Streetlight").lower()
+    assert "streetlight" in recommendation_action("Street Light Not Working").lower()
+    assert "sweeping" in recommendation_action("Garbage dump").lower()
+    assert "khata" in recommendation_action("Khata Services (Registration, Transfer, Bifurcation and Amalgamation)").lower()
     assert recommendation_action("UnknownCategory") == recommendation_action("Other")
